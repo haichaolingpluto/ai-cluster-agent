@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "seed": 12345,
+  "paths": {
+    "ns3_root": "/home/a/ns3/repos/ns-3-allinone/ns-3.37",
+    "ns3_baseline": "/home/a/ns3/repos/ns-3-allinone/ns-3.37/scratch/second-alone-run.cc",
+    "accelsim_root": "/home/a/accel-sim-framework/gpu-simulator",
+    "gpu_binary": "/home/a/accel-sim-framework/gpu-simulator/bin/release/accel-sim-cosim.out",
+    "gpu_library_dir": "/home/a/accel-sim-framework/gpu-simulator/gpgpu-sim/lib/gcc-11.4.0/cuda-12020/release",
+    "cuda_root": "/usr/local/cuda-12.2"
+  },
+  "gpu_profiles": {
+    "v100": {
+      "gpu_config": "/home/a/accel-sim-framework/gpu-simulator/gpgpu-sim/configs/tested-cfgs/SM7_QV100/gpgpusim.config",
+      "trace_config": "/home/a/accel-sim-framework/gpu-simulator/configs/tested-cfgs/SM7_QV100/trace.config",
+      "validated": false
+    },
+    "a100": {
+      "gpu_config": "/home/a/accel-sim-framework/gpu-simulator/gpgpu-sim/configs/tested-cfgs/SM80_A100/gpgpusim.config",
+      "trace_config": "/home/a/accel-sim-framework/gpu-simulator/configs/tested-cfgs/SM80_A100/trace.config",
+      "validated": false
+    }
+  },
+  "nodes": [
+    {
+      "id": "worker-0",
+      "cpu_cores": 16,
+      "ram_gib": 64,
+      "gpus": [
+        {
+          "id": "gpu-0",
+          "profile": "v100",
+          "memory_gib": 32,
+          "port": 5555
+        }
+      ]
+    },
+    {
+      "id": "worker-1",
+      "cpu_cores": 16,
+      "ram_gib": 64,
+      "gpus": [
+        {
+          "id": "gpu-1",
+          "profile": "a100",
+          "memory_gib": 32,
+          "port": 5556
+        }
+      ]
+    }
+  ],
+  "network": {
+    "topology": "two_worker_validation",
+    "link_rate_bps": 10000000000,
+    "link_delay_ns": 10000,
+    "transport": "tcp",
+    "implemented": false,
+    "role": "early_reference_defaults; runtime scenarios supply explicit links"
+  },
+  "workload": {
+    "legacy_csv": "/home/a/ns3/repos/ns-3-allinone/ns-3.37/scratch/tasks.csv",
+    "provenance": "legacy_generated_model_missing",
+    "role": "regression_only"
+  },
+  "cosim": {
+    "mode": "reference",
+    "time_resolution": "ps",
+    "ready": false,
+    "blockers": [
+      "collective_communication_not_implemented",
+      "shared_gpu_isolation_not_verified",
+      "heterogeneous_validation_pending",
+      "same_time_decision_barrier_not_implemented"
+    ],
+    "reference_test_implemented": true,
+    "dag_runtime_implemented": true
+  },
+  "agent": {
+    "mode": "hierarchical_llm_rl",
+    "ready": false,
+    "online_weight_updates": false,
+    "llm_call_budget": 20,
+    "strategy_set": [
+      "balanced",
+      "locality_first",
+      "fairness_first"
+    ]
+  }
+}

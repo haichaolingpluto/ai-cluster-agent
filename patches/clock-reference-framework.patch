@@ -1,0 +1,639 @@
+--- a/gpu-simulator/accel-sim.h
++++ b/gpu-simulator/accel-sim.h
+@@ -28,6 +28,7 @@
+   unsigned long long finish_cycle;
+   unsigned long long elapsed_cycles;
+   unsigned long long finish_ns;
++  unsigned long long finish_ps;
+   unsigned completed_kernels;
+   unsigned total_kernels;
+ };
+@@ -58,6 +59,9 @@
+     kernel_tasks.clear();
+     done_events.clear();
+     step_epoch_dirty = false;
++    global_clock_anchor_ps = 0;
++    native_clock_anchor_ps = 0;
++    reference_now_ps = 0;
+ 
+     kernels_info.reserve(window_size);
+   }
+@@ -68,6 +72,12 @@
+   bool submit_trace_task(const std::string &task_id,
+                          const std::string &kernelslist_path);
+   unsigned long long advance_cycles(unsigned long long max_cycles);
++  // Reference stepping advances one actual multi-domain edge, not one core cycle.
++  void prepare_reference_work();
++  void anchor_idle_time_ps(unsigned long long time_ps);
++  unsigned long long next_event_time_ps() const;
++  bool step_reference_event();
++  bool has_done_events() const { return !done_events.empty(); }
+   unsigned long long current_cycle() const;
+   unsigned long long core_freq_hz() const;
+   unsigned long long cycles_to_ns(unsigned long long cycles) const;
+@@ -108,6 +118,10 @@
+   bool active;
+   bool sim_cycles;
+   bool step_epoch_dirty;
++  unsigned long long native_next_time_ps() const;
++  unsigned long long global_clock_anchor_ps;
++  unsigned long long native_clock_anchor_ps;
++  unsigned long long reference_now_ps;
+   unsigned window_size;
+   unsigned commandlist_index;
+ 
+--- a/gpu-simulator/accel-sim.cc
++++ b/gpu-simulator/accel-sim.cc
+@@ -1,5 +1,7 @@
+ #include "accel-sim.h"
+ #include "accelsim_version.h"
++#include <stdexcept>
++#include <limits>
+ 
+ accel_sim_framework::accel_sim_framework(std::string config_file,
+                                           std::string trace_file) {
+@@ -139,7 +141,7 @@
+   for (unsigned j = 0; j < kernels_info.size(); j++) {
+     k = kernels_info.at(j);
+     if (k->get_uid() == finished_kernel ||
+-        m_gpgpu_sim->cycle_insn_cta_max_hit() || !m_gpgpu_sim->active()) {
++        m_gpgpu_sim->cycle_insn_cta_max_hit()) {
+       for (unsigned int l = 0; l < busy_streams.size(); l++) {
+         if (busy_streams.at(l) == k->get_cuda_stream_id()) {
+           finished_kernel_cuda_stream_id = k->get_cuda_stream_id();
+@@ -151,7 +153,7 @@
+       delete k->entry();
+       delete k;
+       kernels_info.erase(kernels_info.begin() + j);
+-      if (!m_gpgpu_sim->cycle_insn_cta_max_hit() && m_gpgpu_sim->active())
++      if (!m_gpgpu_sim->cycle_insn_cta_max_hit())
+         break;
+     }
+   }
+@@ -243,61 +245,76 @@
+   return true;
+ }
+ 
++unsigned long long accel_sim_framework::native_next_time_ps() const {
++  long double ticks = static_cast<long double>(m_gpgpu_sim->next_clock_time()) * 1.0e12L;
++  if (!std::isfinite(ticks) || ticks < 0 ||
++      ticks >= static_cast<long double>(std::numeric_limits<unsigned long long>::max()))
++    throw std::runtime_error("invalid native clock timestamp");
++  // Quantize absolute edge time, never accumulate rounded per-step periods.
++  return static_cast<unsigned long long>(std::ceil(ticks));
++}
++
++void accel_sim_framework::anchor_idle_time_ps(unsigned long long time_ps) {
++  if (has_pending_work() || has_done_events())
++    throw std::runtime_error("cannot re-anchor a busy GPU");
++  if (time_ps < reference_now_ps)
++    throw std::runtime_error("GPU time would move backwards");
++  native_clock_anchor_ps = native_next_time_ps();
++  global_clock_anchor_ps = time_ps;
++  reference_now_ps = time_ps;
++}
++
++void accel_sim_framework::prepare_reference_work() {
++  parse_commandlist();
++  launch_ready_kernels();
++  if (has_pending_work() && !m_gpgpu_sim->active())
++    throw std::runtime_error("pending GPU work cannot progress (limit or launch failure)");
++}
++
++unsigned long long accel_sim_framework::next_event_time_ps() const {
++  unsigned long long native = native_next_time_ps();
++  if (native < native_clock_anchor_ps)
++    throw std::runtime_error("native clock reset without re-anchoring");
++  unsigned long long delta = native - native_clock_anchor_ps;
++  if (delta > std::numeric_limits<unsigned long long>::max() - global_clock_anchor_ps)
++    throw std::runtime_error("GPU timestamp overflow");
++  return global_clock_anchor_ps + delta;
++}
++
++bool accel_sim_framework::step_reference_event() {
++  prepare_reference_work();
++  if (!has_pending_work()) return false;
++  unsigned long long timestamp = next_event_time_ps();
++  if (timestamp < reference_now_ps)
++    throw std::runtime_error("GPU event is in the past");
++  reference_now_ps = timestamp;
++  m_gpgpu_sim->cycle();
++  sim_cycles = true;
++  m_gpgpu_sim->deadlock_check();
++  if (m_gpgpu_sim->cycle_insn_cta_max_hit())
++    throw std::runtime_error("GPU simulation limit reached; not successful completion");
++  // More than one kernel may finish at the same domain edge.
++  unsigned uid = 0;
++  while ((uid = m_gpgpu_sim->finished_kernel()) != 0) {
++    record_done_event(uid);
++    cleanup(uid);
++  }
++  active = m_gpgpu_sim->active();
++  if (!has_pending_work() && sim_cycles) {
++    m_gpgpu_sim->update_stats();
++    sim_cycles = false;
++  }
++  return true;
++}
++
+ unsigned long long accel_sim_framework::advance_cycles(
+     unsigned long long max_cycles) {
+-  unsigned long long advanced = 0;
+   unsigned long long begin_cycle = current_cycle();
+-
+-  std::cout << "[accel-step] advance begin max_cycles=" << max_cycles
+-            << " current_cycle=" << begin_cycle
+-            << " commandlist_index=" << commandlist_index
+-            << " commandlist_size=" << commandlist.size()
+-            << " kernels_info=" << kernels_info.size()
+-            << " active=" << (m_gpgpu_sim->active() ? "true" : "false")
+-            << std::endl;
+-
+-  while (advanced < max_cycles && has_pending_work()) {
+-    parse_commandlist();
+-    launch_ready_kernels();
+-
+-    if (!m_gpgpu_sim->active()) {
+-      if (m_gpgpu_sim->cycle_insn_cta_max_hit()) {
+-        m_gpgpu_context->the_gpgpusim->g_stream_manager
+-            ->stop_all_running_kernels();
+-      }
+-      break;
+-    }
+-
+-    m_gpgpu_sim->cycle();
+-    advanced++;
+-    sim_cycles = true;
+-    m_gpgpu_sim->deadlock_check();
+-
+-    active = m_gpgpu_sim->active();
+-    unsigned finished_kernel_uid = m_gpgpu_sim->finished_kernel();
+-    if (finished_kernel_uid ||
+-        (m_gpgpu_sim->cycle_insn_cta_max_hit() && !kernels_info.empty())) {
+-      record_done_event(finished_kernel_uid);
+-      cleanup(finished_kernel_uid);
+-
+-      if (sim_cycles) {
+-        m_gpgpu_sim->update_stats();
+-        m_gpgpu_context->print_simulation_time();
+-        sim_cycles = false;
+-      }
+-    }
+-  }
+-
+-  std::cout << "[accel-step] advance end requested=" << max_cycles
+-            << " advanced=" << advanced
+-            << " begin_cycle=" << begin_cycle
+-            << " current_cycle=" << current_cycle()
+-            << " commandlist_index=" << commandlist_index
+-            << " commandlist_size=" << commandlist.size()
+-            << " kernels_info=" << kernels_info.size()
+-            << " pending=" << (has_pending_work() ? "true" : "false")
+-            << std::endl;
+-  return advanced;
++  while (current_cycle() - begin_cycle < max_cycles && has_pending_work()) {
++    if (!step_reference_event()) break;
++  }
++  // cycle() can advance a non-CORE domain; count only actual core increments.
++  return current_cycle() - begin_cycle;
+ }
+ 
+ unsigned long long accel_sim_framework::current_cycle() const {
+@@ -413,7 +430,8 @@
+   event.submit_cycle = submit_cycle;
+   event.finish_cycle = finish_cycle;
+   event.elapsed_cycles = elapsed_cycles;
+-  event.finish_ns = cycles_to_ns(finish_cycle);
++  event.finish_ps = reference_now_ps;
++  event.finish_ns = reference_now_ps / 1000 + (reference_now_ps % 1000 != 0);
+   event.completed_kernels = completed_kernels;
+   event.total_kernels = total_kernels;
+   done_events.push_back(event);
+--- a/gpu-simulator/cosim_daemon.cc
++++ b/gpu-simulator/cosim_daemon.cc
+@@ -24,6 +24,7 @@
+ #include <sstream>
+ #include <string>
+ #include <vector>
++#include <stdexcept>
+ 
+ #ifndef MSG_NOSIGNAL
+ #define MSG_NOSIGNAL 0
+@@ -62,7 +63,8 @@
+ }
+ 
+ bool parse_uint64(const std::string &text, unsigned long long *value) {
+-  if (text.empty()) return false;
++  if (text.empty() || !std::all_of(text.begin(), text.end(),
++                                  [](unsigned char c) { return std::isdigit(c); })) return false;
+   errno = 0;
+   char *end = NULL;
+   unsigned long long parsed = strtoull(text.c_str(), &end, 10);
+@@ -179,7 +181,7 @@
+ bool read_line(int fd, std::string *line) {
+   line->clear();
+   char ch = '\0';
+-  while (true) {
++  while (!g_stop_requested) {
+     ssize_t result = recv(fd, &ch, 1, 0);
+     if (result < 0) {
+       if (errno == EINTR) continue;
+@@ -191,6 +193,7 @@
+     line->push_back(ch);
+     if (line->size() > 65536) return false;
+   }
++  return false;
+ }
+ 
+ std::string json_to_string(const Json::Value &value) {
+@@ -280,20 +283,13 @@
+ Json::Value extract_metadata(const Json::Value &request) {
+   Json::Value metadata(Json::objectValue);
+   const std::vector<std::string> reserved = {
+-      "cmd", "task_id", "trace", "submit_ns", "until_ns"};
++      "cmd", "task_id", "trace", "submit_ns", "submit_ps", "until_ns", "until_ps", "at_ps"};
+   for (const auto &name : request.getMemberNames()) {
+     if (std::find(reserved.begin(), reserved.end(), name) == reserved.end()) {
+       metadata[name] = request[name];
+     }
+   }
+   return metadata;
+-}
+-
+-unsigned long long saturating_add(unsigned long long a,
+-                                  unsigned long long b) {
+-  unsigned long long max_value = std::numeric_limits<unsigned long long>::max();
+-  if (max_value - a < b) return max_value;
+-  return a + b;
+ }
+ 
+ int create_listen_socket(const std::string &host, int port) {
+@@ -346,8 +342,13 @@
+     std::string line;
+     while (!g_stop_requested && read_line(client_fd, &line)) {
+       if (line.empty()) continue;
+-      std::cout << "[cosim] <- " << line << std::endl;
+-      if (!handle_json_command(client_fd, line)) break;
++      try {
++        if (!handle_json_command(client_fd, line)) break;
++      } catch (const std::exception &error) {
++        send_json(client_fd, make_error(std::string("simulation_failure:") + error.what(), now_ns_));
++        g_stop_requested = 1;
++        break;  // Stop the daemon: partially advanced state must not be reused.
++      }
+     }
+ 
+     close(client_fd);
+@@ -357,7 +358,11 @@
+   void send_hello(int client_fd) {
+     Json::Value value = make_event("hello");
+     value["protocol"] = "accel-sim-cosim-json";
+-    value["version"] = 1;
++    value["version"] = 2;
++    value["time_unit"] = "ps";
++    value["now_ps"] = Json::UInt64(now_ps_);
++    value["reference_event_step"] = true;
++    value["clock_model"] = "native_multi_domain_edges_quantized_to_ps";
+     value["core_freq_hz"] = Json::UInt64(sim_->core_freq_hz());
+     value["now_ns"] = Json::UInt64(now_ns_);
+     send_json(client_fd, value);
+@@ -386,8 +391,18 @@
+       handle_submit(client_fd, request);
+       return true;
+     }
+-    if (command == "advance") {
+-      handle_advance(client_fd, request);
++    if (command == "peek") {
++      sim_->prepare_reference_work();
++      Json::Value response = make_event("peeked");
++      response["now_ps"] = Json::UInt64(now_ps_);
++      response["pending"] = sim_->has_pending_work();
++      response["next_ps"] = sim_->has_pending_work()
++          ? Json::Value(Json::UInt64(sim_->next_event_time_ps())) : Json::Value();
++      send_json(client_fd, response);
++      return true;
++    }
++    if (command == "step" || command == "advance_ps" || command == "advance") {
++      handle_advance(client_fd, request, command);
+       return true;
+     }
+     if (command == "bye" || command == "quit") {
+@@ -409,43 +424,41 @@
+       return;
+     }
+ 
+-    unsigned long long submit_ns = now_ns_;
+-    if (request.isMember("submit_ns") &&
+-        !get_uint64_like(request, "submit_ns", &submit_ns)) {
+-      send_json(client_fd, make_error("invalid_submit_ns", now_ns_));
+-      return;
+-    }
+-
++    unsigned long long submit_ps = now_ps_;
++    if (request.isMember("submit_ps")) {
++      if (!get_uint64_like(request, "submit_ps", &submit_ps)) {
++        send_json(client_fd, make_error("invalid_submit_ps", now_ns_)); return;
++      }
++    } else if (request.isMember("submit_ns")) {
++      unsigned long long submit_ns = 0;
++      if (!get_uint64_like(request, "submit_ns", &submit_ns) ||
++          submit_ns > std::numeric_limits<unsigned long long>::max() / 1000ULL) {
++        send_json(client_fd, make_error("invalid_submit_ns", now_ns_)); return;
++      }
++      submit_ps = submit_ns * 1000ULL;
++    }
+     if (task_submit_ns_.find(task_id) != task_submit_ns_.end()) {
+-      send_json(client_fd, make_error("duplicate_task_id", now_ns_));
+-      return;
+-    }
+-
+-    if (submit_ns < now_ns_) {
+-      send_json(client_fd, make_error("submit_ns_before_now", now_ns_));
+-      return;
+-    }
+-
+-    if (submit_ns > now_ns_) {
+-      if (sim_->has_pending_work()) {
+-        send_json(client_fd,
+-                  make_error("pending_work_before_submit_ns", now_ns_));
+-        return;
+-      }
+-      now_ns_ = submit_ns;
+-      cycle_remainder_ = 0;
+-    }
+-
++      send_json(client_fd, make_error("duplicate_task_id", now_ns_)); return;
++    }
++    if (submit_ps < now_ps_) {
++      send_json(client_fd, make_error("submit_before_now", now_ns_)); return;
++    }
++    if (submit_ps > now_ps_ && sim_->has_pending_work()) {
++      send_json(client_fd, make_error("pending_work_before_submit", now_ns_)); return;
++    }
+     std::ifstream trace_file(trace.c_str());
+     if (!trace_file.good()) {
+-      send_json(client_fd, make_error("trace_not_found", now_ns_));
+-      return;
+-    }
+-
++      send_json(client_fd, make_error("trace_not_found", now_ns_)); return;
++    }
++    if (!sim_->has_pending_work()) sim_->anchor_idle_time_ps(submit_ps);
+     if (!sim_->submit_trace_task(task_id, trace)) {
+-      send_json(client_fd, make_error("submit_failed", now_ns_));
+-      return;
+-    }
++      send_json(client_fd, make_error("submit_failed", now_ns_)); return;
++    }
++    now_ps_ = submit_ps;
++    now_ns_ = ceil_ns(now_ps_);
++    unsigned long long submit_ns = ceil_ns(submit_ps);
++    task_submit_ps_[task_id] = submit_ps;
++    sim_->prepare_reference_work();
+ 
+     Json::Value metadata = extract_metadata(request);
+     task_submit_ns_[task_id] = submit_ns;
+@@ -459,154 +472,103 @@
+ 
+     Json::Value response = make_event("submitted");
+     response["task_id"] = task_id;
++    response["submit_ps"] = Json::UInt64(submit_ps);
++    response["now_ps"] = Json::UInt64(now_ps_);
+     response["submit_ns"] = Json::UInt64(submit_ns);
+     response["now_ns"] = Json::UInt64(now_ns_);
+     if (!metadata.empty()) response["metadata"] = metadata;
+     send_json(client_fd, response);
+   }
+ 
+-  void handle_advance(int client_fd, const Json::Value &request) {
+-    unsigned long long until_ns = 0;
+-    if (!get_uint64_like(request, "until_ns", &until_ns)) {
+-      send_json(client_fd, make_error("invalid_until_ns", now_ns_));
+-      return;
+-    }
+-
+-    if (until_ns < now_ns_) {
+-      Json::Value error = make_error("until_ns_before_now", now_ns_);
+-      error["requested_until_ns"] = Json::UInt64(until_ns);
+-      send_json(client_fd, error);
+-      return;
+-    }
+-
+-    unsigned long long delta_ns = until_ns - now_ns_;
+-    unsigned long long requested_cycles = 0;
+-    unsigned long long advanced_cycles = 0;
++  static unsigned long long ceil_ns(unsigned long long ps) {
++    return ps / 1000ULL + (ps % 1000ULL != 0);
++  }
++
++  void handle_advance(int client_fd, const Json::Value &request,
++                      const std::string &command) {
++    unsigned long long until_ps = 0;
++    const char *field = command == "step" ? "at_ps" : "until_ps";
++    if (command == "advance") {
++      unsigned long long ns = 0;
++      if (!get_uint64_like(request, "until_ns", &ns) ||
++          ns > std::numeric_limits<unsigned long long>::max() / 1000ULL) {
++        send_json(client_fd, make_error("invalid_until_ns", now_ns_)); return;
++      }
++      until_ps = ns * 1000ULL;
++    } else if (!get_uint64_like(request, field, &until_ps)) {
++      send_json(client_fd, make_error("invalid_ps_timestamp", now_ns_)); return;
++    }
++    if (until_ps < now_ps_) {
++      send_json(client_fd, make_error("until_before_now", now_ns_)); return;
++    }
++    sim_->prepare_reference_work();
++    if (command == "step" && (!sim_->has_pending_work() ||
++                              until_ps != sim_->next_event_time_ps())) {
++      send_json(client_fd, make_error("step_must_match_next_event", now_ns_)); return;
++    }
+     unsigned long long begin_cycle = sim_->current_cycle();
+-    bool begin_pending = sim_->has_pending_work();
+-    if (delta_ns > 0 && sim_->has_pending_work()) {
+-      requested_cycles = cycles_for_delta_ns(delta_ns);
+-      std::cout << "[cosim] advance begin now_ns=" << now_ns_
+-                << " until_ns=" << until_ns << " delta_ns=" << delta_ns
+-                << " requested_cycles=" << requested_cycles
+-                << " current_cycle=" << begin_cycle
+-                << " pending=" << (begin_pending ? "true" : "false")
+-                << std::endl;
+-      if (requested_cycles > 0) {
+-        advanced_cycles = sim_->advance_cycles(requested_cycles);
+-      }
+-    } else {
+-      std::cout << "[cosim] advance begin now_ns=" << now_ns_
+-                << " until_ns=" << until_ns << " delta_ns=" << delta_ns
+-                << " requested_cycles=0 current_cycle=" << begin_cycle
+-                << " pending=" << (begin_pending ? "true" : "false")
+-                << std::endl;
+-    }
+-
+-    std::vector<accel_sim_done_event> events = sim_->pop_done_events();
+-    for (const auto &event : events) {
+-      unsigned long long submit_ns = now_ns_;
+-      auto submit_it = task_submit_ns_.find(event.task_id);
+-      if (submit_it != task_submit_ns_.end()) {
+-        submit_ns = submit_it->second;
+-      }
+-      unsigned long long finish_delta_ns =
+-          sim_->cycles_to_ns(event.elapsed_cycles);
+-      unsigned long long finish_ns =
+-          saturating_add(submit_ns, finish_delta_ns);
+-
++    unsigned long long begin_ps = now_ps_;
++    unsigned long long edges = 0;
++    bool stopped_on_done = false;
++    while (sim_->has_pending_work()) {
++      sim_->prepare_reference_work();
++      unsigned long long next_ps = sim_->next_event_time_ps();
++      if (next_ps > until_ps) break;
++      sim_->step_reference_event();
++      now_ps_ = next_ps;
++      edges++;
++      stopped_on_done = sim_->has_done_events();
++      if (command == "step" || stopped_on_done) break;
++    }
++    if (command != "step" && !stopped_on_done) now_ps_ = until_ps;
++    now_ns_ = ceil_ns(now_ps_);
++    unsigned long long advanced_cycles = sim_->current_cycle() - begin_cycle;
++    for (const auto &event : sim_->pop_done_events()) {
+       Json::Value response = make_event("done");
+       response["task_id"] = event.task_id;
+-      response["finish_ns"] = Json::UInt64(finish_ns);
++      response["finish_ps"] = Json::UInt64(event.finish_ps);
++      response["finish_ns"] = Json::UInt64(ceil_ns(event.finish_ps));
++      response["submit_ps"] = Json::UInt64(task_submit_ps_.at(event.task_id));
+       response["cycles"] = Json::UInt64(event.elapsed_cycles);
+       response["finish_cycle"] = Json::UInt64(event.finish_cycle);
+       response["kernel_uid"] = Json::UInt(event.kernel_uid);
+       response["kernel_name"] = event.kernel_name;
+       response["completed_kernels"] = Json::UInt(event.completed_kernels);
+       response["total_kernels"] = Json::UInt(event.total_kernels);
+-
+       auto metadata_it = task_metadata_.find(event.task_id);
+-      if (metadata_it != task_metadata_.end() && !metadata_it->second.empty()) {
++      if (metadata_it != task_metadata_.end() && !metadata_it->second.empty())
+         response["metadata"] = metadata_it->second;
+-      }
+-
+-      std::cout << "[cosim] done task_id=" << event.task_id
+-                << " submit_ns=" << submit_ns
+-                << " finish_ns=" << finish_ns
+-                << " elapsed_cycles=" << event.elapsed_cycles
+-                << " finish_cycle=" << event.finish_cycle
+-                << " kernel_uid=" << event.kernel_uid
+-                << " kernel_name=" << event.kernel_name
+-                << " completed_kernels=" << event.completed_kernels
+-                << " total_kernels=" << event.total_kernels << std::endl;
+-
+       send_json(client_fd, response);
++      task_submit_ps_.erase(event.task_id);
+       task_submit_ns_.erase(event.task_id);
+       task_metadata_.erase(event.task_id);
+     }
+-
+-    now_ns_ = until_ns;
+-    bool pending_after_events = sim_->has_pending_work();
+     bool reset_performed = false;
+-    if (!pending_after_events) {
+-      cycle_remainder_ = 0;
+-      if (reset_mode_ == "epoch") {
+-        reset_performed = sim_->reset_idle_state("advance_complete");
+-      }
+-    }
+-
+-    Json::Value response = make_event("advanced");
++    if (!sim_->has_pending_work() && reset_mode_ == "epoch")
++      reset_performed = sim_->reset_idle_state("advance_complete");
++    // Preparing queued work changes readiness but does not advance virtual time.
++    sim_->prepare_reference_work();
++    Json::Value response = make_event(command == "step" ? "stepped" : "advanced");
++    response["now_ps"] = Json::UInt64(now_ps_);
+     response["now_ns"] = Json::UInt64(now_ns_);
+-    response["requested_cycles"] = Json::UInt64(requested_cycles);
++    response["requested_until_ps"] = Json::UInt64(until_ps);
+     response["advanced_cycles"] = Json::UInt64(advanced_cycles);
++    response["internal_edges"] = Json::UInt64(edges);
++    response["elapsed_ps"] = Json::UInt64(now_ps_ - begin_ps);
++    response["stopped_on_done"] = stopped_on_done;
+     response["pending"] = sim_->has_pending_work();
++    response["next_ps"] = sim_->has_pending_work()
++        ? Json::Value(Json::UInt64(sim_->next_event_time_ps())) : Json::Value();
+     response["reset_mode"] = reset_mode_;
+     response["reset_performed"] = reset_performed;
+     send_json(client_fd, response);
+-
+-    std::cout << "[cosim] advance end now_ns=" << now_ns_
+-              << " requested_cycles=" << requested_cycles
+-              << " advanced_cycles=" << advanced_cycles
+-              << " current_cycle=" << sim_->current_cycle()
+-              << " pending=" << (sim_->has_pending_work() ? "true" : "false")
+-              << " done_events=" << events.size()
+-              << " reset_mode=" << reset_mode_
+-              << " reset_performed=" << (reset_performed ? "true" : "false")
+-              << std::endl;
+-  }
+-
+-  unsigned long long cycles_for_delta_ns(unsigned long long delta_ns) {
+-    unsigned long long freq = sim_->core_freq_hz();
+-    if (!freq) return 0;
+-
+-#if defined(__SIZEOF_INT128__)
+-    unsigned __int128 numerator =
+-        static_cast<unsigned __int128>(delta_ns) *
+-            static_cast<unsigned __int128>(freq) +
+-        static_cast<unsigned __int128>(cycle_remainder_);
+-    unsigned long long cycles =
+-        static_cast<unsigned long long>(numerator / 1000000000ULL);
+-    cycle_remainder_ =
+-        static_cast<unsigned long long>(numerator % 1000000000ULL);
+-    return cycles;
+-#else
+-    long double exact =
+-        (static_cast<long double>(delta_ns) *
+-             static_cast<long double>(freq) +
+-         static_cast<long double>(cycle_remainder_)) /
+-        1000000000.0L;
+-    unsigned long long cycles = static_cast<unsigned long long>(exact);
+-    long double remainder =
+-        (exact - static_cast<long double>(cycles)) * 1000000000.0L;
+-    cycle_remainder_ = static_cast<unsigned long long>(remainder);
+-    return cycles;
+-#endif
+   }
+ 
+   accel_sim_framework *sim_;
+   std::string reset_mode_;
+   unsigned long long now_ns_ = 0;
+-  unsigned long long cycle_remainder_ = 0;
++  unsigned long long now_ps_ = 0;
++  std::map<std::string, unsigned long long> task_submit_ps_;
+   std::map<std::string, unsigned long long> task_submit_ns_;
+   std::map<std::string, Json::Value> task_metadata_;
+ };
+@@ -639,8 +601,12 @@
+   accel_sim_framework accel_sim(static_cast<int>(accelsim_argv.size()),
+                                 accelsim_argv.data());
+ 
+-  signal(SIGINT, handle_signal);
+-  signal(SIGTERM, handle_signal);
++  struct sigaction action {};
++  action.sa_handler = handle_signal;
++  sigemptyset(&action.sa_mask);
++  action.sa_flags = 0;  // Interrupt blocking accept/recv instead of restarting them.
++  sigaction(SIGINT, &action, NULL);
++  sigaction(SIGTERM, &action, NULL);
+ 
+   int listen_fd = create_listen_socket(options.host, options.port);
+   if (listen_fd < 0) return 1;
+--- a/gpu-simulator/python_wrapper/python_wrapper.cc
++++ b/gpu-simulator/python_wrapper/python_wrapper.cc
+@@ -12,6 +12,7 @@
+         .def_readonly("submit_cycle", &accel_sim_done_event::submit_cycle)
+         .def_readonly("finish_cycle", &accel_sim_done_event::finish_cycle)
+         .def_readonly("elapsed_cycles", &accel_sim_done_event::elapsed_cycles)
++        .def_readonly("finish_ps", &accel_sim_done_event::finish_ps)
+         .def_readonly("finish_ns", &accel_sim_done_event::finish_ns)
+         .def_readonly("completed_kernels",
+                       &accel_sim_done_event::completed_kernels)

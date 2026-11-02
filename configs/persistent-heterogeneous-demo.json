@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "cluster_config": "heterogeneous-portability-cluster.json",
+  "scheduler": "fcfs_feasible",
+  "time_limit_ps": 1000000000000,
+  "network": {
+    "transport": "tcp",
+    "links": [
+      {
+        "src": "host",
+        "dst": "worker-0",
+        "rate_bps": 1000000000,
+        "delay_ps": 10000000
+      },
+      {
+        "src": "worker-0",
+        "dst": "worker-1",
+        "rate_bps": 1000000000,
+        "delay_ps": 10000000
+      }
+    ]
+  },
+  "traces": {
+    "l1_bw": {
+      "path": "/home/a/accel-sim-framework/hw_run/ubench/11.0/l1_bw_32f/NO_ARGS/traces/kernelslist.g",
+      "profiles": [
+        "v100",
+        "a100"
+      ],
+      "portability_experiment": true
+    }
+  },
+  "jobs": [
+    {
+      "id": "resident-v100",
+      "tenant": "tenant-a",
+      "arrival_ps": 1000000000,
+      "lease": {
+        "gpu_group": [
+          "gpu-0"
+        ],
+        "vram_bytes_per_gpu": 131072,
+        "ram_bytes_per_gpu": 65536
+      },
+      "stages": [
+        {
+          "id": "compute-0",
+          "kind": "gpu",
+          "trace": "l1_bw",
+          "gpu_groups": [
+            [
+              "gpu-0"
+            ]
+          ],
+          "vram_bytes_per_gpu": 65536,
+          "cpu_cores_per_gpu": 1,
+          "depends_on": [],
+          "input_stages": []
+        },
+        {
+          "id": "sync-out",
+          "kind": "network",
+          "src_stage": "compute-0",
+          "dst": "host",
+          "bytes": 4096,
+          "depends_on": [
+            "compute-0"
+          ]
+        },
+        {
+          "id": "sync-in",
+          "kind": "network",
+          "src": "host",
+          "dst": "worker-0",
+          "bytes": 4096,
+          "depends_on": [
+            "sync-out"
+          ]
+        },
+        {
+          "id": "compute-1",
+          "kind": "gpu",
+          "trace": "l1_bw",
+          "gpu_groups": [
+            [
+              "gpu-0"
+            ]
+          ],
+          "vram_bytes_per_gpu": 65536,
+          "cpu_cores_per_gpu": 1,
+          "depends_on": [
+            "sync-in"
+          ],
+          "input_stages": [
+            "sync-in"
+          ]
+        },
+        {
+          "id": "finalize",
+          "kind": "cpu",
+          "node": "host",
+          "duration_ps": 2000000,
+          "cpu_cores": 1,
+          "depends_on": [
+            "compute-1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contender",
+      "tenant": "tenant-b",
+      "arrival_ps": 1000000000,
+      "stages": [
+        {
+          "id": "compute",
+          "kind": "gpu",
+          "trace": "l1_bw",
+          "gpu_groups": [
+            [
+              "gpu-0"
+            ]
+          ],
+          "vram_bytes_per_gpu": 65536,
+          "cpu_cores_per_gpu": 1,
+          "depends_on": [],
+          "input_stages": []
+        }
+      ]
+    },
+    {
+      "id": "a100-portability",
+      "tenant": "tenant-c",
+      "arrival_ps": 1000000000,
+      "lease": {
+        "gpu_group": [
+          "gpu-1"
+        ],
+        "vram_bytes_per_gpu": 65536
+      },
+      "stages": [
+        {
+          "id": "compute",
+          "kind": "gpu",
+          "trace": "l1_bw",
+          "gpu_groups": [
+            [
+              "gpu-1"
+            ]
+          ],
+          "vram_bytes_per_gpu": 65536,
+          "cpu_cores_per_gpu": 1,
+          "depends_on": [],
+          "input_stages": []
+        },
+        {
+          "id": "output",
+          "kind": "network",
+          "src_stage": "compute",
+          "dst": "host",
+          "bytes": 4096,
+          "depends_on": [
+            "compute"
+          ]
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "kind": "synthetic_validation",
+    "a100": "binary-70 Volta ISA replay; not native A100 calibration"
+  }
+}

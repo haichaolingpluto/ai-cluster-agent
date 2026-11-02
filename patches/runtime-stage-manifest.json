@@ -1,0 +1,24 @@
+{
+  "source_sha256": {
+    "runtime/resource-manager.h": "b3fa972ca661c1cc436f3034aedcfc9f1a5e4c11e55cc1997ed06eaeb1bae302",
+    "adapters/ns3/dag-runtime.cc": "75593abb2a02d980a1c78ad99a36226e69b7ff26aa5f39bcf6a2c42b8d6efbc7",
+    "adapters/ns3/gpu-rpc.h": "acd0451ad027e62cec761ac00bfb7eb8ddb2c4d5b5f2567edf1338e32537db9e",
+    "src/ai_cluster_agent/scenario.py": "299ebcd8c000fbb09ba6b1e32137f274bc447c5c571aaf842fbef6eb5485f789",
+    "src/ai_cluster_agent/runner.py": "4bc495ae16fe5c42c00d563f47e1774f08457e9f093b15192d4de0c3bf32ef36",
+    "src/ai_cluster_agent/gpu_service.py": "c4c6bf24b51b69616b34177067a09832f0fae0969736c18a55908ef09097b9ad",
+    "src/ai_cluster_agent/cli.py": "dfce1622154cfcbeee4e14700124a1da8d38253a112e08671c0b38e3a9430df1"
+  },
+  "gpu_progress_fix_source_sha256": "4f5162c2f713016d374d20be4c4d9833eb9d8951e2eb59a17af51e69c0b5dc8b",
+  "gpu_simulator_library_sha256": "2049f13808e771007e09ec05ce4b7e69123056d8527b9c1428d2b6b883fe9a46",
+  "runtime_build": {
+    "ns3_root": "/home/a/ns3/repos/ns-3-allinone/ns-3.37",
+    "source_sha256": {
+      "adapters/ns3/dag-runtime.cc": "75593abb2a02d980a1c78ad99a36226e69b7ff26aa5f39bcf6a2c42b8d6efbc7",
+      "adapters/ns3/gpu-rpc.h": "acd0451ad027e62cec761ac00bfb7eb8ddb2c4d5b5f2567edf1338e32537db9e",
+      "runtime/resource-manager.h": "b3fa972ca661c1cc436f3034aedcfc9f1a5e4c11e55cc1997ed06eaeb1bae302"
+    },
+    "binary_sha256": "08d25e9d3f4766bda03aa85ebbbe68036a6c5ab1ae681a9070e1fe71c27b4b90"
+  },
+  "base_snapshot": "baselines/runtime-stage-pre",
+  "scope": "preserved upstream modifications; only progress baseline reset added to model source"
+}

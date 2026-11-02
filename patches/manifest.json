@@ -1,0 +1,22 @@
+{
+  "base_snapshot": "/home/a/projects/ai-cluster-agent/baselines/20261012T092437869386Z",
+  "accelsim_head": "d3ba55f398ac18f6e1043e897c852c7eef8bb1c0",
+  "gpgpu_head": "a3c52cf6416441bd7aa4a12d25b0bd355c002764",
+  "files": {
+    "/home/a/accel-sim-framework/gpu-simulator/accel-sim.h": "2e0863b4116e64896e80850b4375046f110458030ddca2fa8751e2d13cfc1c23",
+    "/home/a/accel-sim-framework/gpu-simulator/accel-sim.cc": "84e073e0c2a14cd3a94cfeda3bb7cf4d85af3dc37ac495f7f120b49c6f0d0a20",
+    "/home/a/accel-sim-framework/gpu-simulator/cosim_daemon.cc": "e763f9e3ff5b75a528452f8f9bd67fedcaa1e205a04d13bda4e7f717a71804f9",
+    "/home/a/accel-sim-framework/gpu-simulator/python_wrapper/python_wrapper.cc": "cea76c49d924736ce24b183b1c0740a1a5810c33336b2e36494ccd9e29917289",
+    "/home/a/accel-sim-framework/gpu-simulator/gpgpu-sim/src/gpgpu-sim/gpu-sim.h": "4eb83a586dfd7963b49a2ae55052a6cc65a90e3a6c4ea780ee3c0ce5458328a3"
+  },
+  "gpu_binary_sha256": "aa53e912c09a958c656c2b78b3922741dfabe53449dde72e86558e497b471570",
+  "ns3_binary_sha256": "fe6ecbc6287d6924be36760fed16c2e2b279a21929d37bbe2a6139a114e2aa93",
+  "scope": "Patches apply to pre-stage local modified snapshot, not directly to clean upstream HEAD.",
+  "test_input_sha256": {
+    "/home/a/accel-sim-framework/hw_run/ubench/11.0/l1_bw_32f/NO_ARGS/traces/kernelslist.g": "87fdd92868e18b499c6782450c04637ea07e9d53477c1959aefc18ef97472f77",
+    "/home/a/accel-sim-framework/hw_run/ubench/11.0/l1_bw_32f/NO_ARGS/traces/kernel-1.traceg": "ae0ee5afa99785a146cde87ad6517a7389326584b72d1976ca109a2b5cc09c5c",
+    "/home/a/accel-sim-framework/scratch_runs/cosim_repro/two-kernel-task/kernelslist.g": "3798da1a0cf12d0c3714b9dbd073daf3cd05fb78f5f7533902f8dc3b646e19b0",
+    "/home/a/accel-sim-framework/gpu-simulator/gpgpu-sim/configs/tested-cfgs/SM7_QV100/gpgpusim.config": "c7c3e489bb6b00cb8ed836b5a934211d939100ad4d6c7a60de213feabc0463da",
+    "/home/a/accel-sim-framework/gpu-simulator/configs/tested-cfgs/SM7_QV100/trace.config": "19dd14b3a4b6c1a1cb2833bd091f0dbd485ad79336ef7d4b0c9db1f7c46f504e"
+  }
+}

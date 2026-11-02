@@ -1,0 +1,191 @@
+{
+  "schema_version": 1,
+  "cluster_config": "local.json",
+  "scheduler": "fcfs_feasible",
+  "time_limit_ps": 1000000000000,
+  "node_overrides": {
+    "worker-0": {
+      "cpu_cores": 2,
+      "ram_bytes": 1048576
+    },
+    "worker-1": {
+      "cpu_cores": 2,
+      "ram_bytes": 1048576
+    }
+  },
+  "gpu_memory_limits": {
+    "gpu-0": 131072,
+    "gpu-1": 131072
+  },
+  "network": {
+    "transport": "tcp",
+    "links": [
+      {
+        "src": "host",
+        "dst": "worker-0",
+        "rate_bps": 1000000000,
+        "delay_ps": 10000000
+      },
+      {
+        "src": "worker-0",
+        "dst": "worker-1",
+        "rate_bps": 1000000000,
+        "delay_ps": 10000000
+      }
+    ]
+  },
+  "traces": {
+    "l1_bw": {
+      "path": "/home/a/accel-sim-framework/hw_run/ubench/11.0/l1_bw_32f/NO_ARGS/traces/kernelslist.g",
+      "profiles": [
+        "v100"
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "id": "pipeline",
+      "tenant": "tenant-a",
+      "arrival_ps": 1000000000,
+      "deadline_ps": 5000000000,
+      "stages": [
+        {
+          "id": "prepare",
+          "kind": "cpu",
+          "node": "host",
+          "duration_ps": 1000000,
+          "cpu_cores": 2,
+          "ram_bytes": 65536,
+          "depends_on": []
+        },
+        {
+          "id": "input",
+          "kind": "network",
+          "src": "host",
+          "dst": "worker-0",
+          "bytes": 4096,
+          "depends_on": [
+            "prepare"
+          ]
+        },
+        {
+          "id": "compute-a",
+          "kind": "gpu",
+          "depends_on": [
+            "input"
+          ],
+          "gpu_groups": [
+            [
+              "gpu-0"
+            ]
+          ],
+          "trace": "l1_bw",
+          "cpu_cores_per_gpu": 1,
+          "ram_bytes_per_gpu": 32768,
+          "vram_bytes_per_gpu": 65536,
+          "input_stages": [
+            "input"
+          ]
+        },
+        {
+          "id": "transfer",
+          "kind": "network",
+          "src_stage": "compute-a",
+          "dst": "worker-1",
+          "bytes": 65536,
+          "depends_on": [
+            "compute-a"
+          ],
+          "cpu_cores": 1,
+          "ram_bytes": 16384
+        },
+        {
+          "id": "compute-b",
+          "kind": "gpu",
+          "depends_on": [
+            "transfer"
+          ],
+          "gpu_groups": [
+            [
+              "gpu-1"
+            ]
+          ],
+          "trace": "l1_bw",
+          "cpu_cores_per_gpu": 1,
+          "ram_bytes_per_gpu": 32768,
+          "vram_bytes_per_gpu": 65536,
+          "input_stages": [
+            "transfer"
+          ]
+        },
+        {
+          "id": "finalize",
+          "kind": "cpu",
+          "node": "host",
+          "duration_ps": 2000000,
+          "cpu_cores": 1,
+          "ram_bytes": 65536,
+          "depends_on": [
+            "compute-b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "occupier",
+      "tenant": "tenant-b",
+      "arrival_ps": 1000000000,
+      "stages": [
+        {
+          "id": "compute",
+          "kind": "gpu",
+          "depends_on": [],
+          "gpu_groups": [
+            [
+              "gpu-0"
+            ]
+          ],
+          "trace": "l1_bw",
+          "cpu_cores_per_gpu": 1,
+          "ram_bytes_per_gpu": 32768,
+          "vram_bytes_per_gpu": 65536,
+          "input_stages": []
+        }
+      ]
+    },
+    {
+      "id": "gang",
+      "tenant": "tenant-c",
+      "arrival_ps": 1000000000,
+      "stages": [
+        {
+          "id": "ranks",
+          "kind": "gpu",
+          "depends_on": [],
+          "gpu_groups": [
+            [
+              "gpu-0",
+              "gpu-1"
+            ]
+          ],
+          "trace": "l1_bw",
+          "cpu_cores_per_gpu": 1,
+          "ram_bytes_per_gpu": 32768,
+          "vram_bytes_per_gpu": 65536,
+          "input_stages": []
+        },
+        {
+          "id": "join",
+          "kind": "cpu",
+          "node": "worker-0",
+          "duration_ps": 1000000,
+          "cpu_cores": 1,
+          "ram_bytes": 65536,
+          "depends_on": [
+            "ranks"
+          ]
+        }
+      ]
+    }
+  ]
+}

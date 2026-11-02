@@ -1,0 +1,290 @@
+--- a/src/ai_cluster_agent/scenario.py
++++ b/src/ai_cluster_agent/scenario.py
+@@ -5,6 +5,7 @@
+ from pathlib import Path
+ import re
+ from .cli import load_config
++from .trace_catalog import inspect_commandlist,model_binary_version
+ 
+ MAX_TIME = (1 << 63) - 1
+ ID = re.compile(r'^[A-Za-z0-9_.-]+$')
+@@ -35,7 +36,7 @@
+ 
+ def normalize(path, cluster_config_override=None):
+     path=Path(path).resolve(); raw=json.loads(path.read_text())
+-    fields(raw,{'schema_version','cluster_config','scheduler','time_limit_ps','hosts','node_overrides','gpu_memory_limits','network','traces','jobs'}, {'schema_version','cluster_config','network','jobs'},'scenario')
++    fields(raw,{'schema_version','cluster_config','scheduler','time_limit_ps','hosts','node_overrides','gpu_memory_limits','network','traces','jobs','provenance'}, {'schema_version','cluster_config','network','jobs'},'scenario')
+     if raw['schema_version']!=1: raise ValueError('unsupported scenario schema')
+     if not isinstance(raw['cluster_config'],str) or not raw['cluster_config']:raise ValueError('cluster_config path required')
+     cfg_path=Path(cluster_config_override).resolve() if cluster_config_override else (path.parent/raw['cluster_config']).resolve(); cluster=load_config(cfg_path)
+@@ -84,30 +85,43 @@
+     traces={}
+     if not isinstance(raw.get('traces',{}),dict):raise ValueError('traces must be an object')
+     for name,value in raw.get('traces',{}).items():
+-        ident(name,'trace name'); fields(value,{'path','profiles'},{'path','profiles'},'trace binding')
++        ident(name,'trace name'); fields(value,{'path','profiles','portability_experiment'},{'path','profiles'},'trace binding')
+         if not isinstance(value['path'],str) or not value['path']:raise ValueError('trace path required')
+         if not isinstance(value['profiles'],list) or not value['profiles'] or any(not isinstance(p,str) or p not in cluster['gpu_profiles'] for p in value['profiles']): raise ValueError('trace binding needs known compatible profiles')
+         trace=(path.parent/value['path']).resolve()
+-        if not trace.is_file(): raise ValueError(f'trace commandlist missing: {trace}')
+-        kernels=[]
+-        for line in trace.read_text().splitlines():
+-            line=line.strip()
+-            if not line: continue
+-            if line.startswith('MemcpyHtoD,'): continue
+-            kernel=(trace.parent/line).resolve()
+-            if not kernel.is_file(): raise ValueError(f'kernel trace missing: {kernel}')
+-            kernels.append(str(kernel))
+-        if not kernels: raise ValueError('trace has no kernel')
+-        traces[name]={'commandlist':str(trace),'kernel_files':kernels,'declared_profiles':value['profiles']}
++        inspected=inspect_commandlist(trace)
++        portability=value.get('portability_experiment',False)
++        if not isinstance(portability,bool):raise ValueError('portability_experiment must be boolean')
++        model_versions={p:model_binary_version(cluster['gpu_profiles'][p]['gpu_config']) for p in value['profiles']}
++        mismatches={p:v for p,v in model_versions.items() if any(b!=v for b in inspected['binary_versions'])}
++        if mismatches and not portability:raise ValueError('native trace/profile mismatch: explicitly mark portability_experiment or provide matching trace')
++        traces[name]={'commandlist':str(trace),'kernel_files':[k['path'] for k in inspected['kernels']],
++                      'declared_profiles':value['profiles'],'inspection':inspected,
++                      'validation_mode':'cross_isa_portability' if mismatches else 'architecture_tag_aligned',
++                      'model_binary_versions':model_versions,'hardware_accuracy_validated':False}
+     jobs=[];job_ids=set();used_gpus=set()
+     if not isinstance(raw['jobs'],list) or not raw['jobs']: raise ValueError('jobs must be a nonempty array')
+     count=0
+     for job in raw['jobs']:
+-        fields(job,{'id','tenant','arrival_ps','deadline_ps','stages'},{'id','arrival_ps','stages'},'job')
++        fields(job,{'id','tenant','arrival_ps','deadline_ps','stages','lease','source'},{'id','arrival_ps','stages'},'job')
+         jid=ident(job['id'],'job id')
+         if jid in job_ids: raise ValueError('duplicate job id')
+         job_ids.add(jid);arrival=integer(job['arrival_ps'],'arrival_ps',0,limit-1)
+         if not isinstance(job['stages'],list) or not job['stages']: raise ValueError('job needs stages')
++        lease=None
++        if 'lease' in job:
++            l=job['lease'];fields(l,{'gpu_group','cpu_cores_per_gpu','ram_bytes_per_gpu','vram_bytes_per_gpu'},{'gpu_group','vram_bytes_per_gpu'},'job lease')
++            group=l['gpu_group']
++            if not isinstance(group,list) or not group or any(not isinstance(g,str) or g not in gpus for g in group) or len(group)!=len(set(group)):raise ValueError('lease needs unique known GPUs')
++            if len({gpus[g]['profile'] for g in group})!=1:raise ValueError('mixed-profile lease is not yet validated')
++            lease={'gpu_group':group,'cpu_cores_per_gpu':integer(l.get('cpu_cores_per_gpu',0),'lease CPU'),
++                   'ram_bytes_per_gpu':integer(l.get('ram_bytes_per_gpu',0),'lease RAM'),
++                   'vram_bytes_per_gpu':integer(l['vram_bytes_per_gpu'],'lease VRAM',1)}
++            if any(lease['vram_bytes_per_gpu']>gpus[g]['memory_bytes'] for g in group):raise ValueError('lease exceeds VRAM capacity')
++            counts=Counter(gpus[g]['node'] for g in group)
++            lease_hosts={node:{'cpu':lease['cpu_cores_per_gpu']*count,'ram':lease['ram_bytes_per_gpu']*count} for node,count in counts.items()}
++            if any(v['cpu']>nodes[n]['cpu_cores'] or v['ram']>nodes[n]['ram_bytes'] for n,v in lease_hosts.items()):raise ValueError('lease exceeds host capacity')
++        else:lease_hosts={}
+         stages=[];by_id={}
+         for st in job['stages']:
+             if not isinstance(st,dict):raise ValueError('stage must be an object')
+@@ -128,7 +142,8 @@
+             if kind=='cpu':
+                 if st['node'] not in nodes: raise ValueError('unknown CPU node')
+                 s.update(node=st['node'],duration_ps=integer(st['duration_ps'],'duration_ps'),cpu_cores=integer(st['cpu_cores'],'cpu_cores',1),ram_bytes=integer(st.get('ram_bytes',0),'ram_bytes'))
+-                if s['cpu_cores']>nodes[s['node']]['cpu_cores'] or s['ram_bytes']>nodes[s['node']]['ram_bytes']:
++                resident=lease_hosts.get(s['node'],{'cpu':0,'ram':0})
++                if s['cpu_cores']+resident['cpu']>nodes[s['node']]['cpu_cores'] or s['ram_bytes']+resident['ram']>nodes[s['node']]['ram_bytes']:
+                     raise ValueError('CPU stage exceeds node capacity')
+             elif kind=='gpu':
+                 if st['trace'] not in traces: raise ValueError('unknown GPU trace binding')
+@@ -136,13 +151,15 @@
+                 if not isinstance(groups,list) or not groups: raise ValueError('gpu_groups must be nonempty')
+                 s.update(trace=traces[st['trace']]['commandlist'],cpu_cores_per_gpu=integer(st.get('cpu_cores_per_gpu',1),'GPU host CPU'),ram_bytes_per_gpu=integer(st.get('ram_bytes_per_gpu',0),'GPU host RAM'),vram_bytes_per_gpu=integer(st['vram_bytes_per_gpu'],'VRAM',1),gpu_groups=groups,input_stages=st.get('input_stages',[]))
+                 if not isinstance(s['input_stages'],list) or any(not isinstance(i,str) for i in s['input_stages']) or len(s['input_stages'])!=len(set(s['input_stages'])): raise ValueError('invalid input_stages')
++                if lease and any(group!=lease['gpu_group'] for group in groups):raise ValueError('GPU stage must use its fixed job lease group')
++                if lease and s['vram_bytes_per_gpu']>lease['vram_bytes_per_gpu']:raise ValueError('GPU stage VRAM exceeds persistent lease coverage')
+                 for group in groups:
+                     if not isinstance(group,list) or not group or any(not isinstance(g,str) or g not in gpus for g in group) or len(group)!=len(set(group)):
+                         raise ValueError('GPU group must contain unique known GPUs')
+                     if len({gpus[g]['profile'] for g in group})!=1: raise ValueError('mixed-profile gang not yet validated')
+                     per_node=Counter(gpus[g]['node'] for g in group)
+                     if any(s['vram_bytes_per_gpu']>gpus[g]['memory_bytes'] for g in group): raise ValueError('GPU stage exceeds VRAM capacity')
+-                    if any(s['cpu_cores_per_gpu']*n>nodes[node]['cpu_cores'] or s['ram_bytes_per_gpu']*n>nodes[node]['ram_bytes'] for node,n in per_node.items()):
++                    if any(s['cpu_cores_per_gpu']*n+lease_hosts.get(node,{'cpu':0})['cpu']>nodes[node]['cpu_cores'] or s['ram_bytes_per_gpu']*n+lease_hosts.get(node,{'ram':0})['ram']>nodes[node]['ram_bytes'] for node,n in per_node.items()):
+                         raise ValueError('GPU gang exceeds host resources')
+                     if any(gpus[g]['profile'] not in traces[st['trace']]['declared_profiles'] for g in group): raise ValueError('trace profile incompatibility')
+                     used_gpus.update(group)
+@@ -177,9 +194,34 @@
+                     sources={gpus[group[s['src_rank']]]['node'] for group in source['gpu_groups']}
+                 else:sources={s['src']}
+                 if any(src==s['dst'] or not reachable(src,s['dst']) for src in sources):raise ValueError('network flow requires a connected, distinct destination')
+-                if any(s['cpu_cores']>nodes[src]['cpu_cores'] or s['ram_bytes']>nodes[src]['ram_bytes'] for src in sources):raise ValueError('network resources exceed source capacity')
++                if any(s['cpu_cores']+lease_hosts.get(src,{'cpu':0})['cpu']>nodes[src]['cpu_cores'] or s['ram_bytes']+lease_hosts.get(src,{'ram':0})['ram']>nodes[src]['ram_bytes'] for src in sources):raise ValueError('network resources exceed source capacity')
++        if lease:
++            # Close job admission over future host requests. Per-node max stage
++            # demand permits serial progress without cross-job resource cycles.
++            budget={}
++            for stage in stages:
++                demands={}
++                if stage['kind']=='cpu':demands[stage['node']]={'cpu':stage['cpu_cores'],'ram':stage['ram_bytes']}
++                elif stage['kind']=='gpu':
++                    counts=Counter(gpus[g]['node'] for g in lease['gpu_group'])
++                    demands={n:{'cpu':stage['cpu_cores_per_gpu']*count,'ram':stage['ram_bytes_per_gpu']*count} for n,count in counts.items()}
++                else:
++                    node=stage.get('src')
++                    if node is None:node=gpus[lease['gpu_group'][stage['src_rank']]]['node']
++                    demands[node]={'cpu':stage['cpu_cores'],'ram':stage['ram_bytes']}
++                for node,demand in demands.items():
++                    v=budget.setdefault(node,{'cpu':0,'ram':0});v['cpu']=max(v['cpu'],demand['cpu']);v['ram']=max(v['ram'],demand['ram'])
++            for node,demand in budget.items():
++                resident=lease_hosts.get(node,{'cpu':0,'ram':0})
++                if resident['cpu']+demand['cpu']>nodes[node]['cpu_cores'] or resident['ram']+demand['ram']>nodes[node]['ram_bytes']:
++                    raise ValueError('closed job lease exceeds host capacity')
++            lease['stage_host_budget']=budget
+         normalized={'id':jid,'tenant':ident(job.get('tenant','default'),'tenant'),'arrival_ps':arrival,'stages':stages}
++        if lease: normalized['lease']=lease
++        if 'source' in job:
++            if not isinstance(job['source'],dict):raise ValueError('job source must be provenance object')
++            normalized['source']=job['source']
+         if 'deadline_ps' in job: normalized['deadline_ps']=integer(job['deadline_ps'],'deadline_ps',arrival)
+         jobs.append(normalized)
+     if count>55000: raise ValueError('too many stage listener ports')
+-    return cluster,{'schema_version':1,'scheduler':scheduler,'time_limit_ps':limit,'nodes':list(nodes.values()),'gpus':list(gpus.values()),'links':links,'jobs':jobs,'used_gpus':sorted(used_gpus),'trace_inputs':traces,'source_scenario':str(path),'cluster_config':str(cfg_path)}
++    return cluster,{'schema_version':1,'scheduler':scheduler,'time_limit_ps':limit,'nodes':list(nodes.values()),'gpus':list(gpus.values()),'links':links,'jobs':jobs,'used_gpus':sorted(used_gpus),'trace_inputs':traces,'source_scenario':str(path),'cluster_config':str(cfg_path),'provenance':raw.get('provenance',{})}
+--- a/adapters/ns3/dag-runtime.cc
++++ b/adapters/ns3/dag-runtime.cc
+@@ -18,10 +18,11 @@
+   struct Stage {
+     size_t job;Json::Value spec;std::vector<size_t> dependencies;std::string state="pending",lastWait;
+     bool ready=false;uint64_t readyPs=0,startPs=0,finishPs=0;
++    std::map<std::string,HostDemand> borrowedHosts;
+     std::vector<std::string> chosen;size_t remainingRanks=0;
+     Ptr<Socket> listener,tx,rx;uint64_t sent=0,received=0;std::string source;
+   };
+-  struct Job {Json::Value spec;std::vector<size_t> stages;bool arrived=false,done=false;uint64_t finishPs=0;};
++  struct Job {Json::Value spec;std::vector<size_t> stages;bool arrived=false,done=false,leaseActive=false,leaseReleased=false;uint64_t finishPs=0,leaseStartPs=0,leaseEndPs=0;std::string leaseWait;std::map<std::string,HostDemand> stageUsed;};
+   struct Worker {std::unique_ptr<Rpc> rpc;uint64_t edges=0,cycles=0,activePs=0,reservedPs=0;int64_t currentStage=-1;bool rankActive=false;};
+   explicit DagRuntime(Json::Value config):config(std::move(config)),resources(this->config) {
+     for(const auto& j:this->config["jobs"]) {
+@@ -74,6 +75,13 @@
+     for(const auto& job:jobs) {
+       Json::Value j;j["id"]=job.spec["id"];j["tenant"]=job.spec["tenant"];j["arrival_ps"]=job.spec["arrival_ps"];
+       first=std::min(first,job.spec["arrival_ps"].asUInt64());j["status"]=job.done?"done":(job.arrived?"unfinished":"not_arrived");
++      if(job.spec.isMember("lease")) {
++        j["lease"]["gpu_group"]=job.spec["lease"]["gpu_group"];
++        j["lease"]["stage_host_budget"]=job.spec["lease"]["stage_host_budget"];
++        j["lease"]["status"]=job.leaseReleased?"released":(job.leaseActive?"active":"waiting");
++        if(job.leaseActive || job.leaseReleased)j["lease"]["start_ps"]=Json::UInt64(job.leaseStartPs);
++        if(job.leaseReleased)j["lease"]["release_ps"]=Json::UInt64(job.leaseEndPs);
++      }
+       if(job.done) {
+         uint64_t jct=job.finishPs-job.spec["arrival_ps"].asUInt64();j["finish_ps"]=Json::UInt64(job.finishPs);j["jct_ps"]=Json::UInt64(jct);jcts.push_back(jct);sum+=jct;
+         auto tenant=job.spec["tenant"].asString();result["tenants"][tenant]["completed_jobs"]=result["tenants"][tenant]["completed_jobs"].asUInt64()+1;
+@@ -131,8 +139,42 @@
+     auto& predecessor=stages[localStageIds[stages[si].job].at(spec["src_stage"].asString())];
+     return resources.gpus.at(predecessor.chosen.at(spec["src_rank"].asUInt())).node;
+   }
++  size_t LeaseOwner(size_t ji) const {return stages.size()+ji;}
++  void TryLeases() {
++    std::vector<size_t> pending;
++    for(size_t ji=0;ji<jobs.size();ji++)if(jobs[ji].arrived && !jobs[ji].done && jobs[ji].spec.isMember("lease") && !jobs[ji].leaseActive)pending.push_back(ji);
++    std::stable_sort(pending.begin(),pending.end(),[&](size_t a,size_t b){return jobs[a].spec["arrival_ps"].asUInt64()<jobs[b].spec["arrival_ps"].asUInt64();});
++    for(auto ji:pending) {
++      auto& job=jobs[ji];const auto& l=job.spec["lease"];Reservation request;request.vram=l["vram_bytes_per_gpu"].asUInt64();
++      for(const auto& g:l["gpu_group"]) {
++        auto id=g.asString();request.gpus.push_back(id);auto& host=request.hosts[resources.gpus.at(id).node];
++        host.cpu+=l["cpu_cores_per_gpu"].asUInt64();host.ram+=l["ram_bytes_per_gpu"].asUInt64();
++      }
++      for(const auto& node:l["stage_host_budget"].getMemberNames()) {
++        auto& host=request.hosts[node];host.cpu+=l["stage_host_budget"][node]["cpu"].asUInt64();host.ram+=l["stage_host_budget"][node]["ram"].asUInt64();
++      }
++      std::string reason;
++      if(resources.Reserve(LeaseOwner(ji),request,reason)) {
++        job.leaseActive=true;job.leaseStartPs=Now();Event("lease_acquired",job.stages.front());
++      } else if(job.leaseWait!=reason) {job.leaseWait=reason;Event("lease_wait",job.stages.front(),reason);}
++    }
++  }
++  bool ReserveStage(size_t si,const Reservation& request,std::string& reason) {
++    auto& stage=stages[si];auto& job=jobs[stage.job];
++    if(!job.leaseActive)return resources.Reserve(si,request,reason);
++    for(const auto& entry:request.hosts) {
++      const auto& budget=job.spec["lease"]["stage_host_budget"][entry.first];const auto& used=job.stageUsed[entry.first];
++      if(entry.second.cpu>budget["cpu"].asUInt64()-used.cpu){reason="lease_cpu:"+entry.first;return false;}
++      if(entry.second.ram>budget["ram"].asUInt64()-used.ram){reason="lease_ram:"+entry.first;return false;}
++    }
++    Reservation empty;
++    if(!resources.Reserve(si,empty,reason))return false;
++    stage.borrowedHosts=request.hosts;
++    for(const auto& entry:request.hosts){job.stageUsed[entry.first].cpu+=entry.second.cpu;job.stageUsed[entry.first].ram+=entry.second.ram;}
++    return true;
++  }
+   void Pump() {
+-    pumpQueued=false;std::vector<size_t> candidates;
++    pumpQueued=false;TryLeases();std::vector<size_t> candidates;
+     for(size_t si=0;si<stages.size();si++) {
+       auto& st=stages[si];if(st.state!="pending" || !jobs[st.job].arrived)continue;
+       if(!std::all_of(st.dependencies.begin(),st.dependencies.end(),[&](size_t dep){return stages[dep].state=="done";}))continue;
+@@ -141,7 +183,10 @@
+     }
+     std::stable_sort(candidates.begin(),candidates.end(),[&](size_t a,size_t b){return stages[a].readyPs<stages[b].readyPs;});
+     for(auto si:candidates) {
+-      auto& st=stages[si];std::string reason;bool granted=false;Reservation request;
++      auto& st=stages[si];auto& job=jobs[st.job];std::string reason;bool granted=false;Reservation request;
++      if(job.spec.isMember("lease") && !job.leaseActive) {
++        if(st.lastWait!="job_lease"){st.lastWait="job_lease";Event("resource_wait",si,"job_lease");}continue;
++      }
+       auto kind=st.spec["kind"].asString();
+       if(kind=="gpu") {
+         for(const auto& group:st.spec["gpu_groups"]) {
+@@ -150,12 +195,22 @@
+             auto g=id.asString();request.gpus.push_back(g);auto& host=request.hosts[resources.gpus.at(g).node];
+             host.cpu+=st.spec["cpu_cores_per_gpu"].asUInt64();host.ram+=st.spec["ram_bytes_per_gpu"].asUInt64();
+           }
+-          if(resources.Reserve(si,request,reason)){st.chosen=request.gpus;granted=true;break;}
++          auto chosen=request.gpus;
++          if(job.leaseActive) {
++            bool free=true;
++            for(const auto& id:chosen) {
++              if(!resources.Owns(LeaseOwner(st.job),id))throw std::runtime_error("GPU is not owned by this job lease");
++              if(workers.at(id).currentStage!=-1){free=false;reason="gpu_executing:"+id;break;}
++            }
++            if(!free)continue;
++            request.gpus.clear();request.vram=0;  // Borrow resident GPUs; never charge VRAM twice.
++          }
++          if(ReserveStage(si,request,reason)){st.chosen=chosen;granted=true;break;}
+         }
+       } else {
+         std::string node=kind=="cpu"?st.spec["node"].asString():Source(si);
+         request.hosts[node]={st.spec["cpu_cores"].asUInt64(),st.spec["ram_bytes"].asUInt64()};
+-        granted=resources.Reserve(si,request,reason);
++        granted=ReserveStage(si,request,reason);
+       }
+       if(!granted){if(st.lastWait!=reason){st.lastWait=reason;Event("resource_wait",si,reason);}continue;}
+       st.state="running";st.startPs=Now();Event("stage_start",si);
+@@ -170,12 +225,24 @@
+   }
+   void Finish(size_t si) {
+     auto& st=stages.at(si);if(st.state!="running")throw std::runtime_error("duplicate or premature stage finish");
++    for(const auto& entry:st.borrowedHosts) {
++      auto& used=jobs[st.job].stageUsed.at(entry.first);
++      if(used.cpu<entry.second.cpu || used.ram<entry.second.ram)throw std::runtime_error("leased stage resource underflow");
++      used.cpu-=entry.second.cpu;used.ram-=entry.second.ram;
++    }
+     resources.Release(si);st.state="done";st.finishPs=Now();
+-    for(auto& id:st.chosen){auto& w=workers.at(id);w.reservedPs+=Now()-st.startPs;w.currentStage=-1;}
++    for(auto& id:st.chosen){auto& w=workers.at(id);if(!jobs[st.job].leaseActive)w.reservedPs+=Now()-st.startPs;w.currentStage=-1;}
+     Event("stage_done",si);
+     auto& job=jobs[st.job];
+     if(std::all_of(job.stages.begin(),job.stages.end(),[&](size_t s){return stages[s].state=="done";})) {
+-      if(job.done)throw std::runtime_error("duplicate job completion");job.done=true;job.finishPs=Now();finishedJobs++;Event("job_done",si);
++      if(job.done)throw std::runtime_error("duplicate job completion");job.done=true;job.finishPs=Now();finishedJobs++;
++      if(job.leaseActive) {
++        for(const auto& entry:job.stageUsed)if(entry.second.cpu || entry.second.ram)throw std::runtime_error("job released with active stage resources");
++        resources.Release(LeaseOwner(st.job));job.leaseActive=false;job.leaseReleased=true;job.leaseEndPs=Now();
++        for(const auto& g:job.spec["lease"]["gpu_group"])workers.at(g.asString()).reservedPs+=Now()-job.leaseStartPs;
++        Event("lease_released",si);
++      }
++      Event("job_done",si);
+     }
+     if(Complete()){Event("runtime_done");Simulator::Stop();}else RequestPump();
+   }
+--- a/runtime/resource-manager.h
++++ b/runtime/resource-manager.h
+@@ -52,6 +52,10 @@
+     for(const auto& id:found->second.gpus){auto& g=gpus.at(id);g.reserved=false;g.usedVram=0;}
+     allocations.erase(found);Check();
+   }
++  bool Owns(size_t owner,const std::string& gpu) const {
++    auto allocation=allocations.find(owner);
++    return allocation!=allocations.end() && std::find(allocation->second.gpus.begin(),allocation->second.gpus.end(),gpu)!=allocation->second.gpus.end();
++  }
+   bool Empty() const { return allocations.empty(); }
+   Json::Value Snapshot() const {
+     Json::Value value;

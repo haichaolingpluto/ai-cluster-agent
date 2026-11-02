@@ -1,0 +1,13 @@
+--- a/src/gpgpu-sim/gpu-sim.h
++++ b/src/gpgpu-sim/gpu-sim.h
+@@ -587,6 +587,10 @@
+ 
+   void init();
+   void cycle();
++  // Non-mutating timestamp of the next internal clock-domain edge (seconds).
++  double next_clock_time() const {
++    return std::min(std::min(core_time, icnt_time), std::min(l2_time, dram_time));
++  }
+   bool active();
+   bool cycle_insn_cta_max_hit() {
+     return (m_config.gpu_max_cycle_opt && (gpu_tot_sim_cycle + gpu_sim_cycle) >=

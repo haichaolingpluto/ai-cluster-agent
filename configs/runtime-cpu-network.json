@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "cluster_config": "local.json",
+  "scheduler": "fcfs_feasible",
+  "time_limit_ps": 1000000000000,
+  "node_overrides": {
+    "worker-0": {
+      "cpu_cores": 2,
+      "ram_bytes": 1048576
+    },
+    "worker-1": {
+      "cpu_cores": 2,
+      "ram_bytes": 1048576
+    }
+  },
+  "network": {
+    "transport": "tcp",
+    "links": [
+      {
+        "src": "host",
+        "dst": "worker-0",
+        "rate_bps": 1000000000,
+        "delay_ps": 10000000
+      },
+      {
+        "src": "worker-0",
+        "dst": "worker-1",
+        "rate_bps": 1000000000,
+        "delay_ps": 10000000
+      }
+    ]
+  },
+  "traces": {},
+  "jobs": [
+    {
+      "id": "fork-join",
+      "tenant": "tenant-a",
+      "arrival_ps": 1000000000,
+      "stages": [
+        {
+          "id": "left",
+          "kind": "cpu",
+          "node": "worker-0",
+          "duration_ps": 1000000,
+          "cpu_cores": 1,
+          "ram_bytes": 786432,
+          "depends_on": []
+        },
+        {
+          "id": "right",
+          "kind": "cpu",
+          "node": "worker-0",
+          "duration_ps": 2000000,
+          "cpu_cores": 1,
+          "ram_bytes": 786432,
+          "depends_on": []
+        },
+        {
+          "id": "join",
+          "kind": "cpu",
+          "node": "worker-1",
+          "duration_ps": 0,
+          "cpu_cores": 1,
+          "ram_bytes": 65536,
+          "depends_on": [
+            "left",
+            "right"
+          ]
+        },
+        {
+          "id": "input",
+          "kind": "network",
+          "src": "host",
+          "dst": "worker-0",
+          "bytes": 65536,
+          "depends_on": [
+            "join"
+          ]
+        },
+        {
+          "id": "output",
+          "kind": "network",
+          "src": "worker-0",
+          "dst": "worker-1",
+          "bytes": 65536,
+          "depends_on": [
+            "input"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "parallel-flow",
+      "tenant": "tenant-b",
+      "arrival_ps": 1000000000,
+      "stages": [
+        {
+          "id": "flow",
+          "kind": "network",
+          "src": "host",
+          "dst": "worker-1",
+          "bytes": 65536
+        },
+        {
+          "id": "post",
+          "kind": "cpu",
+          "node": "worker-1",
+          "duration_ps": 1000000,
+          "cpu_cores": 1,
+          "ram_bytes": 65536,
+          "depends_on": [
+            "flow"
+          ]
+        }
+      ]
+    }
+  ]
+}

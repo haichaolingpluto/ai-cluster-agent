@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+runs/*
+!runs/.gitkeep
+.env
+
+workloads/raw/
+workloads/derived/
+
+# Large original datasets stay local; keep storage instructions tracked.
+data/*
+!data/README.md
+
+# Local source snapshots and machine-specific generated configurations.
+baselines/
+configs/generated-*.json
+configs/public-pai-workload-*.json

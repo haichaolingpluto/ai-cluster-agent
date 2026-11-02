@@ -1,0 +1,5 @@
+job_name,inst_id,user,status,start_time,end_time
+synthetic-a,a,user-a,Terminated,99,140
+synthetic-b,b,user-b,Terminated,99.01,250
+synthetic-c,c,user-c,Terminated,100,102
+synthetic-d,d,user-d,Failed,101,104

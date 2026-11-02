@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "synthetic_microbenchmark_template",
+  "base_scenario": {
+    "schema_version": 1,
+    "cluster_config": "local.json",
+    "scheduler": "fcfs_feasible",
+    "time_limit_ps": 1000000000000,
+    "network": {
+      "transport": "tcp",
+      "links": [
+        {
+          "src": "host",
+          "dst": "worker-0",
+          "rate_bps": 1000000000,
+          "delay_ps": 10000000
+        },
+        {
+          "src": "worker-0",
+          "dst": "worker-1",
+          "rate_bps": 1000000000,
+          "delay_ps": 10000000
+        }
+      ]
+    },
+    "traces": {
+      "l1_bw": {
+        "path": "/home/a/accel-sim-framework/hw_run/ubench/11.0/l1_bw_32f/NO_ARGS/traces/kernelslist.g",
+        "profiles": [
+          "v100"
+        ]
+      }
+    },
+    "jobs": []
+  },
+  "trace_binding": "l1_bw",
+  "groups_by_gpu_count": {
+    "1": [
+      [
+        "gpu-0"
+      ],
+      [
+        "gpu-1"
+      ]
+    ],
+    "2": [
+      [
+        "gpu-0",
+        "gpu-1"
+      ]
+    ]
+  },
+  "iterations": 2,
+  "resident_vram_bytes_per_gpu": 131072,
+  "execution_vram_bytes_per_gpu": 65536,
+  "synthetic_message_bytes": 4096,
+  "arrival_offset_ps": 1000000000,
+  "resource_model": "declared requests; trace replay and message pattern are synthetic"
+}

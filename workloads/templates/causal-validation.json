@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "status": "design_only",
+  "description": "Input arrival -> GPU stage -> network transfer -> dependent GPU stage; concurrent job contends for resources",
+  "jobs": [
+    {
+      "id": "job-a",
+      "stages": [
+        {
+          "id": "input-a",
+          "kind": "network"
+        },
+        {
+          "id": "compute-a",
+          "kind": "gpu",
+          "depends_on": [
+            "input-a"
+          ],
+          "trace_binding": null
+        },
+        {
+          "id": "transfer-a",
+          "kind": "network",
+          "depends_on": [
+            "compute-a"
+          ]
+        },
+        {
+          "id": "compute-b",
+          "kind": "gpu",
+          "depends_on": [
+            "transfer-a"
+          ],
+          "trace_binding": null
+        }
+      ]
+    }
+  ]
+}

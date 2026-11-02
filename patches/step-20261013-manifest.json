@@ -1,0 +1,22 @@
+{
+  "source_sha256": {
+    "src/ai_cluster_agent/scenario.py": "1730a06365f5c8a3dc46cfbd202b4b772c1913df5f04daca73813f3f6159d59f",
+    "adapters/ns3/dag-runtime.cc": "436407bb99be04cdbcfa52b4710df61961dbf4058541592bc976e2180368500e",
+    "runtime/resource-manager.h": "a87126119a6036a03d39ca437f1e2e05d904a271d49a2d7b0aefd59323797da6",
+    "src/ai_cluster_agent/workload.py": "5baa3b4d526364f166b9b5675aaae48eb1b75d58d9e69f0bbde27b2adff66476",
+    "src/ai_cluster_agent/trace_catalog.py": "3012b7fdbbfcffe0198043d9e0e751ee2c43830a69a7952601797f8f6cd1d624",
+    "scripts/fetch-pai-tables.py": "bdc73c2a81f53cf65d1bab8bb1ebe4f910d993b9a3f56748ec2df04387d91ffb",
+    "scripts/workload-data.py": "3f171c6f80b09480002aea8edd7f24144d6454d67a74e48906220d83efdf41a4"
+  },
+  "runtime_build": {
+    "ns3_root": "/home/a/ns3/repos/ns-3-allinone/ns-3.37",
+    "source_sha256": {
+      "adapters/ns3/dag-runtime.cc": "436407bb99be04cdbcfa52b4710df61961dbf4058541592bc976e2180368500e",
+      "adapters/ns3/gpu-rpc.h": "acd0451ad027e62cec761ac00bfb7eb8ddb2c4d5b5f2567edf1338e32537db9e",
+      "runtime/resource-manager.h": "a87126119a6036a03d39ca437f1e2e05d904a271d49a2d7b0aefd59323797da6"
+    },
+    "binary_sha256": "3ae36623a74727385e3d6d730ff29f8e0a9f01ce3e88d4a4056a72d053b2aa86"
+  },
+  "date": "2026-10-13 Asia/Shanghai",
+  "scope": "persistent leases, closed budgets, provenance, architecture tag checks; no GPU model upgrade"
+}

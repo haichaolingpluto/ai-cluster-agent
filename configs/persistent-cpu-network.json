@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "cluster_config": "local.json",
+  "scheduler": "fcfs_feasible",
+  "time_limit_ps": 1000000000000,
+  "node_overrides": {
+    "worker-0": {
+      "cpu_cores": 2,
+      "ram_bytes": 1048576
+    },
+    "worker-1": {
+      "cpu_cores": 2,
+      "ram_bytes": 1048576
+    }
+  },
+  "network": {
+    "transport": "tcp",
+    "links": [
+      {
+        "src": "host",
+        "dst": "worker-0",
+        "rate_bps": 1000000000,
+        "delay_ps": 10000000
+      },
+      {
+        "src": "worker-0",
+        "dst": "worker-1",
+        "rate_bps": 1000000000,
+        "delay_ps": 10000000
+      }
+    ]
+  },
+  "traces": {},
+  "jobs": [
+    {
+      "id": "resident",
+      "arrival_ps": 1000000000,
+      "lease": {
+        "gpu_group": [
+          "gpu-0"
+        ],
+        "vram_bytes_per_gpu": 65536,
+        "ram_bytes_per_gpu": 65536,
+        "cpu_cores_per_gpu": 0
+      },
+      "stages": [
+        {
+          "id": "prepare",
+          "kind": "cpu",
+          "node": "worker-0",
+          "duration_ps": 1000000,
+          "cpu_cores": 1,
+          "ram_bytes": 0
+        },
+        {
+          "id": "communicate",
+          "kind": "network",
+          "src": "worker-0",
+          "dst": "host",
+          "bytes": 65536,
+          "depends_on": [
+            "prepare"
+          ]
+        },
+        {
+          "id": "finalize",
+          "kind": "cpu",
+          "node": "worker-0",
+          "duration_ps": 1000000,
+          "cpu_cores": 1,
+          "depends_on": [
+            "communicate"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "contender",
+      "arrival_ps": 1000000000,
+      "lease": {
+        "gpu_group": [
+          "gpu-0"
+        ],
+        "vram_bytes_per_gpu": 65536,
+        "ram_bytes_per_gpu": 65536,
+        "cpu_cores_per_gpu": 0
+      },
+      "stages": [
+        {
+          "id": "prepare",
+          "kind": "cpu",
+          "node": "worker-0",
+          "duration_ps": 1000000,
+          "cpu_cores": 1,
+          "ram_bytes": 0
+        },
+        {
+          "id": "communicate",
+          "kind": "network",
+          "src": "worker-0",
+          "dst": "host",
+          "bytes": 65536,
+          "depends_on": [
+            "prepare"
+          ]
+        },
+        {
+          "id": "finalize",
+          "kind": "cpu",
+          "node": "worker-0",
+          "duration_ps": 1000000,
+          "cpu_cores": 1,
+          "depends_on": [
+            "communicate"
+          ]
+        }
+      ]
+    }
+  ]
+}

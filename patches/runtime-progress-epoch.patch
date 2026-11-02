@@ -1,0 +1,12 @@
+--- a/src/gpgpu-sim/gpu-sim.cc
++++ b/src/gpgpu-sim/gpu-sim.cc
+@@ -1251,6 +1251,9 @@
+   partiton_reqs_in_parallel_util = 0;
+   gpu_sim_cycle_parition_util = 0;
+   gpu_sim_insn = 0;
++  // Progress baseline must share the same statistics epoch as its counter.
++  // Otherwise repeated tasks can match a previous epoch and falsely deadlock.
++  last_gpu_sim_insn = 0;
+   m_total_cta_launched = 0;
+   gpu_completed_cta = 0;
+   gpu_occupancy = occupancy_stats();
