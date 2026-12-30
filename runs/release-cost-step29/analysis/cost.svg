@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<title>32 张模拟 GPU，每次最多 5 个候选时的 RSCS 开销</title>
+<rect x="0" y="0" width="1200" height="710" rx="0" fill="#f3f6fa"/>
+<text x="30" y="42" font-size="28" fill="#172c42" font-weight="700" text-anchor="start">为什么 RSCS 少评了候选，调度却更慢？</text>
+<text x="30" y="73" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">32 张模拟 GPU    /    每次最多 5 个候选    /    20 组共 960 个开发作业    /    两种方法都跳过不影响下一块的评分</text>
+<rect x="25" y="95" width="561" height="295" rx="12" fill="white"/>
+<rect x="602" y="95" width="573" height="295" rx="12" fill="white"/>
+<text x="45" y="129" font-size="20" fill="#172c42" font-weight="700" text-anchor="start">① 减少的评分集中在作业较少时</text>
+<text x="45" y="158" font-size="15" fill="#172c42" font-weight="400" text-anchor="start">按当前未完成作业数分组，包含排队作业</text>
+<text x="45" y="195" font-size="15" fill="#164e8a" font-weight="700" text-anchor="start">未完成作业</text>
+<text x="208" y="195" font-size="15" fill="#164e8a" font-weight="700" text-anchor="start">普通搜索</text>
+<text x="338" y="195" font-size="15" fill="#164e8a" font-weight="700" text-anchor="start">RSCS</text>
+<text x="448" y="195" font-size="15" fill="#164e8a" font-weight="700" text-anchor="start">次数差额</text>
+<text x="45" y="239" font-size="17" fill="#172c42" font-weight="400" text-anchor="start">25–48 个</text>
+<text x="208" y="239" font-size="19" fill="#172c42" font-weight="400" text-anchor="start">5,085</text>
+<text x="338" y="239" font-size="19" fill="#172c42" font-weight="400" text-anchor="start">5,177</text>
+<text x="448" y="239" font-size="19" fill="#bd481a" font-weight="700" text-anchor="start">+92</text>
+<text x="45" y="287" font-size="17" fill="#172c42" font-weight="400" text-anchor="start">1–24 个</text>
+<text x="208" y="287" font-size="19" fill="#172c42" font-weight="400" text-anchor="start">6,370</text>
+<text x="338" y="287" font-size="19" fill="#172c42" font-weight="400" text-anchor="start">4,739</text>
+<text x="448" y="287" font-size="19" fill="#04765b" font-weight="700" text-anchor="start">-1,631</text>
+<text x="45" y="331" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">RSCS 单次预测平均耗时分别为 32.5 和 6.5 微秒。</text>
+<text x="45" y="362" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">作业多时，预测要推演更多计算和通信。</text>
+<text x="622" y="129" font-size="20" fill="#172c42" font-weight="700" text-anchor="start">② 构造候选的额外时间抵消了评分节省</text>
+<text x="622" y="158" font-size="15" fill="#172c42" font-weight="400" text-anchor="start">优化前每组 RSCS 减普通搜索，单位为本机毫秒</text>
+<rect x="876" y="178" width="1" height="161" rx="0" fill="#aab7c7"/>
+<text x="622" y="203" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">构造候选</text>
+<rect x="876" y="189" width="178.91696475" height="14" rx="2" fill="#bd481a"/>
+<text x="1148" y="203" font-size="17" fill="#bd481a" font-weight="700" text-anchor="end">+0.504</text>
+<text x="622" y="242" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">复制状态</text>
+<rect x="876" y="228" width="23.78331375000006" height="14" rx="2" fill="#bd481a"/>
+<text x="1148" y="242" font-size="17" fill="#bd481a" font-weight="700" text-anchor="end">+0.067</text>
+<text x="622" y="281" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">准备评分数据</text>
+<rect x="848.4574670000002" y="267" width="27.542532999999764" height="14" rx="2" fill="#04765b"/>
+<text x="1148" y="281" font-size="17" fill="#04765b" font-weight="700" text-anchor="end">-0.078</text>
+<text x="622" y="320" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">执行预测</text>
+<rect x="840.2240762499999" y="306" width="35.775923750000054" height="14" rx="2" fill="#04765b"/>
+<text x="1148" y="320" font-size="17" fill="#04765b" font-weight="700" text-anchor="end">-0.101</text>
+<text x="622" y="362" font-size="15" fill="#172c42" font-weight="400" text-anchor="start">图中列出差额较大的四个环节，完整分项见报告。</text>
+<rect x="25" y="406" width="1150" height="232" rx="12" fill="white"/>
+<text x="45" y="440" font-size="20" fill="#172c42" font-weight="700" text-anchor="start">③ 优化后，RSCS 每组调度耗时减少约四分之一</text>
+<text x="1128" y="440" font-size="15" fill="#172c42" font-weight="400" text-anchor="end">每组累计耗时（本机毫秒）</text>
+<text x="48" y="483" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">旧版 · 普通搜索</text>
+<rect x="220" y="467" width="768.5589362000001" height="18" rx="3" fill="#164e8a"/>
+<text x="999.5589362000001" y="483" font-size="17" fill="#164e8a" font-weight="700" text-anchor="start">17.467</text>
+<text x="48" y="515" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">旧版 · RSCS</text>
+<rect x="220" y="499" width="782.5893284000001" height="18" rx="3" fill="#04765b"/>
+<text x="1013.5893284000001" y="515" font-size="17" fill="#04765b" font-weight="700" text-anchor="start">17.786</text>
+<text x="48" y="561" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">优化版 · 普通搜索</text>
+<rect x="220" y="545" width="601.0422352" height="18" rx="3" fill="#164e8a"/>
+<text x="832.0422352" y="561" font-size="17" fill="#164e8a" font-weight="700" text-anchor="start">13.660</text>
+<text x="48" y="593" font-size="16" fill="#172c42" font-weight="400" text-anchor="start">优化版 · RSCS</text>
+<rect x="220" y="577" width="592.233983" height="18" rx="3" fill="#04765b"/>
+<text x="823.233983" y="593" font-size="17" fill="#04765b" font-weight="700" text-anchor="start">13.460</text>
+<text x="30" y="666" font-size="15" fill="#172c42" font-weight="400" text-anchor="start">上排来自分段计时，下排来自未插入分段计时的独立对照。模拟作业完成时间没有加入本机计时。</text>
+<text x="30" y="692" font-size="15" fill="#172c42" font-weight="400" text-anchor="start">相同策略优化前后的评分、发送和完成记录一致。两种方法优化后的均值差很小，不能据此断言 RSCS 稳定更快。</text>
+</svg>

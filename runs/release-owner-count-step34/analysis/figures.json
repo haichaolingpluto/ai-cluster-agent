@@ -1,0 +1,18 @@
+{
+  "script_sha256": "a6cdbb37bd6bbea6203f02c80184c6822827c8f59e7b85f257568b8c3e232b72",
+  "inputs": {
+    "cell_summary": "db95ba1e9311e72aa29fb02df57a91d47e5dc146f24ba0879b3b57939644ad52",
+    "paired_contrasts": "44aeaa42b9491fafbd360b0dfcc95ea52ae1e4752b432c975d04f1c59872cc89"
+  },
+  "outputs": {
+    "best-cell-baselines.svg": "1005eb6105cca376a89ca5c82453a18cf65c18214271985de01e2c8f7e7b2d02",
+    "grid-improvement-heatmap.svg": "ead25cadc9c5e03ecce2a5fb0a1dc2d42ec3da9126765405ecb1f065aa9181e9",
+    "grid-contrast-search-all.svg": "ac374a2b49638b20f457c6a1eba42589a3e4acc355ce15415b841345478bca84"
+  },
+  "best_cell": {
+    "owner_count": 3,
+    "service": "symmetric",
+    "pressure": "focused",
+    "reduction_percent": 14.867975027447121
+  }
+}

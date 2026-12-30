@@ -1,0 +1,97 @@
+{
+  "scenario": "w48-x1",
+  "split": "development",
+  "prior": "0f7ea72a7a0214fbfa674e0497f40aa1d3438882895f8821063536a5f10ba9e5",
+  "fixed_traces": "fa097bf7e9b7e047e2d22583219c98518ba0db238d15c53f1ee0e879bc69c41d",
+  "history": "73c15454ddc8a08cfef15f350de0dd301ffd96ad4bc720f97aa1c9e2f272f119",
+  "cpus": [
+    2,
+    4,
+    8,
+    10
+  ],
+  "rounds": 7,
+  "code": {
+    "scripts/benchmark-release-budget.py": "3284d7a5ff50998d34cce38c3dafa572ae672afa9632e6e28d278a9e2c95d06c",
+    "src/ai_cluster_agent/release_projection.cpp": "d41746b010bbc25ac8ba4c3cf2f234f69bc594cbcc5d04d7e0b76e7f101a57e6",
+    "src/ai_cluster_agent/release_budget.py": "304c8e2e60e0a7192e0e2eb589d8c331bfb2e2ed4af2461a0611ec1c42eccb6a",
+    "src/ai_cluster_agent/release_search.py": "7db064f5d23022b2edc25e025f43fea474e254e131206c8ccd070e2109ab2e14",
+    "src/ai_cluster_agent/release_attribution.py": "9401c16d887cc3000e86d04df6fa1941b473039022a6103adced21c9d92c0e74",
+    "src/ai_cluster_agent/release_scale.py": "14a5cd080c2d76bf983be8dcda28ec148dd7b1b74a62c3e59be2787c3400bf14",
+    "src/ai_cluster_agent/release_fair.py": "a9b3c3d11ff903c216ba25c93da8fb73df1b70a7fee2bf1b11fa6bfbe0c00933",
+    "scripts/benchmark-release-cost.py": "4ff3a9e6c4a9b3df38e9007380f28e65c359d01c07acc897f62542a71e8d3cd5",
+    "src/ai_cluster_agent/release_cost.py": "3c70b3f9026c654530093c7b2e86de0462dca0bca8e31aa74f98663745caaf2a",
+    "src/ai_cluster_agent/release_cost_fast.py": "343ab44c89f57b53f164e06c9b2bc3996f5071f85712fdc7ff00571dae5ce1df",
+    "scripts/benchmark-release-adaptive.py": "123c0358dc60e756fdbeaaa62167009232009fe4a8e50233fc0090a901dc001f",
+    "src/ai_cluster_agent/release_adaptive.py": "86114970c7185debe4321e7d9739b768d54aa0b6f12a646ef602b86a99a063e7"
+  },
+  "calibration": "34f504de244a7eee4924537d7523c17d2f645e65ee9ad30e9bc8c25e6ff984e0",
+  "tenth_ns": 21,
+  "variants": [
+    "plain_2",
+    "plain_3",
+    "plain_4",
+    "plain_5",
+    "plain_7",
+    "plain_9",
+    "plain_13",
+    "plain_adaptive",
+    "plain_tight",
+    "plain_loose",
+    "plain_wide",
+    "rscs_2",
+    "rscs_3",
+    "rscs_4",
+    "rscs_5",
+    "rscs_7",
+    "rscs_9",
+    "rscs_13",
+    "rscs_adaptive",
+    "rscs_tight",
+    "rscs_loose",
+    "rscs_wide"
+  ],
+  "rules": {
+    "adaptive": [
+      100,
+      3,
+      5
+    ],
+    "tight": [
+      60,
+      3,
+      5
+    ],
+    "loose": [
+      160,
+      3,
+      5
+    ],
+    "wide": [
+      100,
+      3,
+      13
+    ]
+  },
+  "budgets": [
+    2,
+    3,
+    4,
+    5,
+    7,
+    9,
+    13
+  ],
+  "gpu": [
+    8,
+    16,
+    32
+  ],
+  "primary": "rscs_adaptive",
+  "references": [
+    "rscs_5",
+    "plain_13"
+  ],
+  "tolerance_pct": 1.0,
+  "python": "3.10.12"
+}

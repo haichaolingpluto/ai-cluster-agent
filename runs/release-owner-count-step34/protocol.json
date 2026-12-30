@@ -1,0 +1,109 @@
+{
+  "step": 34,
+  "type": "synthetic_owner_count_mechanism_stress",
+  "cells": [
+    {
+      "owner_count": 1,
+      "service": "symmetric",
+      "pressure": "focused",
+      "windows": 20
+    },
+    {
+      "owner_count": 1,
+      "service": "symmetric",
+      "pressure": "distributed",
+      "windows": 20
+    },
+    {
+      "owner_count": 1,
+      "service": "asymmetric",
+      "pressure": "focused",
+      "windows": 20
+    },
+    {
+      "owner_count": 1,
+      "service": "asymmetric",
+      "pressure": "distributed",
+      "windows": 20
+    },
+    {
+      "owner_count": 2,
+      "service": "symmetric",
+      "pressure": "focused",
+      "windows": 20
+    },
+    {
+      "owner_count": 2,
+      "service": "symmetric",
+      "pressure": "distributed",
+      "windows": 20
+    },
+    {
+      "owner_count": 2,
+      "service": "asymmetric",
+      "pressure": "focused",
+      "windows": 20
+    },
+    {
+      "owner_count": 2,
+      "service": "asymmetric",
+      "pressure": "distributed",
+      "windows": 20
+    },
+    {
+      "owner_count": 3,
+      "service": "symmetric",
+      "pressure": "focused",
+      "windows": 20
+    },
+    {
+      "owner_count": 3,
+      "service": "symmetric",
+      "pressure": "distributed",
+      "windows": 20
+    },
+    {
+      "owner_count": 3,
+      "service": "asymmetric",
+      "pressure": "focused",
+      "windows": 20
+    },
+    {
+      "owner_count": 3,
+      "service": "asymmetric",
+      "pressure": "distributed",
+      "windows": 20
+    }
+  ],
+  "input_sha256": "5ec17745aa21ffb44d3f72c177767bb4d5d3f0084ab6358a2a45419844e3f294",
+  "capacity": 24,
+  "initial_owner_jobs": 12,
+  "queued_jobs": 36,
+  "first_six_queue_design": "Each of the first six queued jobs is blocked by the declared owner count. Their owner-order candidate union is exactly six unique non-default orders in every cell.",
+  "pressure_design": "focused: 24 of the remaining 30 queued jobs use owner groups exposed by the first six jobs and six use other groups; distributed: cycle over all 12 groups.",
+  "service_design": "symmetric: 32768 bytes/rank for each initial owner before paired seed jitter; asymmetric: owner 09=8192, owner 10=32768, owner 11=65536, others=32768 before the same jitter.",
+  "seed_rule": "Python random.Random(340000 + seed); identical seed values are paired across all 12 cells; this seed range is separate from step 32.",
+  "policies": [
+    "fifo",
+    "shortest",
+    "gpu_release",
+    "inherit",
+    "release_set",
+    "search_all"
+  ],
+  "parameters": {
+    "capacity": 24,
+    "bandwidth": 4096.0,
+    "chunk_bytes": 16384,
+    "latency": 0.5,
+    "max_wait": 250.0,
+    "k": 6,
+    "l": 3,
+    "epsilon": 0.0,
+    "rollout_budget": 7,
+    "rollout_event_budget": 200000,
+    "skip_forced": true
+  },
+  "candidate_fairness": "FairEngine release_set/search_all share l=3, rollout_budget=7, scorer, prediction, event limits and aging; every decision's actual pool sizes are audited and must match.",
+  "model_boundary": "CPU/synthetic fixed-placement event model with virtual GPUs and one serialized aggregate ring-payload link; no hardware timing or production trace."
+}

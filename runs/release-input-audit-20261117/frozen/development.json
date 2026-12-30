@@ -1,0 +1,1871 @@
+[
+  {
+    "job_id": "a9f7ec0e33e0b4eb1fd13ad1",
+    "arrival_raw": "1113286.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 413506,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "40c3a21e3891d9296e54a6ea",
+    "arrival_raw": "1113749.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 77828,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1500.0",
+        "plan_mem_raw": "48.84765625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "b1e0b1dc58368b5873b3d809",
+    "arrival_raw": "1113759.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 301208,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "2600.0",
+        "plan_mem_raw": "4.8828125",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "80bb7f8249f77a9c8fe4f0b9",
+    "arrival_raw": "1113760.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 404571,
+        "inst_num_raw": "3.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "2600.0",
+        "plan_mem_raw": "19.55078125",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "ab04d324c90aeee834ea9813",
+    "arrival_raw": "1113963.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 82655,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1500.0",
+        "plan_mem_raw": "48.84765625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "5ce1d0ac04844e9462ae606f",
+    "arrival_raw": "1114084.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 502213,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1500.0",
+        "plan_mem_raw": "48.84765625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "1b4cb462645d8d7bb7a3ea77",
+    "arrival_raw": "1114097.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 532301,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "500.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "c60199aac167c9ca006a2256",
+    "arrival_raw": "1114688.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 384206,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "be41c9f1eecf9b4ff7d9c3f5",
+    "arrival_raw": "1114816.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 2590,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "d07b2af02c54eb92280020ee",
+    "arrival_raw": "1115156.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 402583,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "2c1b1c5d83111b09b395fd5a",
+    "arrival_raw": "1116292.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 16931,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "a0dfbd0be1ceb6f47dcdc892",
+    "arrival_raw": "1116299.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 496160,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "ba7b91185218b345a8096ee2",
+    "arrival_raw": "1116962.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 217203,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "df56361f68ee3d21f9a3f658",
+    "arrival_raw": "1116981.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 407559,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "1200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "0ef2bfd78124571e6481cc2d",
+    "arrival_raw": "1117060.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 416763,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "800.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "bab6d336820b30d2bfd075ee",
+    "arrival_raw": "1117067.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 557020,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "800.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "f5301b03e7b6f59efa82094b",
+    "arrival_raw": "1117594.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 439100,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "24.4140625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "4f61940d7edf6d70880c2861",
+    "arrival_raw": "1117780.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 115989,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "159a8ccbaf5e2059d030c10b",
+    "arrival_raw": "1117915.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 298738,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 299510,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "0e73bdf2aeb7ca728d2adccb",
+    "arrival_raw": "1117917.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 435866,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 436979,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "61035ae3f4a9d6d72a1fbe98",
+    "arrival_raw": "1117975.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 490537,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "5008b2f92d648a655d5f91ec",
+    "arrival_raw": "1118092.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 93321,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "3e9f0439fed86a4b339e8288",
+    "arrival_raw": "1118200.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 59370,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 59444,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "f912e27a269d91588372a95f",
+    "arrival_raw": "1118209.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 169362,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "77b7fb7d7cb1bb7c53e9e6a2",
+    "arrival_raw": "1118215.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 323380,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 324322,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "814e5e078bf3e2badd9f0393",
+    "arrival_raw": "1118232.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 248235,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 248753,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "887ff0453149243b0e09bd8a",
+    "arrival_raw": "1118327.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 183064,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "37d9bcff7816e989c2a38c98",
+    "arrival_raw": "1118333.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 36345,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 37393,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "f8c49d91922f8393e66f9e7c",
+    "arrival_raw": "1118394.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 155978,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "334fad13cba61230e434b7a6",
+    "arrival_raw": "1118400.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 8249,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 8711,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "11dd5e9ca0d5f4a95f72e834",
+    "arrival_raw": "1118413.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 514263,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 515364,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "5c3bf7e7e8e48e5cfec78000",
+    "arrival_raw": "1118439.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 51750,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 51817,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "b045cc9d1ea10b31a182c04d",
+    "arrival_raw": "1118444.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 70473,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "6f6ba44e1b56bbb30ab6dcbe",
+    "arrival_raw": "1118465.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 422090,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "8dbfd8d726538dfa8393d231",
+    "arrival_raw": "1118491.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 471746,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 472771,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "3e57f22ad6586947acd1414b",
+    "arrival_raw": "1118511.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 379638,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 380702,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "970dc6231b9ddeba10ef9289",
+    "arrival_raw": "1118549.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 15063,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "8850ee919430b451d0d493c6",
+    "arrival_raw": "1118568.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 201613,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 201836,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "558b1a68e9cf9f48e9169c9a",
+    "arrival_raw": "1118570.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 486159,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 486479,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "7441d3afe228e60dcb660cc2",
+    "arrival_raw": "1118572.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 300120,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "fad9ef61bb11165845d56a66",
+    "arrival_raw": "1118589.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 315594,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 316122,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "fba3bd40b290606cba29244a",
+    "arrival_raw": "1118590.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 318657,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 318746,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "8c4af2e67540dce39c80803c",
+    "arrival_raw": "1118621.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 462280,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "2ff98bb48a9854c7043ab1cc",
+    "arrival_raw": "1118628.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 180630,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 180959,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "646d3c5ae2c8a711542cf6b0",
+    "arrival_raw": "1118638.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 426202,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 426239,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "8d45bd6414dbe25d06e360ad",
+    "arrival_raw": "1118641.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 532998,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 533863,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "3fec6c8452cf6b2e4a89823e",
+    "arrival_raw": "1118677.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 114683,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "28b3ebf909103abe79a63332",
+    "arrival_raw": "1118691.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 207706,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 207988,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "00d767cd247b326a4c871d37",
+    "arrival_raw": "1118696.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 347609,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 348592,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "50e2deaf8482d6fae062ecc7",
+    "arrival_raw": "1118699.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 253761,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "2e6b82a2753a61c155f4b2ff",
+    "arrival_raw": "1118702.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 109888,
+        "inst_num_raw": "3.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "300.0",
+        "plan_mem_raw": "3.90625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "2be7cae10fdf41443d3cacf3",
+    "arrival_raw": "1118737.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 407801,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "1.953125",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "ae00159a29ec874fe8081727",
+    "arrival_raw": "1118739.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 515731,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 516008,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "66933b691f20800cbbdee843",
+    "arrival_raw": "1118782.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 535096,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "7a8d3d8a97e28a22dd316266",
+    "arrival_raw": "1118890.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 193924,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 194598,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "c87bc847d597a3cbf1b403b6",
+    "arrival_raw": "1118950.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 378771,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 379463,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "a22ef0aa451254cc3999ae78",
+    "arrival_raw": "1118968.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 95952,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "4564fdedeefb2c1b995a0e51",
+    "arrival_raw": "1118970.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 362485,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 363934,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "ae1d11c21c4012a9bc31a62b",
+    "arrival_raw": "1118988.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 75975,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 76517,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "77da36b734d0bf6fdd8e7bde",
+    "arrival_raw": "1119040.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 362487,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 363752,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "5d38eeaa33b06027449dc92a",
+    "arrival_raw": "1119060.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 2010,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 2390,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "35950f9cd62d6028e7546121",
+    "arrival_raw": "1119074.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 548598,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "fc7b213d12554f2c6a2d38c1",
+    "arrival_raw": "1119179.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 126621,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "1e40bba78c7e9f0817d0cf81",
+    "arrival_raw": "1119262.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 29013,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "3.90625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "839bfe0dcdbf978fcd29f1ac",
+    "arrival_raw": "1119345.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 204979,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "715cad8af65bdb3efedd91a0",
+    "arrival_raw": "1119363.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 142786,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 142925,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "2db809e849c03d05f95a1964",
+    "arrival_raw": "1119386.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 330485,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 331606,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "aa11f75eb4935d0befa9a25d",
+    "arrival_raw": "1119451.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 28036,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 28730,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "5bbbf7d9852f3e75c3b70920",
+    "arrival_raw": "1119554.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 339274,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 339686,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "c0a0db9dac4c5a7aef3a6b88",
+    "arrival_raw": "1119734.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 473967,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 474207,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "cfb7ef6acb211410dff4452e",
+    "arrival_raw": "1119797.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 126816,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "47eaa2327521a3a35c611e20",
+    "arrival_raw": "1119852.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 507116,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 507784,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "7cb34263c89ed84d113f2add",
+    "arrival_raw": "1119867.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 100667,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "83b991c9dddea1ac35399546",
+    "arrival_raw": "1119897.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 194532,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "400.0",
+        "plan_mem_raw": "4.8828125",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "f5b03e383c837f6218699ee2",
+    "arrival_raw": "1120086.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 385968,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 386654,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "3730458c695fa02d599774a7",
+    "arrival_raw": "1120175.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 286831,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 288597,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "96b86b941726ead37b74e1d2",
+    "arrival_raw": "1120265.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 389248,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      },
+      {
+        "task_name": "ps",
+        "source_line": 390422,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "c36c91b12403b6e61cbf62ee",
+    "arrival_raw": "1120274.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 417862,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "27d7c142bcf3a38f972c1c94",
+    "arrival_raw": "1120545.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 453811,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "a5126e5c08eaedf335a58ae5",
+    "arrival_raw": "1120717.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 350823,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "dcebbc2b214202e61b000ff0",
+    "arrival_raw": "1120820.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 411369,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "11c21002f8ebe9e0f86499d7",
+    "arrival_raw": "1121288.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 430310,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "8e7973f0d9e1b2d730d1968f",
+    "arrival_raw": "1121310.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 195184,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "1543ffbdc60ff528aa0bd4a9",
+    "arrival_raw": "1121642.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 249332,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "c39442eef3258de472dff170",
+    "arrival_raw": "1121681.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 458543,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 458844,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "3eda338ff318800cce8f4c91",
+    "arrival_raw": "1121714.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 36153,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "94144ab04e12241a50a15b8d",
+    "arrival_raw": "1121786.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 264765,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "f46f2372713fa3b847a224c0",
+    "arrival_raw": "1121795.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 310674,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "9.765625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "54642892b6785d5591dea685",
+    "arrival_raw": "1121847.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 456867,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "ec6104cff0462fe356cb9a0f",
+    "arrival_raw": "1121847.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 275905,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "8346cc860317aada24087c82",
+    "arrival_raw": "1122167.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 101522,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "2b67e14ef8374d26509c79e4",
+    "arrival_raw": "1122179.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 378801,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "f223103f71f21d33d1b039dc",
+    "arrival_raw": "1122200.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 270367,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "a79a5b7946c21ed82ac3edba",
+    "arrival_raw": "1122205.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 487141,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "8f60588c75cc92344b41a7ea",
+    "arrival_raw": "1122216.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 334021,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "d6a5eaae0a87702f3cc476e0",
+    "arrival_raw": "1122234.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 119634,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  }
+]

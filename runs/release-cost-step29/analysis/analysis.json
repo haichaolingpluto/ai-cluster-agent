@@ -1,0 +1,16 @@
+{
+  "files": {
+    "summary.csv": "279e35978066649fa51e5c2053863972000ddd16abebf11d3e72fd30da15d4dc",
+    "windows.csv": "821c2909085e5fe945a8175146d9e050cd6b078dbe835343aeb5bb69c61c83a2",
+    "contrasts.csv": "ef76090b77a9817e81090f2f2fdc70353116771cbf714954f27f3f6c9cd20047"
+  },
+  "script": "6c579c505a232f274b727f9b83a7c680c98a546e24920a98331e32947a93a312",
+  "numpy": "2.2.6",
+  "bootstrap_draws": 10000,
+  "seed": 29,
+  "sources": {
+    "diagnosis": "5e2c6401a093c7b5515edc35acb56bbe89b559c30333f318e89d7930db576c8f",
+    "optimization": "0f7ea72a7a0214fbfa674e0497f40aa1d3438882895f8821063536a5f10ba9e5",
+    "stages": "5d49ae2e60786da83a5eb78f89f43804b9fac440acecb56f81744499bf361645"
+  }
+}

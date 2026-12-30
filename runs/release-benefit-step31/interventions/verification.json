@@ -1,0 +1,74 @@
+{
+  "script": "ec3870496d9b3a1a4400052f4f5250c4db0e7ab7d18f4e08df3bf668673cabe8",
+  "primary": "8e7e5fba254059ce9dac207ce189d1646c887f4af4a385d20954de226e71d487",
+  "changes": "b3cff8b0c1001f6a2dd5722699e6717dc910f8fb0807ad055d886bdd98d8b401",
+  "raw": "c4678d7e887f4df9dd24c6299985c0e5ba504ea7533bdc7004cb4d4ec2357286",
+  "summary": [
+    {
+      "gpu": 8,
+      "reason": "no_gain",
+      "count": 29,
+      "windows": 12,
+      "better": 6,
+      "tie": 0,
+      "worse": 23,
+      "min_delta": -21.018798828125014,
+      "max_delta": 12.118022216796879
+    },
+    {
+      "gpu": 8,
+      "reason": "continue",
+      "count": 4,
+      "windows": 3,
+      "better": 4,
+      "tie": 0,
+      "worse": 0,
+      "min_delta": -5.569539388020833,
+      "max_delta": -1.8619384765625
+    },
+    {
+      "gpu": 16,
+      "reason": "no_gain",
+      "count": 61,
+      "windows": 13,
+      "better": 16,
+      "tie": 0,
+      "worse": 45,
+      "min_delta": -29.33974703776036,
+      "max_delta": 15.719136555989584
+    },
+    {
+      "gpu": 16,
+      "reason": "continue",
+      "count": 6,
+      "windows": 5,
+      "better": 1,
+      "tie": 1,
+      "worse": 4,
+      "min_delta": -0.09419759114583275,
+      "max_delta": 7.706728255208337
+    },
+    {
+      "gpu": 32,
+      "reason": "no_gain",
+      "count": 74,
+      "windows": 14,
+      "better": 14,
+      "tie": 2,
+      "worse": 58,
+      "min_delta": -10.572306315104157,
+      "max_delta": 2.6875203450520835
+    },
+    {
+      "gpu": 32,
+      "reason": "continue",
+      "count": 20,
+      "windows": 9,
+      "better": 16,
+      "tie": 0,
+      "worse": 4,
+      "min_delta": -23.98351033528645,
+      "max_delta": 9.714548746744791
+    }
+  ]
+}

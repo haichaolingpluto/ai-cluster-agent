@@ -1,0 +1,1682 @@
+{
+  "w48-x2-019.json.gz": {
+    "inherit": {
+      "host_decision_ns": 29191827,
+      "max_host_decision_ns": 608147
+    },
+    "release_set": {
+      "host_decision_ns": 18194221936,
+      "max_host_decision_ns": 566359690
+    },
+    "search_all": {
+      "host_decision_ns": 24623892002,
+      "max_host_decision_ns": 782619568
+    }
+  },
+  "w48-x2-018.json.gz": {
+    "inherit": {
+      "host_decision_ns": 39626031,
+      "max_host_decision_ns": 888742
+    },
+    "release_set": {
+      "host_decision_ns": 12667965722,
+      "max_host_decision_ns": 450179370
+    },
+    "search_all": {
+      "host_decision_ns": 12874331457,
+      "max_host_decision_ns": 487310556
+    }
+  },
+  "w48-x2-017.json.gz": {
+    "inherit": {
+      "host_decision_ns": 46364437,
+      "max_host_decision_ns": 903656
+    },
+    "release_set": {
+      "host_decision_ns": 15338960665,
+      "max_host_decision_ns": 512375729
+    },
+    "search_all": {
+      "host_decision_ns": 19174453998,
+      "max_host_decision_ns": 559593772
+    }
+  },
+  "w48-x2-016.json.gz": {
+    "inherit": {
+      "host_decision_ns": 33689064,
+      "max_host_decision_ns": 672217
+    },
+    "release_set": {
+      "host_decision_ns": 20914990686,
+      "max_host_decision_ns": 717804246
+    },
+    "search_all": {
+      "host_decision_ns": 25994609558,
+      "max_host_decision_ns": 1077082734
+    }
+  },
+  "w48-x2-015.json.gz": {
+    "inherit": {
+      "host_decision_ns": 35527160,
+      "max_host_decision_ns": 687282
+    },
+    "release_set": {
+      "host_decision_ns": 5423661753,
+      "max_host_decision_ns": 848621649
+    },
+    "search_all": {
+      "host_decision_ns": 5623689248,
+      "max_host_decision_ns": 896097264
+    }
+  },
+  "w48-x2-014.json.gz": {
+    "inherit": {
+      "host_decision_ns": 39590476,
+      "max_host_decision_ns": 2217187
+    },
+    "release_set": {
+      "host_decision_ns": 8357708228,
+      "max_host_decision_ns": 313701612
+    },
+    "search_all": {
+      "host_decision_ns": 10245975591,
+      "max_host_decision_ns": 329094605
+    }
+  },
+  "w48-x2-013.json.gz": {
+    "inherit": {
+      "host_decision_ns": 28481267,
+      "max_host_decision_ns": 877645
+    },
+    "release_set": {
+      "host_decision_ns": 14753924059,
+      "max_host_decision_ns": 589466715
+    },
+    "search_all": {
+      "host_decision_ns": 16009056082,
+      "max_host_decision_ns": 647464675
+    }
+  },
+  "w48-x2-012.json.gz": {
+    "inherit": {
+      "host_decision_ns": 41743375,
+      "max_host_decision_ns": 2792985
+    },
+    "release_set": {
+      "host_decision_ns": 18208420741,
+      "max_host_decision_ns": 459342396
+    },
+    "search_all": {
+      "host_decision_ns": 22814139870,
+      "max_host_decision_ns": 641092887
+    }
+  },
+  "w48-x2-011.json.gz": {
+    "inherit": {
+      "host_decision_ns": 13732381,
+      "max_host_decision_ns": 963604
+    },
+    "release_set": {
+      "host_decision_ns": 7672566760,
+      "max_host_decision_ns": 345579396
+    },
+    "search_all": {
+      "host_decision_ns": 7903516157,
+      "max_host_decision_ns": 322539162
+    }
+  },
+  "w48-x2-010.json.gz": {
+    "inherit": {
+      "host_decision_ns": 13208046,
+      "max_host_decision_ns": 852718
+    },
+    "release_set": {
+      "host_decision_ns": 3948372737,
+      "max_host_decision_ns": 328014883
+    },
+    "search_all": {
+      "host_decision_ns": 4539170147,
+      "max_host_decision_ns": 296704027
+    }
+  },
+  "w48-x2-009.json.gz": {
+    "inherit": {
+      "host_decision_ns": 15003941,
+      "max_host_decision_ns": 510726
+    },
+    "release_set": {
+      "host_decision_ns": 11390173204,
+      "max_host_decision_ns": 518896295
+    },
+    "search_all": {
+      "host_decision_ns": 10590860756,
+      "max_host_decision_ns": 499127365
+    }
+  },
+  "w48-x2-008.json.gz": {
+    "inherit": {
+      "host_decision_ns": 24361232,
+      "max_host_decision_ns": 668052
+    },
+    "release_set": {
+      "host_decision_ns": 9652030762,
+      "max_host_decision_ns": 512902584
+    },
+    "search_all": {
+      "host_decision_ns": 9313142409,
+      "max_host_decision_ns": 434430976
+    }
+  },
+  "w48-x2-007.json.gz": {
+    "inherit": {
+      "host_decision_ns": 16933897,
+      "max_host_decision_ns": 647401
+    },
+    "release_set": {
+      "host_decision_ns": 12624202153,
+      "max_host_decision_ns": 681389001
+    },
+    "search_all": {
+      "host_decision_ns": 18275318080,
+      "max_host_decision_ns": 610268890
+    }
+  },
+  "w48-x2-006.json.gz": {
+    "inherit": {
+      "host_decision_ns": 21655575,
+      "max_host_decision_ns": 646355
+    },
+    "release_set": {
+      "host_decision_ns": 16963586803,
+      "max_host_decision_ns": 595223914
+    },
+    "search_all": {
+      "host_decision_ns": 17131640789,
+      "max_host_decision_ns": 605092014
+    }
+  },
+  "w48-x2-005.json.gz": {
+    "inherit": {
+      "host_decision_ns": 43501144,
+      "max_host_decision_ns": 6775949
+    },
+    "release_set": {
+      "host_decision_ns": 21122972130,
+      "max_host_decision_ns": 1230312240
+    },
+    "search_all": {
+      "host_decision_ns": 22323779500,
+      "max_host_decision_ns": 1310645758
+    }
+  },
+  "w48-x2-004.json.gz": {
+    "inherit": {
+      "host_decision_ns": 51541828,
+      "max_host_decision_ns": 6705512
+    },
+    "release_set": {
+      "host_decision_ns": 9782243841,
+      "max_host_decision_ns": 443216826
+    },
+    "search_all": {
+      "host_decision_ns": 9760416493,
+      "max_host_decision_ns": 444735518
+    }
+  },
+  "w48-x2-003.json.gz": {
+    "inherit": {
+      "host_decision_ns": 37000451,
+      "max_host_decision_ns": 1918137
+    },
+    "release_set": {
+      "host_decision_ns": 18192310086,
+      "max_host_decision_ns": 1102616303
+    },
+    "search_all": {
+      "host_decision_ns": 18241187903,
+      "max_host_decision_ns": 1094820647
+    }
+  },
+  "w48-x2-002.json.gz": {
+    "inherit": {
+      "host_decision_ns": 32715599,
+      "max_host_decision_ns": 1601446
+    },
+    "release_set": {
+      "host_decision_ns": 27597118980,
+      "max_host_decision_ns": 685792782
+    },
+    "search_all": {
+      "host_decision_ns": 21131170888,
+      "max_host_decision_ns": 698479899
+    }
+  },
+  "w48-x2-001.json.gz": {
+    "inherit": {
+      "host_decision_ns": 29030674,
+      "max_host_decision_ns": 689396
+    },
+    "release_set": {
+      "host_decision_ns": 24536352036,
+      "max_host_decision_ns": 808944793
+    },
+    "search_all": {
+      "host_decision_ns": 25102747044,
+      "max_host_decision_ns": 839367426
+    }
+  },
+  "w48-x2-000.json.gz": {
+    "inherit": {
+      "host_decision_ns": 34038737,
+      "max_host_decision_ns": 626726
+    },
+    "release_set": {
+      "host_decision_ns": 25774308486,
+      "max_host_decision_ns": 845602565
+    },
+    "search_all": {
+      "host_decision_ns": 27260011514,
+      "max_host_decision_ns": 875487576
+    }
+  },
+  "w48-x1-019.json.gz": {
+    "inherit": {
+      "host_decision_ns": 19855216,
+      "max_host_decision_ns": 4995650
+    },
+    "release_set": {
+      "host_decision_ns": 4287927120,
+      "max_host_decision_ns": 525073621
+    },
+    "search_all": {
+      "host_decision_ns": 4308890212,
+      "max_host_decision_ns": 520496049
+    }
+  },
+  "w48-x1-018.json.gz": {
+    "inherit": {
+      "host_decision_ns": 20851774,
+      "max_host_decision_ns": 3447645
+    },
+    "release_set": {
+      "host_decision_ns": 1695969726,
+      "max_host_decision_ns": 340727616
+    },
+    "search_all": {
+      "host_decision_ns": 1680626808,
+      "max_host_decision_ns": 342354294
+    }
+  },
+  "w48-x1-017.json.gz": {
+    "inherit": {
+      "host_decision_ns": 20833230,
+      "max_host_decision_ns": 2808336
+    },
+    "release_set": {
+      "host_decision_ns": 7167253032,
+      "max_host_decision_ns": 294068045
+    },
+    "search_all": {
+      "host_decision_ns": 7277528798,
+      "max_host_decision_ns": 277762488
+    }
+  },
+  "w48-x1-016.json.gz": {
+    "inherit": {
+      "host_decision_ns": 15245929,
+      "max_host_decision_ns": 757664
+    },
+    "release_set": {
+      "host_decision_ns": 6210136498,
+      "max_host_decision_ns": 465319152
+    },
+    "search_all": {
+      "host_decision_ns": 4666743015,
+      "max_host_decision_ns": 463644892
+    }
+  },
+  "w48-x1-015.json.gz": {
+    "inherit": {
+      "host_decision_ns": 16314049,
+      "max_host_decision_ns": 2435853
+    },
+    "release_set": {
+      "host_decision_ns": 1068534239,
+      "max_host_decision_ns": 141781311
+    },
+    "search_all": {
+      "host_decision_ns": 1052941152,
+      "max_host_decision_ns": 156662631
+    }
+  },
+  "w48-x1-014.json.gz": {
+    "inherit": {
+      "host_decision_ns": 21549208,
+      "max_host_decision_ns": 4958858
+    },
+    "release_set": {
+      "host_decision_ns": 3071163632,
+      "max_host_decision_ns": 242613253
+    },
+    "search_all": {
+      "host_decision_ns": 3033666401,
+      "max_host_decision_ns": 243701171
+    }
+  },
+  "w48-x1-013.json.gz": {
+    "inherit": {
+      "host_decision_ns": 15461715,
+      "max_host_decision_ns": 791299
+    },
+    "release_set": {
+      "host_decision_ns": 2255671943,
+      "max_host_decision_ns": 491917987
+    },
+    "search_all": {
+      "host_decision_ns": 2606236231,
+      "max_host_decision_ns": 576387444
+    }
+  },
+  "w48-x1-012.json.gz": {
+    "inherit": {
+      "host_decision_ns": 16410306,
+      "max_host_decision_ns": 616437
+    },
+    "release_set": {
+      "host_decision_ns": 6521653175,
+      "max_host_decision_ns": 380329882
+    },
+    "search_all": {
+      "host_decision_ns": 6366513647,
+      "max_host_decision_ns": 358181221
+    }
+  },
+  "w48-x1-011.json.gz": {
+    "inherit": {
+      "host_decision_ns": 10460835,
+      "max_host_decision_ns": 670674
+    },
+    "release_set": {
+      "host_decision_ns": 1662833069,
+      "max_host_decision_ns": 202607823
+    },
+    "search_all": {
+      "host_decision_ns": 1923668189,
+      "max_host_decision_ns": 206303839
+    }
+  },
+  "w48-x1-010.json.gz": {
+    "inherit": {
+      "host_decision_ns": 8512433,
+      "max_host_decision_ns": 904445
+    },
+    "release_set": {
+      "host_decision_ns": 2164124350,
+      "max_host_decision_ns": 325862204
+    },
+    "search_all": {
+      "host_decision_ns": 2150163526,
+      "max_host_decision_ns": 307792797
+    }
+  },
+  "w48-x1-009.json.gz": {
+    "inherit": {
+      "host_decision_ns": 8347260,
+      "max_host_decision_ns": 492308
+    },
+    "release_set": {
+      "host_decision_ns": 493315977,
+      "max_host_decision_ns": 144701491
+    },
+    "search_all": {
+      "host_decision_ns": 500012376,
+      "max_host_decision_ns": 144106919
+    }
+  },
+  "w48-x1-008.json.gz": {
+    "inherit": {
+      "host_decision_ns": 17980411,
+      "max_host_decision_ns": 3999196
+    },
+    "release_set": {
+      "host_decision_ns": 3307019796,
+      "max_host_decision_ns": 362076576
+    },
+    "search_all": {
+      "host_decision_ns": 3317106759,
+      "max_host_decision_ns": 339717691
+    }
+  },
+  "w48-x1-007.json.gz": {
+    "inherit": {
+      "host_decision_ns": 14742022,
+      "max_host_decision_ns": 4542456
+    },
+    "release_set": {
+      "host_decision_ns": 2600167868,
+      "max_host_decision_ns": 340479180
+    },
+    "search_all": {
+      "host_decision_ns": 2628261499,
+      "max_host_decision_ns": 352871513
+    }
+  },
+  "w48-x1-006.json.gz": {
+    "inherit": {
+      "host_decision_ns": 15579335,
+      "max_host_decision_ns": 1837006
+    },
+    "release_set": {
+      "host_decision_ns": 3705667716,
+      "max_host_decision_ns": 356664856
+    },
+    "search_all": {
+      "host_decision_ns": 6165377585,
+      "max_host_decision_ns": 372455313
+    }
+  },
+  "w48-x1-005.json.gz": {
+    "inherit": {
+      "host_decision_ns": 18749992,
+      "max_host_decision_ns": 1043758
+    },
+    "release_set": {
+      "host_decision_ns": 3212788148,
+      "max_host_decision_ns": 325784734
+    },
+    "search_all": {
+      "host_decision_ns": 3220481451,
+      "max_host_decision_ns": 315428986
+    }
+  },
+  "w48-x1-004.json.gz": {
+    "inherit": {
+      "host_decision_ns": 31979017,
+      "max_host_decision_ns": 7234459
+    },
+    "release_set": {
+      "host_decision_ns": 2743796654,
+      "max_host_decision_ns": 245553569
+    },
+    "search_all": {
+      "host_decision_ns": 2679346208,
+      "max_host_decision_ns": 247886714
+    }
+  },
+  "w48-x1-003.json.gz": {
+    "inherit": {
+      "host_decision_ns": 18881943,
+      "max_host_decision_ns": 718419
+    },
+    "release_set": {
+      "host_decision_ns": 2552124979,
+      "max_host_decision_ns": 646905965
+    },
+    "search_all": {
+      "host_decision_ns": 2480839457,
+      "max_host_decision_ns": 633769039
+    }
+  },
+  "w48-x1-002.json.gz": {
+    "inherit": {
+      "host_decision_ns": 18281120,
+      "max_host_decision_ns": 892439
+    },
+    "release_set": {
+      "host_decision_ns": 2607646796,
+      "max_host_decision_ns": 405598591
+    },
+    "search_all": {
+      "host_decision_ns": 2648604095,
+      "max_host_decision_ns": 382890784
+    }
+  },
+  "w48-x1-001.json.gz": {
+    "inherit": {
+      "host_decision_ns": 15131421,
+      "max_host_decision_ns": 697169
+    },
+    "release_set": {
+      "host_decision_ns": 5071522191,
+      "max_host_decision_ns": 396583354
+    },
+    "search_all": {
+      "host_decision_ns": 5229619963,
+      "max_host_decision_ns": 428793430
+    }
+  },
+  "w48-x1-000.json.gz": {
+    "inherit": {
+      "host_decision_ns": 23153784,
+      "max_host_decision_ns": 3590706
+    },
+    "release_set": {
+      "host_decision_ns": 2300050799,
+      "max_host_decision_ns": 482182051
+    },
+    "search_all": {
+      "host_decision_ns": 2360030672,
+      "max_host_decision_ns": 475351322
+    }
+  },
+  "w24-x2-039.json.gz": {
+    "inherit": {
+      "host_decision_ns": 10400549,
+      "max_host_decision_ns": 825802
+    },
+    "release_set": {
+      "host_decision_ns": 3921924568,
+      "max_host_decision_ns": 237873868
+    },
+    "search_all": {
+      "host_decision_ns": 3991608862,
+      "max_host_decision_ns": 238426478
+    }
+  },
+  "w24-x2-038.json.gz": {
+    "inherit": {
+      "host_decision_ns": 10785030,
+      "max_host_decision_ns": 4016408
+    },
+    "release_set": {
+      "host_decision_ns": 2795082975,
+      "max_host_decision_ns": 227009820
+    },
+    "search_all": {
+      "host_decision_ns": 2848350802,
+      "max_host_decision_ns": 239542700
+    }
+  },
+  "w24-x2-037.json.gz": {
+    "inherit": {
+      "host_decision_ns": 11093608,
+      "max_host_decision_ns": 1507802
+    },
+    "release_set": {
+      "host_decision_ns": 6073772064,
+      "max_host_decision_ns": 254239101
+    },
+    "search_all": {
+      "host_decision_ns": 5901095187,
+      "max_host_decision_ns": 236869180
+    }
+  },
+  "w24-x2-036.json.gz": {
+    "inherit": {
+      "host_decision_ns": 17089299,
+      "max_host_decision_ns": 1764081
+    },
+    "release_set": {
+      "host_decision_ns": 3818747877,
+      "max_host_decision_ns": 247618331
+    },
+    "search_all": {
+      "host_decision_ns": 3784262368,
+      "max_host_decision_ns": 234770403
+    }
+  },
+  "w24-x2-035.json.gz": {
+    "inherit": {
+      "host_decision_ns": 16082363,
+      "max_host_decision_ns": 3083088
+    },
+    "release_set": {
+      "host_decision_ns": 1707074167,
+      "max_host_decision_ns": 229535232
+    },
+    "search_all": {
+      "host_decision_ns": 1906692091,
+      "max_host_decision_ns": 340763997
+    }
+  },
+  "w24-x2-034.json.gz": {
+    "inherit": {
+      "host_decision_ns": 12375894,
+      "max_host_decision_ns": 899074
+    },
+    "release_set": {
+      "host_decision_ns": 3412319204,
+      "max_host_decision_ns": 167352105
+    },
+    "search_all": {
+      "host_decision_ns": 3328645583,
+      "max_host_decision_ns": 175574420
+    }
+  },
+  "w24-x2-033.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7945945,
+      "max_host_decision_ns": 136558
+    },
+    "release_set": {
+      "host_decision_ns": 2556985917,
+      "max_host_decision_ns": 204764988
+    },
+    "search_all": {
+      "host_decision_ns": 1629637961,
+      "max_host_decision_ns": 210119928
+    }
+  },
+  "w24-x2-032.json.gz": {
+    "inherit": {
+      "host_decision_ns": 28264031,
+      "max_host_decision_ns": 8694277
+    },
+    "release_set": {
+      "host_decision_ns": 4603203431,
+      "max_host_decision_ns": 261924283
+    },
+    "search_all": {
+      "host_decision_ns": 3502546765,
+      "max_host_decision_ns": 371044616
+    }
+  },
+  "w24-x2-031.json.gz": {
+    "inherit": {
+      "host_decision_ns": 9029493,
+      "max_host_decision_ns": 1188630
+    },
+    "release_set": {
+      "host_decision_ns": 1603307001,
+      "max_host_decision_ns": 196797960
+    },
+    "search_all": {
+      "host_decision_ns": 1533334296,
+      "max_host_decision_ns": 156531391
+    }
+  },
+  "w24-x2-030.json.gz": {
+    "inherit": {
+      "host_decision_ns": 10502605,
+      "max_host_decision_ns": 480188
+    },
+    "release_set": {
+      "host_decision_ns": 1708754197,
+      "max_host_decision_ns": 408028936
+    },
+    "search_all": {
+      "host_decision_ns": 1762729421,
+      "max_host_decision_ns": 425196792
+    }
+  },
+  "w24-x2-029.json.gz": {
+    "inherit": {
+      "host_decision_ns": 14136320,
+      "max_host_decision_ns": 2690014
+    },
+    "release_set": {
+      "host_decision_ns": 1479059090,
+      "max_host_decision_ns": 167045701
+    },
+    "search_all": {
+      "host_decision_ns": 1058372313,
+      "max_host_decision_ns": 160329833
+    }
+  },
+  "w24-x2-028.json.gz": {
+    "inherit": {
+      "host_decision_ns": 10514516,
+      "max_host_decision_ns": 803220
+    },
+    "release_set": {
+      "host_decision_ns": 395166286,
+      "max_host_decision_ns": 81504785
+    },
+    "search_all": {
+      "host_decision_ns": 394477022,
+      "max_host_decision_ns": 82434177
+    }
+  },
+  "w24-x2-027.json.gz": {
+    "inherit": {
+      "host_decision_ns": 11645644,
+      "max_host_decision_ns": 738515
+    },
+    "release_set": {
+      "host_decision_ns": 5602766631,
+      "max_host_decision_ns": 276940459
+    },
+    "search_all": {
+      "host_decision_ns": 4986593789,
+      "max_host_decision_ns": 298136771
+    }
+  },
+  "w24-x2-026.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4738773,
+      "max_host_decision_ns": 330435
+    },
+    "release_set": {
+      "host_decision_ns": 1035942121,
+      "max_host_decision_ns": 140324943
+    },
+    "search_all": {
+      "host_decision_ns": 1402858241,
+      "max_host_decision_ns": 141731457
+    }
+  },
+  "w24-x2-025.json.gz": {
+    "inherit": {
+      "host_decision_ns": 18809594,
+      "max_host_decision_ns": 8688169
+    },
+    "release_set": {
+      "host_decision_ns": 2866016840,
+      "max_host_decision_ns": 203720226
+    },
+    "search_all": {
+      "host_decision_ns": 2872777484,
+      "max_host_decision_ns": 193324986
+    }
+  },
+  "w24-x2-024.json.gz": {
+    "inherit": {
+      "host_decision_ns": 14805252,
+      "max_host_decision_ns": 4690333
+    },
+    "release_set": {
+      "host_decision_ns": 5253782676,
+      "max_host_decision_ns": 181144179
+    },
+    "search_all": {
+      "host_decision_ns": 5295890850,
+      "max_host_decision_ns": 186128650
+    }
+  },
+  "w24-x2-023.json.gz": {
+    "inherit": {
+      "host_decision_ns": 8381388,
+      "max_host_decision_ns": 2737596
+    },
+    "release_set": {
+      "host_decision_ns": 1503955967,
+      "max_host_decision_ns": 139095624
+    },
+    "search_all": {
+      "host_decision_ns": 1479500478,
+      "max_host_decision_ns": 142555242
+    }
+  },
+  "w24-x2-022.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5580441,
+      "max_host_decision_ns": 578574
+    },
+    "release_set": {
+      "host_decision_ns": 738464565,
+      "max_host_decision_ns": 114831860
+    },
+    "search_all": {
+      "host_decision_ns": 780620565,
+      "max_host_decision_ns": 113744711
+    }
+  },
+  "w24-x2-021.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4989716,
+      "max_host_decision_ns": 410331
+    },
+    "release_set": {
+      "host_decision_ns": 1164124084,
+      "max_host_decision_ns": 122003107
+    },
+    "search_all": {
+      "host_decision_ns": 1036827835,
+      "max_host_decision_ns": 116869330
+    }
+  },
+  "w24-x2-020.json.gz": {
+    "inherit": {
+      "host_decision_ns": 3648570,
+      "max_host_decision_ns": 87863
+    },
+    "release_set": {
+      "host_decision_ns": 706778857,
+      "max_host_decision_ns": 80376488
+    },
+    "search_all": {
+      "host_decision_ns": 717132094,
+      "max_host_decision_ns": 78998720
+    }
+  },
+  "w24-x2-019.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4112909,
+      "max_host_decision_ns": 119971
+    },
+    "release_set": {
+      "host_decision_ns": 1023710578,
+      "max_host_decision_ns": 119347305
+    },
+    "search_all": {
+      "host_decision_ns": 1056841973,
+      "max_host_decision_ns": 121351208
+    }
+  },
+  "w24-x2-018.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4574036,
+      "max_host_decision_ns": 205114
+    },
+    "release_set": {
+      "host_decision_ns": 1103695686,
+      "max_host_decision_ns": 84518978
+    },
+    "search_all": {
+      "host_decision_ns": 1070975330,
+      "max_host_decision_ns": 88061898
+    }
+  },
+  "w24-x2-017.json.gz": {
+    "inherit": {
+      "host_decision_ns": 11887124,
+      "max_host_decision_ns": 4318408
+    },
+    "release_set": {
+      "host_decision_ns": 1688015960,
+      "max_host_decision_ns": 159421909
+    },
+    "search_all": {
+      "host_decision_ns": 1664303492,
+      "max_host_decision_ns": 156547157
+    }
+  },
+  "w24-x2-016.json.gz": {
+    "inherit": {
+      "host_decision_ns": 6756833,
+      "max_host_decision_ns": 591387
+    },
+    "release_set": {
+      "host_decision_ns": 1285466273,
+      "max_host_decision_ns": 129572180
+    },
+    "search_all": {
+      "host_decision_ns": 1398281336,
+      "max_host_decision_ns": 184879610
+    }
+  },
+  "w24-x2-015.json.gz": {
+    "inherit": {
+      "host_decision_ns": 8461304,
+      "max_host_decision_ns": 933830
+    },
+    "release_set": {
+      "host_decision_ns": 296317614,
+      "max_host_decision_ns": 94003656
+    },
+    "search_all": {
+      "host_decision_ns": 298728405,
+      "max_host_decision_ns": 95261574
+    }
+  },
+  "w24-x2-014.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5634184,
+      "max_host_decision_ns": 496105
+    },
+    "release_set": {
+      "host_decision_ns": 1547161605,
+      "max_host_decision_ns": 146383430
+    },
+    "search_all": {
+      "host_decision_ns": 1576570587,
+      "max_host_decision_ns": 136891582
+    }
+  },
+  "w24-x2-013.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7468828,
+      "max_host_decision_ns": 277364
+    },
+    "release_set": {
+      "host_decision_ns": 2516839128,
+      "max_host_decision_ns": 216643842
+    },
+    "search_all": {
+      "host_decision_ns": 2521182641,
+      "max_host_decision_ns": 209451887
+    }
+  },
+  "w24-x2-012.json.gz": {
+    "inherit": {
+      "host_decision_ns": 6153920,
+      "max_host_decision_ns": 149907
+    },
+    "release_set": {
+      "host_decision_ns": 1408068517,
+      "max_host_decision_ns": 195252022
+    },
+    "search_all": {
+      "host_decision_ns": 1290061576,
+      "max_host_decision_ns": 153364250
+    }
+  },
+  "w24-x2-011.json.gz": {
+    "inherit": {
+      "host_decision_ns": 14313088,
+      "max_host_decision_ns": 755576
+    },
+    "release_set": {
+      "host_decision_ns": 137683894,
+      "max_host_decision_ns": 129508706
+    },
+    "search_all": {
+      "host_decision_ns": 140792366,
+      "max_host_decision_ns": 131612263
+    }
+  },
+  "w24-x2-010.json.gz": {
+    "inherit": {
+      "host_decision_ns": 9155700,
+      "max_host_decision_ns": 292133
+    },
+    "release_set": {
+      "host_decision_ns": 700708525,
+      "max_host_decision_ns": 244464240
+    },
+    "search_all": {
+      "host_decision_ns": 694601077,
+      "max_host_decision_ns": 238109045
+    }
+  },
+  "w24-x2-009.json.gz": {
+    "inherit": {
+      "host_decision_ns": 11345289,
+      "max_host_decision_ns": 645985
+    },
+    "release_set": {
+      "host_decision_ns": 1215677790,
+      "max_host_decision_ns": 183674927
+    },
+    "search_all": {
+      "host_decision_ns": 1188916121,
+      "max_host_decision_ns": 174429696
+    }
+  },
+  "w24-x2-008.json.gz": {
+    "inherit": {
+      "host_decision_ns": 18305380,
+      "max_host_decision_ns": 791388
+    },
+    "release_set": {
+      "host_decision_ns": 23601556,
+      "max_host_decision_ns": 7736550
+    },
+    "search_all": {
+      "host_decision_ns": 12194719,
+      "max_host_decision_ns": 1411976
+    }
+  },
+  "w24-x2-007.json.gz": {
+    "inherit": {
+      "host_decision_ns": 13185005,
+      "max_host_decision_ns": 740549
+    },
+    "release_set": {
+      "host_decision_ns": 4442271877,
+      "max_host_decision_ns": 467026915
+    },
+    "search_all": {
+      "host_decision_ns": 5633575876,
+      "max_host_decision_ns": 534502777
+    }
+  },
+  "w24-x2-006.json.gz": {
+    "inherit": {
+      "host_decision_ns": 12288642,
+      "max_host_decision_ns": 1565655
+    },
+    "release_set": {
+      "host_decision_ns": 2039989038,
+      "max_host_decision_ns": 256216347
+    },
+    "search_all": {
+      "host_decision_ns": 2093192284,
+      "max_host_decision_ns": 254254564
+    }
+  },
+  "w24-x2-005.json.gz": {
+    "inherit": {
+      "host_decision_ns": 8386809,
+      "max_host_decision_ns": 248187
+    },
+    "release_set": {
+      "host_decision_ns": 1295026002,
+      "max_host_decision_ns": 94651787
+    },
+    "search_all": {
+      "host_decision_ns": 1806670559,
+      "max_host_decision_ns": 105811033
+    }
+  },
+  "w24-x2-004.json.gz": {
+    "inherit": {
+      "host_decision_ns": 10033341,
+      "max_host_decision_ns": 581216
+    },
+    "release_set": {
+      "host_decision_ns": 2476078413,
+      "max_host_decision_ns": 230249549
+    },
+    "search_all": {
+      "host_decision_ns": 2476378280,
+      "max_host_decision_ns": 219250468
+    }
+  },
+  "w24-x2-003.json.gz": {
+    "inherit": {
+      "host_decision_ns": 8477204,
+      "max_host_decision_ns": 236720
+    },
+    "release_set": {
+      "host_decision_ns": 2349269508,
+      "max_host_decision_ns": 125235325
+    },
+    "search_all": {
+      "host_decision_ns": 2297064867,
+      "max_host_decision_ns": 118138489
+    }
+  },
+  "w24-x2-002.json.gz": {
+    "inherit": {
+      "host_decision_ns": 16793177,
+      "max_host_decision_ns": 6981988
+    },
+    "release_set": {
+      "host_decision_ns": 3764298373,
+      "max_host_decision_ns": 198454778
+    },
+    "search_all": {
+      "host_decision_ns": 6847383426,
+      "max_host_decision_ns": 203578913
+    }
+  },
+  "w24-x2-001.json.gz": {
+    "inherit": {
+      "host_decision_ns": 12919290,
+      "max_host_decision_ns": 1157664
+    },
+    "release_set": {
+      "host_decision_ns": 3046454280,
+      "max_host_decision_ns": 209074640
+    },
+    "search_all": {
+      "host_decision_ns": 2956360248,
+      "max_host_decision_ns": 205491042
+    }
+  },
+  "w24-x2-000.json.gz": {
+    "inherit": {
+      "host_decision_ns": 11181984,
+      "max_host_decision_ns": 357850
+    },
+    "release_set": {
+      "host_decision_ns": 4902423403,
+      "max_host_decision_ns": 249320690
+    },
+    "search_all": {
+      "host_decision_ns": 4719167607,
+      "max_host_decision_ns": 245452736
+    }
+  },
+  "w24-x1-039.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5193459,
+      "max_host_decision_ns": 110810
+    },
+    "release_set": {
+      "host_decision_ns": 437949935,
+      "max_host_decision_ns": 123048224
+    },
+    "search_all": {
+      "host_decision_ns": 419735828,
+      "max_host_decision_ns": 105247914
+    }
+  },
+  "w24-x1-038.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4077834,
+      "max_host_decision_ns": 198079
+    },
+    "release_set": {
+      "host_decision_ns": 200276767,
+      "max_host_decision_ns": 115648251
+    },
+    "search_all": {
+      "host_decision_ns": 228914710,
+      "max_host_decision_ns": 134669575
+    }
+  },
+  "w24-x1-037.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4948926,
+      "max_host_decision_ns": 181182
+    },
+    "release_set": {
+      "host_decision_ns": 1217720293,
+      "max_host_decision_ns": 139641748
+    },
+    "search_all": {
+      "host_decision_ns": 1227609158,
+      "max_host_decision_ns": 143309058
+    }
+  },
+  "w24-x1-036.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7835558,
+      "max_host_decision_ns": 1138222
+    },
+    "release_set": {
+      "host_decision_ns": 238491928,
+      "max_host_decision_ns": 122814032
+    },
+    "search_all": {
+      "host_decision_ns": 253573991,
+      "max_host_decision_ns": 124866002
+    }
+  },
+  "w24-x1-035.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5315488,
+      "max_host_decision_ns": 231161
+    },
+    "release_set": {
+      "host_decision_ns": 203914100,
+      "max_host_decision_ns": 90744920
+    },
+    "search_all": {
+      "host_decision_ns": 200183281,
+      "max_host_decision_ns": 87843326
+    }
+  },
+  "w24-x1-034.json.gz": {
+    "inherit": {
+      "host_decision_ns": 6857623,
+      "max_host_decision_ns": 409612
+    },
+    "release_set": {
+      "host_decision_ns": 362278521,
+      "max_host_decision_ns": 86551192
+    },
+    "search_all": {
+      "host_decision_ns": 377895342,
+      "max_host_decision_ns": 95784461
+    }
+  },
+  "w24-x1-033.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4800506,
+      "max_host_decision_ns": 454274
+    },
+    "release_set": {
+      "host_decision_ns": 464718555,
+      "max_host_decision_ns": 59798382
+    },
+    "search_all": {
+      "host_decision_ns": 189384726,
+      "max_host_decision_ns": 54954030
+    }
+  },
+  "w24-x1-032.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5491454,
+      "max_host_decision_ns": 375230
+    },
+    "release_set": {
+      "host_decision_ns": 1052733495,
+      "max_host_decision_ns": 159108585
+    },
+    "search_all": {
+      "host_decision_ns": 1024511906,
+      "max_host_decision_ns": 153620877
+    }
+  },
+  "w24-x1-031.json.gz": {
+    "inherit": {
+      "host_decision_ns": 3633510,
+      "max_host_decision_ns": 202865
+    },
+    "release_set": {
+      "host_decision_ns": 390907914,
+      "max_host_decision_ns": 82916580
+    },
+    "search_all": {
+      "host_decision_ns": 378249575,
+      "max_host_decision_ns": 83128501
+    }
+  },
+  "w24-x1-030.json.gz": {
+    "inherit": {
+      "host_decision_ns": 6118228,
+      "max_host_decision_ns": 322857
+    },
+    "release_set": {
+      "host_decision_ns": 3407996,
+      "max_host_decision_ns": 85210
+    },
+    "search_all": {
+      "host_decision_ns": 5760973,
+      "max_host_decision_ns": 1052968
+    }
+  },
+  "w24-x1-029.json.gz": {
+    "inherit": {
+      "host_decision_ns": 6495722,
+      "max_host_decision_ns": 1186519
+    },
+    "release_set": {
+      "host_decision_ns": 299911947,
+      "max_host_decision_ns": 94624116
+    },
+    "search_all": {
+      "host_decision_ns": 286969084,
+      "max_host_decision_ns": 93533447
+    }
+  },
+  "w24-x1-028.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4890813,
+      "max_host_decision_ns": 153686
+    },
+    "release_set": {
+      "host_decision_ns": 3841805,
+      "max_host_decision_ns": 798469
+    },
+    "search_all": {
+      "host_decision_ns": 3885323,
+      "max_host_decision_ns": 658927
+    }
+  },
+  "w24-x1-027.json.gz": {
+    "inherit": {
+      "host_decision_ns": 8083829,
+      "max_host_decision_ns": 1478119
+    },
+    "release_set": {
+      "host_decision_ns": 1196988292,
+      "max_host_decision_ns": 138980879
+    },
+    "search_all": {
+      "host_decision_ns": 1066975699,
+      "max_host_decision_ns": 131847005
+    }
+  },
+  "w24-x1-026.json.gz": {
+    "inherit": {
+      "host_decision_ns": 2200716,
+      "max_host_decision_ns": 87354
+    },
+    "release_set": {
+      "host_decision_ns": 168805484,
+      "max_host_decision_ns": 84115941
+    },
+    "search_all": {
+      "host_decision_ns": 165871267,
+      "max_host_decision_ns": 82036137
+    }
+  },
+  "w24-x1-025.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4847366,
+      "max_host_decision_ns": 316624
+    },
+    "release_set": {
+      "host_decision_ns": 709634011,
+      "max_host_decision_ns": 112365941
+    },
+    "search_all": {
+      "host_decision_ns": 720028845,
+      "max_host_decision_ns": 113535781
+    }
+  },
+  "w24-x1-024.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5926083,
+      "max_host_decision_ns": 244779
+    },
+    "release_set": {
+      "host_decision_ns": 1193127672,
+      "max_host_decision_ns": 109895837
+    },
+    "search_all": {
+      "host_decision_ns": 1277812928,
+      "max_host_decision_ns": 139364948
+    }
+  },
+  "w24-x1-023.json.gz": {
+    "inherit": {
+      "host_decision_ns": 2911433,
+      "max_host_decision_ns": 127975
+    },
+    "release_set": {
+      "host_decision_ns": 94049851,
+      "max_host_decision_ns": 25280272
+    },
+    "search_all": {
+      "host_decision_ns": 91039136,
+      "max_host_decision_ns": 27221082
+    }
+  },
+  "w24-x1-022.json.gz": {
+    "inherit": {
+      "host_decision_ns": 2300461,
+      "max_host_decision_ns": 114348
+    },
+    "release_set": {
+      "host_decision_ns": 1932300,
+      "max_host_decision_ns": 308385
+    },
+    "search_all": {
+      "host_decision_ns": 984659,
+      "max_host_decision_ns": 51753
+    }
+  },
+  "w24-x1-021.json.gz": {
+    "inherit": {
+      "host_decision_ns": 2577570,
+      "max_host_decision_ns": 183374
+    },
+    "release_set": {
+      "host_decision_ns": 390136809,
+      "max_host_decision_ns": 74450089
+    },
+    "search_all": {
+      "host_decision_ns": 460258816,
+      "max_host_decision_ns": 93346226
+    }
+  },
+  "w24-x1-020.json.gz": {
+    "inherit": {
+      "host_decision_ns": 6367915,
+      "max_host_decision_ns": 4258827
+    },
+    "release_set": {
+      "host_decision_ns": 217648810,
+      "max_host_decision_ns": 47447638
+    },
+    "search_all": {
+      "host_decision_ns": 218092097,
+      "max_host_decision_ns": 47078679
+    }
+  },
+  "w24-x1-019.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7003391,
+      "max_host_decision_ns": 3997821
+    },
+    "release_set": {
+      "host_decision_ns": 378744889,
+      "max_host_decision_ns": 92028232
+    },
+    "search_all": {
+      "host_decision_ns": 381048475,
+      "max_host_decision_ns": 91569068
+    }
+  },
+  "w24-x1-018.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7249378,
+      "max_host_decision_ns": 2699975
+    },
+    "release_set": {
+      "host_decision_ns": 383314867,
+      "max_host_decision_ns": 44273782
+    },
+    "search_all": {
+      "host_decision_ns": 358534415,
+      "max_host_decision_ns": 45233115
+    }
+  },
+  "w24-x1-017.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4285705,
+      "max_host_decision_ns": 308953
+    },
+    "release_set": {
+      "host_decision_ns": 505709125,
+      "max_host_decision_ns": 102353772
+    },
+    "search_all": {
+      "host_decision_ns": 491742173,
+      "max_host_decision_ns": 97414084
+    }
+  },
+  "w24-x1-016.json.gz": {
+    "inherit": {
+      "host_decision_ns": 9403637,
+      "max_host_decision_ns": 4790522
+    },
+    "release_set": {
+      "host_decision_ns": 368213256,
+      "max_host_decision_ns": 41964683
+    },
+    "search_all": {
+      "host_decision_ns": 348744889,
+      "max_host_decision_ns": 40153346
+    }
+  },
+  "w24-x1-015.json.gz": {
+    "inherit": {
+      "host_decision_ns": 3552061,
+      "max_host_decision_ns": 341120
+    },
+    "release_set": {
+      "host_decision_ns": 232483791,
+      "max_host_decision_ns": 47027078
+    },
+    "search_all": {
+      "host_decision_ns": 229451527,
+      "max_host_decision_ns": 50358319
+    }
+  },
+  "w24-x1-014.json.gz": {
+    "inherit": {
+      "host_decision_ns": 3076811,
+      "max_host_decision_ns": 511999
+    },
+    "release_set": {
+      "host_decision_ns": 370246199,
+      "max_host_decision_ns": 80584787
+    },
+    "search_all": {
+      "host_decision_ns": 428779229,
+      "max_host_decision_ns": 103074348
+    }
+  },
+  "w24-x1-013.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5805121,
+      "max_host_decision_ns": 1447645
+    },
+    "release_set": {
+      "host_decision_ns": 461504222,
+      "max_host_decision_ns": 124819539
+    },
+    "search_all": {
+      "host_decision_ns": 555952998,
+      "max_host_decision_ns": 220361570
+    }
+  },
+  "w24-x1-012.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7276414,
+      "max_host_decision_ns": 3442447
+    },
+    "release_set": {
+      "host_decision_ns": 111738409,
+      "max_host_decision_ns": 89855047
+    },
+    "search_all": {
+      "host_decision_ns": 116549501,
+      "max_host_decision_ns": 94499783
+    }
+  },
+  "w24-x1-011.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7091937,
+      "max_host_decision_ns": 682021
+    },
+    "release_set": {
+      "host_decision_ns": 7717864,
+      "max_host_decision_ns": 3647403
+    },
+    "search_all": {
+      "host_decision_ns": 4692675,
+      "max_host_decision_ns": 590488
+    }
+  },
+  "w24-x1-010.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4320980,
+      "max_host_decision_ns": 84803
+    },
+    "release_set": {
+      "host_decision_ns": 3604459,
+      "max_host_decision_ns": 780612
+    },
+    "search_all": {
+      "host_decision_ns": 2847792,
+      "max_host_decision_ns": 95680
+    }
+  },
+  "w24-x1-009.json.gz": {
+    "inherit": {
+      "host_decision_ns": 6703525,
+      "max_host_decision_ns": 680846
+    },
+    "release_set": {
+      "host_decision_ns": 5166985,
+      "max_host_decision_ns": 587107
+    },
+    "search_all": {
+      "host_decision_ns": 4498338,
+      "max_host_decision_ns": 798513
+    }
+  },
+  "w24-x1-008.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7608926,
+      "max_host_decision_ns": 87289
+    },
+    "release_set": {
+      "host_decision_ns": 5819271,
+      "max_host_decision_ns": 840004
+    },
+    "search_all": {
+      "host_decision_ns": 5979123,
+      "max_host_decision_ns": 641332
+    }
+  },
+  "w24-x1-007.json.gz": {
+    "inherit": {
+      "host_decision_ns": 7864949,
+      "max_host_decision_ns": 1443362
+    },
+    "release_set": {
+      "host_decision_ns": 101875096,
+      "max_host_decision_ns": 53196822
+    },
+    "search_all": {
+      "host_decision_ns": 145818059,
+      "max_host_decision_ns": 73646159
+    }
+  },
+  "w24-x1-006.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4355469,
+      "max_host_decision_ns": 89693
+    },
+    "release_set": {
+      "host_decision_ns": 342239063,
+      "max_host_decision_ns": 197219834
+    },
+    "search_all": {
+      "host_decision_ns": 283940870,
+      "max_host_decision_ns": 153577412
+    }
+  },
+  "w24-x1-005.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4238439,
+      "max_host_decision_ns": 262018
+    },
+    "release_set": {
+      "host_decision_ns": 70198798,
+      "max_host_decision_ns": 18276725
+    },
+    "search_all": {
+      "host_decision_ns": 123789426,
+      "max_host_decision_ns": 50131358
+    }
+  },
+  "w24-x1-004.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5178061,
+      "max_host_decision_ns": 209411
+    },
+    "release_set": {
+      "host_decision_ns": 444540195,
+      "max_host_decision_ns": 185190996
+    },
+    "search_all": {
+      "host_decision_ns": 357598642,
+      "max_host_decision_ns": 119081068
+    }
+  },
+  "w24-x1-003.json.gz": {
+    "inherit": {
+      "host_decision_ns": 5156078,
+      "max_host_decision_ns": 573245
+    },
+    "release_set": {
+      "host_decision_ns": 330964327,
+      "max_host_decision_ns": 56029216
+    },
+    "search_all": {
+      "host_decision_ns": 302640468,
+      "max_host_decision_ns": 53830119
+    }
+  },
+  "w24-x1-002.json.gz": {
+    "inherit": {
+      "host_decision_ns": 4615225,
+      "max_host_decision_ns": 456940
+    },
+    "release_set": {
+      "host_decision_ns": 833656769,
+      "max_host_decision_ns": 117086318
+    },
+    "search_all": {
+      "host_decision_ns": 735133568,
+      "max_host_decision_ns": 99141012
+    }
+  },
+  "w24-x1-001.json.gz": {
+    "inherit": {
+      "host_decision_ns": 10380788,
+      "max_host_decision_ns": 3506093
+    },
+    "release_set": {
+      "host_decision_ns": 622798286,
+      "max_host_decision_ns": 114155172
+    },
+    "search_all": {
+      "host_decision_ns": 514425993,
+      "max_host_decision_ns": 97040837
+    }
+  },
+  "w24-x1-000.json.gz": {
+    "inherit": {
+      "host_decision_ns": 6505564,
+      "max_host_decision_ns": 537490
+    },
+    "release_set": {
+      "host_decision_ns": 552626006,
+      "max_host_decision_ns": 139352431
+    },
+    "search_all": {
+      "host_decision_ns": 479955561,
+      "max_host_decision_ns": 118327442
+    }
+  }
+}

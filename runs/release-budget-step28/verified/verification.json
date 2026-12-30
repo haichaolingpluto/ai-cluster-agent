@@ -1,0 +1,16 @@
+{
+  "totals": {
+    "windows": 2640,
+    "decisions": 828696,
+    "evaluations": 914684,
+    "python_scores": 2533,
+    "completions": 126720,
+    "historical_matches": 240,
+    "pruning_matches": 420
+  },
+  "historical_reference": "31db53761a2be8693f697e7b5d4cddf8dcf26f42ddbecfdfd815625219f5bf40",
+  "traces_sha256": "fa097bf7e9b7e047e2d22583219c98518ba0db238d15c53f1ee0e879bc69c41d",
+  "windows_sha256": "ffb48979fd4c35568f0871d50197fdcc1818332797c9267b0ab9fd29c83cffee",
+  "verifier": "d16882dd08f649320cf1860167ce204ce183b8d0486620bdcce61510f968066a",
+  "audit": "218644cbb1ed1bfbfc738bf858fd69f5cbb1f59c0db30f9bb608dffa1e445a0d"
+}

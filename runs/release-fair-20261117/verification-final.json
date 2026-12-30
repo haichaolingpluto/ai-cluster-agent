@@ -1,0 +1,116 @@
+{
+  "checked_policy_windows": 24,
+  "decisions": 2538,
+  "matched_search_snapshots": 44,
+  "skipped_search_decisions": 802,
+  "matched_snapshots_identical_candidate_sets": 14,
+  "matched_snapshots_identical_next_action": 44,
+  "identical_actual_events_and_completions": true,
+  "repeat_equal_excluding_host_timings": true,
+  "causal_lease_checks": true,
+  "development_jct_us": {
+    "fifo": 654.4436080647787,
+    "shortest": 648.36654609375,
+    "gpu_release": 647.0101414713542,
+    "inherit": 646.7584528320313,
+    "search_all": 648.3513534261068,
+    "release_set": 648.3513534261068
+  },
+  "paired_window_jct_difference": {
+    "fifo": [
+      0.0,
+      -10.210286458333258,
+      -13.16046142578125,
+      -0.9982706705729925
+    ],
+    "shortest": [
+      0.0,
+      0.0,
+      0.0,
+      -0.06077067057299246
+    ],
+    "gpu_release": [
+      0.0,
+      0.0,
+      5.425618489583371,
+      -0.06077067057299246
+    ],
+    "inherit": [
+      0.0,
+      0.0,
+      6.432373046875,
+      -0.06077067057299246
+    ],
+    "search_all": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "descriptive_ci": {
+    "fifo": {
+      "mean": -6.092254638671875,
+      "ci95": [
+        -11.685373942057254,
+        -0.49913533528649623
+      ],
+      "samples": 2000,
+      "unit": "paired difference per window"
+    },
+    "shortest": {
+      "mean": -0.015192667643248114,
+      "ci95": [
+        -0.04557800292974434,
+        0.0
+      ],
+      "samples": 2000,
+      "unit": "paired difference per window"
+    },
+    "gpu_release": {
+      "mean": 1.3412119547525947,
+      "ci95": [
+        -0.04557800292974434,
+        4.069213867187528
+      ],
+      "samples": 2000,
+      "unit": "paired difference per window"
+    },
+    "inherit": {
+      "mean": 1.5929005940755019,
+      "ci95": [
+        -0.04557800292974434,
+        4.82427978515625
+      ],
+      "samples": 2000,
+      "unit": "paired difference per window"
+    },
+    "search_all": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "samples": 2000,
+      "unit": "paired difference per window"
+    }
+  },
+  "costs": {
+    "search_all": {
+      "reference_mean_rollouts": 826,
+      "optimized_mean_rollouts": 55.5,
+      "reference_mean_rollout_events": 136745,
+      "optimized_mean_rollout_events": 8635,
+      "reference_mean_host_decision_ms": 1610.0122525,
+      "optimized_mean_host_decision_ms": 111.8182345
+    },
+    "release_set": {
+      "reference_mean_rollouts": 826,
+      "optimized_mean_rollouts": 55.5,
+      "reference_mean_rollout_events": 136745,
+      "optimized_mean_rollout_events": 8635,
+      "reference_mean_host_decision_ms": 1585.719244,
+      "optimized_mean_host_decision_ms": 106.869395
+    }
+  }
+}

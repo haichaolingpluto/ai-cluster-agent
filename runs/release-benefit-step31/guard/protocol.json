@@ -1,0 +1,37 @@
+{
+  "primary": "8e7e5fba254059ce9dac207ce189d1646c887f4af4a385d20954de226e71d487",
+  "code": {
+    "scripts/benchmark-release-budget.py": "3284d7a5ff50998d34cce38c3dafa572ae672afa9632e6e28d278a9e2c95d06c",
+    "src/ai_cluster_agent/release_projection.cpp": "d41746b010bbc25ac8ba4c3cf2f234f69bc594cbcc5d04d7e0b76e7f101a57e6",
+    "src/ai_cluster_agent/release_budget.py": "304c8e2e60e0a7192e0e2eb589d8c331bfb2e2ed4af2461a0611ec1c42eccb6a",
+    "src/ai_cluster_agent/release_search.py": "7db064f5d23022b2edc25e025f43fea474e254e131206c8ccd070e2109ab2e14",
+    "src/ai_cluster_agent/release_attribution.py": "9401c16d887cc3000e86d04df6fa1941b473039022a6103adced21c9d92c0e74",
+    "src/ai_cluster_agent/release_scale.py": "14a5cd080c2d76bf983be8dcda28ec148dd7b1b74a62c3e59be2787c3400bf14",
+    "src/ai_cluster_agent/release_fair.py": "a9b3c3d11ff903c216ba25c93da8fb73df1b70a7fee2bf1b11fa6bfbe0c00933",
+    "scripts/benchmark-release-cost.py": "4ff3a9e6c4a9b3df38e9007380f28e65c359d01c07acc897f62542a71e8d3cd5",
+    "src/ai_cluster_agent/release_cost.py": "3c70b3f9026c654530093c7b2e86de0462dca0bca8e31aa74f98663745caaf2a",
+    "src/ai_cluster_agent/release_cost_fast.py": "343ab44c89f57b53f164e06c9b2bc3996f5071f85712fdc7ff00571dae5ce1df",
+    "scripts/benchmark-release-adaptive.py": "123c0358dc60e756fdbeaaa62167009232009fe4a8e50233fc0090a901dc001f",
+    "src/ai_cluster_agent/release_adaptive.py": "86114970c7185debe4321e7d9739b768d54aa0b6f12a646ef602b86a99a063e7",
+    "scripts/benchmark-release-benefit.py": "9228ea369a6d382103cf9309eea7966b74474aa966ff954b300b621ddace942d",
+    "src/ai_cluster_agent/release_benefit.py": "e3b68a5d99671fb4aa002704e302113b58d0dea17b78c30df7947cadf01a4133",
+    "/home/haichao/projects/ai-cluster-agent/scripts/check-benefit-guard.py": "e69e1ca38575ed42eafcfd2a0f5376095a2b2b69cb337f1e94fe26c9c6911b45",
+    "/home/haichao/projects/ai-cluster-agent/scripts/verify-release-benefit.py": "c0eef1c91398dd8b4d3f1937423de8364785b457968297a565bc9800f020eda0",
+    "src/ai_cluster_agent/release_guard.py": "f7589aca46e80801304fd68c4d8de7b39a0797fc66f24bc57e5303c2d2724724"
+  },
+  "variants": [
+    "rscs_guard",
+    "rscs_joint",
+    "rscs_carry",
+    "rscs_adaptive",
+    "rscs_3",
+    "rscs_5",
+    "plain_3",
+    "plain_5",
+    "plain_13",
+    "plain_adaptive"
+  ],
+  "rounds": 9,
+  "exploratory": true,
+  "rule": "zero gain permits first three only"
+}

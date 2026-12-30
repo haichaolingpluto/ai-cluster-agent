@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="710" viewBox="0 0 1200 710" font-family="Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<title>固定预算与自适应搜索预算对照</title>
+<rect x="0" y="0" width="1200" height="710" fill="#f2f6fb" rx="0"/>
+<text x="28" y="41" fill="#142c45" font-size="26" font-weight="700" text-anchor="start">自适应 RSCS 能节省多少调度时间？</text>
+<text x="28" y="74" fill="#142c45" font-size="16" font-weight="400" text-anchor="start">960 个开发作业，按 48 个一组配对。每个规模单独以固定上限 5 的 RSCS 为参照，所有策略都使用相同的代码优化。</text>
+<rect x="23" y="96" width="374" height="504" fill="white" rx="12"/>
+<text x="41" y="132" fill="#142c45" font-size="21" font-weight="700" text-anchor="start">8 张模拟 GPU</text>
+<text x="41" y="170" fill="#05765c" font-size="21" font-weight="700" text-anchor="start">调度耗时降低 7.87%</text>
+<text x="41" y="198" fill="#142c45" font-size="16" font-weight="400" text-anchor="start">平均作业完成时间变化 -0.043%</text>
+<text x="41" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="start">策略</text>
+<text x="268" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="end">耗时（ms）</text>
+<text x="380" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="end">完成时间变化</text>
+<rect x="34" y="254" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="41" y="275" fill="#ae511d" font-size="14" font-weight="500" text-anchor="start">普通搜索 5</text>
+<rect x="150" y="264" width="61.0" height="10" fill="#ae511d" rx="2"/>
+<text x="271" y="275" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">3.238</text>
+<text x="376" y="275" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">+0.158%</text>
+<rect x="34" y="290" width="350" height="30" fill="white" rx="4"/>
+<text x="41" y="311" fill="#ae511d" font-size="14" font-weight="500" text-anchor="start">自适应普通搜索</text>
+<rect x="150" y="300" width="51.27559315216685" height="10" fill="#ae511d" rx="2"/>
+<text x="271" y="311" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">2.721</text>
+<text x="376" y="311" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">+0.138%</text>
+<rect x="34" y="326" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="41" y="347" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 3</text>
+<rect x="150" y="336" width="41.664761707494456" height="10" fill="#29558a" rx="2"/>
+<text x="271" y="347" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">2.211</text>
+<text x="376" y="347" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">-0.040%</text>
+<rect x="34" y="362" width="350" height="30" fill="white" rx="4"/>
+<text x="41" y="383" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 4</text>
+<rect x="150" y="372" width="47.86243843834346" height="10" fill="#29558a" rx="2"/>
+<text x="271" y="383" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">2.540</text>
+<text x="376" y="383" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">-0.053%</text>
+<rect x="34" y="398" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="41" y="419" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 5</text>
+<rect x="150" y="408" width="51.15530082279065" height="10" fill="#29558a" rx="2"/>
+<text x="271" y="419" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">2.715</text>
+<text x="376" y="419" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">参照</text>
+<rect x="34" y="434" width="350" height="30" fill="#e7f6ef" rx="4"/>
+<text x="41" y="455" fill="#05765c" font-size="14" font-weight="700" text-anchor="start">自适应 RSCS</text>
+<rect x="150" y="444" width="47.1316142565319" height="10" fill="#05765c" rx="2"/>
+<text x="271" y="455" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">2.502</text>
+<text x="376" y="455" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">-0.043%</text>
+<text x="41" y="507" fill="#142c45" font-size="16" font-weight="600" text-anchor="start">自适应 RSCS 的候选上限分布</text>
+<rect x="41" y="526" width="111.7431693989071" height="15" fill="#29558a" rx="0"/>
+<text x="41" y="570" fill="#29558a" font-size="14" font-weight="600" text-anchor="start">3 个  33.1%</text>
+<rect x="152.7431693989071" y="526" width="49.86885245901639" height="15" fill="#869ebd" rx="0"/>
+<text x="156" y="570" fill="#142c45" font-size="14" font-weight="600" text-anchor="start">4 个  14.8%</text>
+<rect x="202.61202185792348" y="526" width="176.3879781420765" height="15" fill="#05765c" rx="0"/>
+<text x="271" y="570" fill="#05765c" font-size="14" font-weight="600" text-anchor="start">5 个  52.2%</text>
+<rect x="413" y="96" width="374" height="504" fill="white" rx="12"/>
+<text x="431" y="132" fill="#142c45" font-size="21" font-weight="700" text-anchor="start">16 张模拟 GPU</text>
+<text x="431" y="170" fill="#05765c" font-size="21" font-weight="700" text-anchor="start">调度耗时降低 24.56%</text>
+<text x="431" y="198" fill="#142c45" font-size="16" font-weight="400" text-anchor="start">平均作业完成时间变化 +0.300%</text>
+<text x="431" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="start">策略</text>
+<text x="658" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="end">耗时（ms）</text>
+<text x="770" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="end">完成时间变化</text>
+<rect x="424" y="254" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="431" y="275" fill="#ae511d" font-size="14" font-weight="500" text-anchor="start">普通搜索 5</text>
+<rect x="540" y="264" width="61.0" height="10" fill="#ae511d" rx="2"/>
+<text x="661" y="275" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">7.391</text>
+<text x="766" y="275" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">-0.408%</text>
+<rect x="424" y="290" width="350" height="30" fill="white" rx="4"/>
+<text x="431" y="311" fill="#ae511d" font-size="14" font-weight="500" text-anchor="start">自适应普通搜索</text>
+<rect x="540" y="300" width="47.871740547799675" height="10" fill="#ae511d" rx="2"/>
+<text x="661" y="311" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">5.801</text>
+<text x="766" y="311" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">-0.196%</text>
+<rect x="424" y="326" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="431" y="347" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 3</text>
+<rect x="540" y="336" width="31.32222559483237" height="10" fill="#29558a" rx="2"/>
+<text x="661" y="347" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">3.795</text>
+<text x="766" y="347" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">+0.313%</text>
+<rect x="424" y="362" width="350" height="30" fill="white" rx="4"/>
+<text x="431" y="383" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 4</text>
+<rect x="540" y="372" width="43.8290304457627" height="10" fill="#29558a" rx="2"/>
+<text x="661" y="383" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">5.311</text>
+<text x="766" y="383" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">-0.145%</text>
+<rect x="424" y="398" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="431" y="419" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 5</text>
+<rect x="540" y="408" width="54.47197533919198" height="10" fill="#29558a" rx="2"/>
+<text x="661" y="419" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">6.600</text>
+<text x="766" y="419" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">参照</text>
+<rect x="424" y="434" width="350" height="30" fill="#e7f6ef" rx="4"/>
+<text x="431" y="455" fill="#05765c" font-size="14" font-weight="700" text-anchor="start">自适应 RSCS</text>
+<rect x="540" y="444" width="41.093399181084855" height="10" fill="#05765c" rx="2"/>
+<text x="661" y="455" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">4.979</text>
+<text x="766" y="455" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">+0.300%</text>
+<text x="431" y="507" fill="#142c45" font-size="16" font-weight="600" text-anchor="start">自适应 RSCS 的候选上限分布</text>
+<rect x="431" y="526" width="88.7284659557014" height="15" fill="#29558a" rx="0"/>
+<text x="431" y="570" fill="#29558a" font-size="14" font-weight="600" text-anchor="start">3 个  26.3%</text>
+<rect x="519.7284659557014" y="526" width="19.132075471698112" height="15" fill="#869ebd" rx="0"/>
+<text x="546" y="570" fill="#142c45" font-size="14" font-weight="600" text-anchor="start">4 个  5.7%</text>
+<rect x="538.8605414273995" y="526" width="230.1394585726005" height="15" fill="#05765c" rx="0"/>
+<text x="661" y="570" fill="#05765c" font-size="14" font-weight="600" text-anchor="start">5 个  68.1%</text>
+<rect x="803" y="96" width="374" height="504" fill="white" rx="12"/>
+<text x="821" y="132" fill="#142c45" font-size="21" font-weight="700" text-anchor="start">32 张模拟 GPU</text>
+<text x="821" y="170" fill="#05765c" font-size="21" font-weight="700" text-anchor="start">调度耗时降低 24.36%</text>
+<text x="821" y="198" fill="#142c45" font-size="16" font-weight="400" text-anchor="start">平均作业完成时间变化 -0.044%</text>
+<text x="821" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="start">策略</text>
+<text x="1048" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="end">耗时（ms）</text>
+<text x="1160" y="238" fill="#142c45" font-size="14" font-weight="400" text-anchor="end">完成时间变化</text>
+<rect x="814" y="254" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="821" y="275" fill="#ae511d" font-size="14" font-weight="500" text-anchor="start">普通搜索 5</text>
+<rect x="930" y="264" width="61.0" height="10" fill="#ae511d" rx="2"/>
+<text x="1051" y="275" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">13.794</text>
+<text x="1156" y="275" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">+0.287%</text>
+<rect x="814" y="290" width="350" height="30" fill="white" rx="4"/>
+<text x="821" y="311" fill="#ae511d" font-size="14" font-weight="500" text-anchor="start">自适应普通搜索</text>
+<rect x="930" y="300" width="41.973413235629266" height="10" fill="#ae511d" rx="2"/>
+<text x="1051" y="311" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">9.491</text>
+<text x="1156" y="311" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">+0.530%</text>
+<rect x="814" y="326" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="821" y="347" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 3</text>
+<rect x="930" y="336" width="31.516686946925127" height="10" fill="#29558a" rx="2"/>
+<text x="1051" y="347" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">7.127</text>
+<text x="1156" y="347" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">+0.340%</text>
+<rect x="814" y="362" width="350" height="30" fill="white" rx="4"/>
+<text x="821" y="383" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 4</text>
+<rect x="930" y="372" width="48.669686731929" height="10" fill="#29558a" rx="2"/>
+<text x="1051" y="383" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">11.005</text>
+<text x="1156" y="383" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">+0.125%</text>
+<rect x="814" y="398" width="350" height="30" fill="#f5f8fc" rx="4"/>
+<text x="821" y="419" fill="#29558a" font-size="14" font-weight="500" text-anchor="start">RSCS 5</text>
+<rect x="930" y="408" width="59.91583175525659" height="10" fill="#29558a" rx="2"/>
+<text x="1051" y="419" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">13.548</text>
+<text x="1156" y="419" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">参照</text>
+<rect x="814" y="434" width="350" height="30" fill="#e7f6ef" rx="4"/>
+<text x="821" y="455" fill="#05765c" font-size="14" font-weight="700" text-anchor="start">自适应 RSCS</text>
+<rect x="930" y="444" width="45.3211448945532" height="10" fill="#05765c" rx="2"/>
+<text x="1051" y="455" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">10.248</text>
+<text x="1156" y="455" fill="#142c45" font-size="15" font-weight="400" text-anchor="end">-0.044%</text>
+<text x="821" y="507" fill="#142c45" font-size="16" font-weight="600" text-anchor="start">自适应 RSCS 的候选上限分布</text>
+<rect x="821" y="526" width="91.98327632079058" height="15" fill="#29558a" rx="0"/>
+<text x="821" y="570" fill="#29558a" font-size="14" font-weight="600" text-anchor="start">3 个  27.2%</text>
+<rect x="912.9832763207905" y="526" width="30.31851007221589" height="15" fill="#869ebd" rx="0"/>
+<text x="936" y="570" fill="#142c45" font-size="14" font-weight="600" text-anchor="start">4 个  9.0%</text>
+<rect x="943.3017863930064" y="526" width="215.69821360699353" height="15" fill="#05765c" rx="0"/>
+<text x="1051" y="570" fill="#05765c" font-size="14" font-weight="600" text-anchor="start">5 个  63.8%</text>
+<text x="28" y="632" fill="#142c45" font-size="15" font-weight="400" text-anchor="start">耗时为每组全部调度决策的本机累计时间，取七轮中位数后求平均。条形长度只在同一列内比较。</text>
+<text x="28" y="660" fill="#142c45" font-size="15" font-weight="400" text-anchor="start">完成时间为模拟作业从到达到完成的平均时长，负值表示更快。候选上限分布只统计有多个发送者可选的决策。</text>
+<text x="28" y="688" fill="#142c45" font-size="15" font-weight="400" text-anchor="start">固定上限 3 的 RSCS 在三种规模下都更省时。自适应方法相对上限 5 有节省，不能据此认定它优于所有固定预算。</text>
+</svg>

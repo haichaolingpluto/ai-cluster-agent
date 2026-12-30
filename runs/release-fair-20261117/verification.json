@@ -1,0 +1,27 @@
+{
+  "checked_policy_windows": 24,
+  "decisions": 2538,
+  "matched_search_snapshots": 44,
+  "skipped_search_decisions": 802,
+  "identical_actual_events_and_completions": true,
+  "repeat_equal_excluding_host_timings": true,
+  "causal_lease_checks": true,
+  "costs": {
+    "search_all": {
+      "reference_mean_rollouts": 826,
+      "optimized_mean_rollouts": 55.5,
+      "reference_mean_rollout_events": 136745,
+      "optimized_mean_rollout_events": 8635,
+      "reference_mean_host_decision_ms": 1610.0122525,
+      "optimized_mean_host_decision_ms": 111.8182345
+    },
+    "release_set": {
+      "reference_mean_rollouts": 826,
+      "optimized_mean_rollouts": 55.5,
+      "reference_mean_rollout_events": 136745,
+      "optimized_mean_rollout_events": 8635,
+      "reference_mean_host_decision_ms": 1585.719244,
+      "optimized_mean_host_decision_ms": 106.869395
+    }
+  }
+}

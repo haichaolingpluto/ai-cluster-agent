@@ -1,0 +1,51 @@
+{
+  "step": 32,
+  "type": "synthetic_mechanism_stress",
+  "cells": [
+    {
+      "overlap": "one_owner",
+      "service": "symmetric",
+      "windows": 20
+    },
+    {
+      "overlap": "one_owner",
+      "service": "asymmetric",
+      "windows": 20
+    },
+    {
+      "overlap": "two_owner",
+      "service": "symmetric",
+      "windows": 20
+    },
+    {
+      "overlap": "two_owner",
+      "service": "asymmetric",
+      "windows": 20
+    }
+  ],
+  "input_sha256": "b64bd64fc9f4813128eab3a6a3b8892537da257c5ca4d87addd55cdc0bd51e41",
+  "capacity": 16,
+  "jobs_per_window": 48,
+  "policies": [
+    "inherit",
+    "release_set",
+    "search_all"
+  ],
+  "parameters": {
+    "capacity": 16,
+    "bandwidth": 4096.0,
+    "chunk_bytes": 16384,
+    "latency": 0.5,
+    "max_wait": 250.0,
+    "k": 6,
+    "l": 2,
+    "epsilon": 0.0,
+    "rollout_budget": 13,
+    "rollout_event_budget": 200000,
+    "skip_forced": true
+  },
+  "generator": "Eight initial two-GPU owners; forty queued two-GPU jobs. The declared factors are one-owner versus two-owner blocking and symmetric versus asymmetric service. All cells and seeds are retained.",
+  "generation_seed": "Python random.Random(320000 + seed); each paired cell uses the same seed.",
+  "candidate_protocol": "FairEngine release_set/search_all use the same per-decision candidate count cap 13; inherit is a simple baseline.",
+  "model_boundary": "CPU/synthetic event model; virtual GPU IDs, one serialized aggregate ring-payload link; no hardware timing or real cluster trace."
+}

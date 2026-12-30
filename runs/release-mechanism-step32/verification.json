@@ -1,0 +1,13 @@
+{
+  "inputs": "b64bd64fc9f4813128eab3a6a3b8892537da257c5ca4d87addd55cdc0bd51e41",
+  "protocol": "6c293615783674a5eb680c8ffcab4aa7ebf6388ebb8621a5382c09969506c820",
+  "windows": 80,
+  "policy_runs": 240,
+  "rows": 240,
+  "contrasts": 160,
+  "all_trajectories_completed": true,
+  "gpu_lease_and_link_checks": true,
+  "windows_csv": "42c487f9b6e291c1a7bade812110796c6374a0d808e7557c4fcf71c87ea2dbbc",
+  "contrasts_csv": "0a8d79a27301ccc8994ffa97b4e1462ec720228b5ffe1e10a3bdfc8025a2e1e5",
+  "cell_summary": "bfb6101c893b77e6a9e614e48f77beb98f96bf236efc016d7020685fc85c7327"
+}

@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="770" viewBox="0 0 1200 770">
+<title>Step 34 best cell: six communication scheduling strategies</title>
+<desc>Mean JCT, P95 JCT, and makespan for the post hoc best cell; values are synthetic microseconds.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="1200.00" height="770.00" fill="#f3f7fb" rx="0"/>
+<text x="34.00" y="42.00" font-size="28" fill="#122d45" font-weight="700" text-anchor="start" style="">最佳条件下的六种通信调度策略</text>
+<text x="34.00" y="72.00" font-size="16" fill="#364d63" font-weight="400" text-anchor="start" style="">三 owner · 对称通信服务 · 集中队列；最佳格在完整12格后按平均JCT降幅识别</text>
+<line x1="34.00" y1="93.00" x2="1166.00" y2="93.00" stroke="#d8e1eb" stroke-width="1.2"/>
+<rect x="30.00" y="112.00" width="350.00" height="530.00" fill="#ffffff" rx="10" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="48.00" y="146.00" font-size="20" fill="#122d45" font-weight="700" text-anchor="start" style="">平均 JCT（μs）</text>
+<line x1="80.00" y1="570.00" x2="358.00" y2="570.00" stroke="#122d45" stroke-width="1.4"/>
+<text x="72.00" y="575.00" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">0</text>
+<line x1="80.00" y1="476.25" x2="358.00" y2="476.25" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="72.00" y="481.25" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">96</text>
+<line x1="80.00" y1="382.50" x2="358.00" y2="382.50" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="72.00" y="387.50" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">191</text>
+<line x1="80.00" y1="288.75" x2="358.00" y2="288.75" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="72.00" y="293.75" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">287</text>
+<line x1="80.00" y1="195.00" x2="358.00" y2="195.00" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="72.00" y="200.00" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">383</text>
+<line x1="80.00" y1="195.00" x2="80.00" y2="570.00" stroke="#122d45" stroke-width="1.2"/>
+<rect x="88.00" y="252.20" width="31.00" height="317.80" fill="#aab8c7" rx="3"/>
+<text x="103.50" y="245.20" font-size="10" fill="#aab8c7" font-weight="700" text-anchor="middle" style="">324.5</text>
+<text x="103.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">FIFO</text>
+<rect x="132.00" y="289.31" width="31.00" height="280.69" fill="#c39b5a" rx="3"/>
+<text x="147.50" y="282.31" font-size="10" fill="#c39b5a" font-weight="700" text-anchor="middle" style="">286.6</text>
+<text x="147.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">Shortest</text>
+<rect x="176.00" y="289.68" width="31.00" height="280.32" fill="#d37a4d" rx="3"/>
+<text x="191.50" y="282.68" font-size="10" fill="#d37a4d" font-weight="700" text-anchor="middle" style="">286.2</text>
+<text x="191.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">GPU-release</text>
+<rect x="220.00" y="304.79" width="31.00" height="265.21" fill="#7c93aa" rx="3"/>
+<text x="235.50" y="297.79" font-size="10" fill="#7c93aa" font-weight="700" text-anchor="middle" style="">270.8</text>
+<text x="235.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">Inherit</text>
+<rect x="264.00" y="304.71" width="31.00" height="265.29" fill="#2f5d8a" rx="3"/>
+<text x="279.50" y="297.71" font-size="10" fill="#2f5d8a" font-weight="700" text-anchor="middle" style="">270.9</text>
+<text x="279.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">search_all</text>
+<rect x="308.00" y="344.15" width="31.00" height="225.85" fill="#007769" rx="3"/>
+<text x="323.50" y="337.15" font-size="10" fill="#007769" font-weight="700" text-anchor="middle" style="">230.6</text>
+<text x="323.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">RSCS</text>
+<rect x="410.00" y="112.00" width="350.00" height="530.00" fill="#ffffff" rx="10" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="428.00" y="146.00" font-size="20" fill="#122d45" font-weight="700" text-anchor="start" style="">P95 JCT（μs）</text>
+<line x1="460.00" y1="570.00" x2="738.00" y2="570.00" stroke="#122d45" stroke-width="1.4"/>
+<text x="452.00" y="575.00" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">0</text>
+<line x1="460.00" y1="476.25" x2="738.00" y2="476.25" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="452.00" y="481.25" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">173</text>
+<line x1="460.00" y1="382.50" x2="738.00" y2="382.50" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="452.00" y="387.50" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">346</text>
+<line x1="460.00" y1="288.75" x2="738.00" y2="288.75" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="452.00" y="293.75" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">519</text>
+<line x1="460.00" y1="195.00" x2="738.00" y2="195.00" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="452.00" y="200.00" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">692</text>
+<line x1="460.00" y1="195.00" x2="460.00" y2="570.00" stroke="#122d45" stroke-width="1.2"/>
+<rect x="468.00" y="284.48" width="31.00" height="285.52" fill="#aab8c7" rx="3"/>
+<text x="483.50" y="277.48" font-size="10" fill="#aab8c7" font-weight="700" text-anchor="middle" style="">526.5</text>
+<text x="483.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">FIFO</text>
+<rect x="512.00" y="252.20" width="31.00" height="317.80" fill="#c39b5a" rx="3"/>
+<text x="527.50" y="245.20" font-size="10" fill="#c39b5a" font-weight="700" text-anchor="middle" style="">586.0</text>
+<text x="527.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">Shortest</text>
+<rect x="556.00" y="255.88" width="31.00" height="314.12" fill="#d37a4d" rx="3"/>
+<text x="571.50" y="248.88" font-size="10" fill="#d37a4d" font-weight="700" text-anchor="middle" style="">579.2</text>
+<text x="571.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">GPU-release</text>
+<rect x="600.00" y="286.98" width="31.00" height="283.02" fill="#7c93aa" rx="3"/>
+<text x="615.50" y="279.98" font-size="10" fill="#7c93aa" font-weight="700" text-anchor="middle" style="">521.9</text>
+<text x="615.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">Inherit</text>
+<rect x="644.00" y="283.29" width="31.00" height="286.71" fill="#2f5d8a" rx="3"/>
+<text x="659.50" y="276.29" font-size="10" fill="#2f5d8a" font-weight="700" text-anchor="middle" style="">528.7</text>
+<text x="659.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">search_all</text>
+<rect x="688.00" y="296.01" width="31.00" height="273.99" fill="#007769" rx="3"/>
+<text x="703.50" y="289.01" font-size="10" fill="#007769" font-weight="700" text-anchor="middle" style="">505.2</text>
+<text x="703.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">RSCS</text>
+<rect x="790.00" y="112.00" width="350.00" height="530.00" fill="#ffffff" rx="10" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="808.00" y="146.00" font-size="20" fill="#122d45" font-weight="700" text-anchor="start" style="">Makespan（μs）</text>
+<line x1="840.00" y1="570.00" x2="1118.00" y2="570.00" stroke="#122d45" stroke-width="1.4"/>
+<text x="832.00" y="575.00" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">0</text>
+<line x1="840.00" y1="476.25" x2="1118.00" y2="476.25" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="832.00" y="481.25" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">181</text>
+<line x1="840.00" y1="382.50" x2="1118.00" y2="382.50" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="832.00" y="387.50" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">361</text>
+<line x1="840.00" y1="288.75" x2="1118.00" y2="288.75" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="832.00" y="293.75" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">542</text>
+<line x1="840.00" y1="195.00" x2="1118.00" y2="195.00" stroke="#d8e1eb" stroke-width="1.1"/>
+<text x="832.00" y="200.00" font-size="11" fill="#364d63" font-weight="400" text-anchor="end" style="">723</text>
+<line x1="840.00" y1="195.00" x2="840.00" y2="570.00" stroke="#122d45" stroke-width="1.2"/>
+<rect x="848.00" y="263.59" width="31.00" height="306.41" fill="#aab8c7" rx="3"/>
+<text x="863.50" y="256.59" font-size="10" fill="#aab8c7" font-weight="700" text-anchor="middle" style="">590.8</text>
+<text x="863.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">FIFO</text>
+<rect x="892.00" y="252.20" width="31.00" height="317.80" fill="#c39b5a" rx="3"/>
+<text x="907.50" y="245.20" font-size="10" fill="#c39b5a" font-weight="700" text-anchor="middle" style="">612.7</text>
+<text x="907.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">Shortest</text>
+<rect x="936.00" y="255.72" width="31.00" height="314.28" fill="#d37a4d" rx="3"/>
+<text x="951.50" y="248.72" font-size="10" fill="#d37a4d" font-weight="700" text-anchor="middle" style="">605.9</text>
+<text x="951.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">GPU-release</text>
+<rect x="980.00" y="284.04" width="31.00" height="285.96" fill="#7c93aa" rx="3"/>
+<text x="995.50" y="277.04" font-size="10" fill="#7c93aa" font-weight="700" text-anchor="middle" style="">551.3</text>
+<text x="995.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">Inherit</text>
+<rect x="1024.00" y="263.39" width="31.00" height="306.61" fill="#2f5d8a" rx="3"/>
+<text x="1039.50" y="256.39" font-size="10" fill="#2f5d8a" font-weight="700" text-anchor="middle" style="">591.1</text>
+<text x="1039.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">search_all</text>
+<rect x="1068.00" y="274.61" width="31.00" height="295.39" fill="#007769" rx="3"/>
+<text x="1083.50" y="267.61" font-size="10" fill="#007769" font-weight="700" text-anchor="middle" style="">569.5</text>
+<text x="1083.50" y="590.00" font-size="10" fill="#364d63" font-weight="400" text-anchor="middle" style="">RSCS</text>
+<text x="34.00" y="680.00" font-size="14" fill="#122d45" font-weight="700" text-anchor="start" style="">图例</text>
+<rect x="80.00" y="668.00" width="13.00" height="13.00" fill="#aab8c7" rx="2"/>
+<text x="99.00" y="680.00" font-size="13" fill="#364d63" font-weight="400" text-anchor="start" style="">FIFO</text>
+<rect x="192.00" y="668.00" width="13.00" height="13.00" fill="#c39b5a" rx="2"/>
+<text x="211.00" y="680.00" font-size="13" fill="#364d63" font-weight="400" text-anchor="start" style="">Shortest</text>
+<rect x="304.00" y="668.00" width="13.00" height="13.00" fill="#d37a4d" rx="2"/>
+<text x="323.00" y="680.00" font-size="13" fill="#364d63" font-weight="400" text-anchor="start" style="">GPU-release</text>
+<rect x="434.00" y="668.00" width="13.00" height="13.00" fill="#7c93aa" rx="2"/>
+<text x="453.00" y="680.00" font-size="13" fill="#364d63" font-weight="400" text-anchor="start" style="">Inherit</text>
+<rect x="546.00" y="668.00" width="13.00" height="13.00" fill="#2f5d8a" rx="2"/>
+<text x="565.00" y="680.00" font-size="13" fill="#364d63" font-weight="400" text-anchor="start" style="">search_all</text>
+<rect x="658.00" y="668.00" width="13.00" height="13.00" fill="#007769" rx="2"/>
+<text x="677.00" y="680.00" font-size="13" fill="#364d63" font-weight="400" text-anchor="start" style="">RSCS</text>
+<text x="34.00" y="714.00" font-size="14" fill="#364d63" font-weight="400" text-anchor="start" style="">RSCS相对同预算 search_all 的平均JCT降幅：14.87%（20个配对seed，胜/平/负 20/0/0）</text>
+<text x="34.00" y="740.00" font-size="13" fill="#364d63" font-weight="400" text-anchor="start" style="font-style:italic;">CPU/synthetic mechanism-stress model；单位为合成 μs。RSCS 的 makespan 仍高于 Inherit，不能据此宣称全面优于所有基线。</text>
+</g>
+</svg>

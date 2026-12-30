@@ -1,0 +1,14 @@
+{
+  "files": {
+    "summary.csv": "8455c57d44e9e39a34e186addb3a9fc6800be1cc9186faf06d922416af6d9bcb",
+    "contrasts.csv": "17a8e199e795a0324db8db9e5cc9a4ff9bfe0f941068a63b2a5e21d20b00a5a2",
+    "budgets.csv": "efbb5c82b1fada445ed93c252a0a6bcbb129822210ac54aea42af9444850f9ab",
+    "load-control.csv": "6975d1eb1f8821d465c8313d7fc7a3f906de858d6efd8ee1ef77526dfedae272"
+  },
+  "script": "633f73e2f2ee5225baf4f27cf2c9ffa6da165ae3c9e215971b157ced7367da10",
+  "numpy": "2.2.6",
+  "bootstrap_seed": 30,
+  "draws": 10000,
+  "verification": "020a14bfc11ca50d00acc49c289603a633387f6555d8a3c8d812d0999401a70f",
+  "extra": "eddc5e345e645c85967be3a64f37e110a7aabb3dbba65b7bc043d3907fa0df0c"
+}

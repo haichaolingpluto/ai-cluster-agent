@@ -22,11 +22,27 @@ def digest_vector(values):
 def environment():
     import torch
     import torch.distributed as dist
+    device_count = torch.cuda.device_count()
+    devices = []
+    for index in range(device_count):
+        try:
+            name = torch.cuda.get_device_name(index)
+            capability = list(torch.cuda.get_device_capability(index))
+        except Exception as error:
+            name = None
+            capability = None
+            devices.append({'index': index, 'name': name, 'capability': capability,
+                            'query_error': str(error)})
+            continue
+        devices.append({'index': index, 'name': name, 'capability': capability})
+    blockers = [] if device_count >= 2 else ['fewer_than_two_visible_cuda_devices']
     return {'python': platform.python_version(), 'torch': torch.__version__,
-            'cuda_build': torch.version.cuda, 'cuda_available': torch.cuda.is_available(),
-            'cuda_device_count': torch.cuda.device_count(), 'gloo_available': dist.is_gloo_available(),
-            'cpu': platform.processor(), 'platform': platform.platform(),
-            'gpu_capture_blockers': [] if torch.cuda.device_count() >= 2 else ['fewer_than_two_visible_cuda_devices'],
+            'torch_version': torch.__version__, 'cuda_build': torch.version.cuda,
+            'cuda_version': torch.version.cuda, 'cuda_available': torch.cuda.is_available(),
+            'cuda_device_count': device_count, 'device_count': device_count,
+            'cuda_devices': devices, 'gpus': devices,
+            'gloo_available': dist.is_gloo_available(), 'cpu': platform.processor(),
+            'platform': platform.platform(), 'gpu_capture_blockers': blockers,
             'boundary': 'CUDA build or NCCL availability does not prove usable hardware'}
 
 

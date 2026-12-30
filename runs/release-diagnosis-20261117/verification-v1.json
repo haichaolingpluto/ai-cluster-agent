@@ -1,0 +1,1015 @@
+{
+  "counts": {
+    "policy_windows": 120,
+    "release_decisions": 423,
+    "single_ready": 401,
+    "multiple_ready": 22,
+    "multi_owner_snapshots": 264,
+    "multi_ready_owner_snapshots": 22,
+    "offline_snapshots": 22,
+    "true_pool_changes_argmin_action": 4
+  },
+  "checks_passed": true,
+  "repeat_equal_excluding_host_timings": false,
+  "variant_summary": {
+    "original": {
+      "release_mean_jct": 648.3513534261068,
+      "search_all_mean_jct": 648.3513534261068,
+      "release_minus_inherit": [
+        0.0,
+        0.0,
+        6.432373046875,
+        -0.06077067057299246
+      ],
+      "descriptive_ci": {
+        "mean": 1.5929005940755019,
+        "ci95": [
+          -0.04557800292974434,
+          4.82427978515625
+        ],
+        "samples": 2000,
+        "unit": "paired difference per window"
+      },
+      "release_trace_equal_original": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    "half_error": {
+      "release_mean_jct": 646.7432601643881,
+      "search_all_mean_jct": 646.7432601643881,
+      "release_minus_inherit": [
+        0.0,
+        0.0,
+        0.0,
+        -0.06077067057299246
+      ],
+      "descriptive_ci": {
+        "mean": -0.015192667643248114,
+        "ci95": [
+          -0.04557800292974434,
+          0.0
+        ],
+        "samples": 2000,
+        "unit": "paired difference per window"
+      },
+      "release_trace_equal_original": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    "double_error": {
+      "release_mean_jct": 647.0101414713542,
+      "search_all_mean_jct": 647.0101414713542,
+      "release_minus_inherit": [
+        0.0,
+        0.0,
+        1.0067545572916288,
+        0.0
+      ],
+      "descriptive_ci": {
+        "mean": 0.2516886393229072,
+        "ci95": [
+          0.0,
+          0.7550659179687216
+        ],
+        "samples": 2000,
+        "unit": "paired difference per window"
+      },
+      "release_trace_equal_original": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    "constant_compute": {
+      "release_mean_jct": 648.1148574544271,
+      "search_all_mean_jct": 648.1148574544271,
+      "release_minus_inherit": [
+        0.0,
+        0.0,
+        5.425618489583371,
+        0.0
+      ],
+      "descriptive_ci": {
+        "mean": 1.3564046223958428,
+        "ci95": [
+          0.0,
+          4.069213867187528
+        ],
+        "samples": 2000,
+        "unit": "paired difference per window"
+      },
+      "release_trace_equal_original": [
+        true,
+        true,
+        false,
+        false
+      ]
+    },
+    "constant_post": {
+      "release_mean_jct": 647.899505078125,
+      "search_all_mean_jct": 647.899505078125,
+      "release_minus_inherit": [
+        0.0,
+        0.0,
+        4.624979654947879,
+        -0.06077067057299246
+      ],
+      "descriptive_ci": {
+        "mean": 1.1410522460937216,
+        "ci95": [
+          -0.04557800292974434,
+          3.468734741210909
+        ],
+        "samples": 2000,
+        "unit": "paired difference per window"
+      },
+      "release_trace_equal_original": [
+        true,
+        true,
+        false,
+        true
+      ]
+    },
+    "constant_both": {
+      "release_mean_jct": 650.0477035237631,
+      "search_all_mean_jct": 649.7960148844402,
+      "release_minus_inherit": [
+        0.0,
+        6.7246297200520075,
+        6.432373046875,
+        0.0
+      ],
+      "descriptive_ci": {
+        "mean": 3.289250691731752,
+        "ci95": [
+          0.0,
+          6.578501383463504
+        ],
+        "samples": 2000,
+        "unit": "paired difference per window"
+      },
+      "release_trace_equal_original": [
+        true,
+        false,
+        true,
+        false
+      ]
+    }
+  },
+  "first_divergence_details": [
+    {
+      "window": 2,
+      "first_divergence": {
+        "event_index": 50,
+        "release_set_event": {
+          "time_us": 152.0,
+          "event": "send",
+          "job": "66933b691f20800cbbdee843",
+          "bytes": 16384,
+          "phase": "aggregate_ring_payload"
+        },
+        "inherit_event": {
+          "time_us": 152.0,
+          "event": "send",
+          "job": "00d767cd247b326a4c871d37",
+          "bytes": 16384,
+          "phase": "aggregate_ring_payload"
+        },
+        "identical_event_prefix": true
+      },
+      "offline": {
+        "time_us": 152.0,
+        "observed_ids": [
+          "00d767cd247b326a4c871d37",
+          "1e40bba78c7e9f0817d0cf81",
+          "2db809e849c03d05f95a1964",
+          "2e6b82a2753a61c155f4b2ff",
+          "35950f9cd62d6028e7546121",
+          "4564fdedeefb2c1b995a0e51",
+          "47eaa2327521a3a35c611e20",
+          "50e2deaf8482d6fae062ecc7",
+          "5bbbf7d9852f3e75c3b70920",
+          "5d38eeaa33b06027449dc92a",
+          "66933b691f20800cbbdee843",
+          "715cad8af65bdb3efedd91a0",
+          "7a8d3d8a97e28a22dd316266",
+          "839bfe0dcdbf978fcd29f1ac",
+          "a22ef0aa451254cc3999ae78",
+          "aa11f75eb4935d0befa9a25d",
+          "ae00159a29ec874fe8081727",
+          "ae1d11c21c4012a9bc31a62b",
+          "c0a0db9dac4c5a7aef3a6b88",
+          "c87bc847d597a3cbf1b403b6",
+          "cfb7ef6acb211410dff4452e",
+          "fc7b213d12554f2c6a2d38c1"
+        ],
+        "chosen_action": "66933b691f20800cbbdee843",
+        "inherit_action_same_state": "00d767cd247b326a4c871d37",
+        "base_action": "66933b691f20800cbbdee843",
+        "scores": [
+          {
+            "order": [],
+            "next_action": "66933b691f20800cbbdee843",
+            "in_release_pool": true,
+            "in_unguided_pool": true,
+            "predicted_persistent_order_cost": 10100.066234834558,
+            "offline_true_persistent_order_cost": 10275.8623046875
+          },
+          {
+            "order": [
+              "00d767cd247b326a4c871d37"
+            ],
+            "next_action": "00d767cd247b326a4c871d37",
+            "in_release_pool": true,
+            "in_unguided_pool": true,
+            "predicted_persistent_order_cost": 10355.63239820772,
+            "offline_true_persistent_order_cost": 10145.6474609375
+          },
+          {
+            "order": [
+              "66933b691f20800cbbdee843"
+            ],
+            "next_action": "66933b691f20800cbbdee843",
+            "in_release_pool": true,
+            "in_unguided_pool": true,
+            "predicted_persistent_order_cost": 10100.066234834558,
+            "offline_true_persistent_order_cost": 10275.8623046875
+          },
+          {
+            "order": [
+              "00d767cd247b326a4c871d37",
+              "66933b691f20800cbbdee843"
+            ],
+            "next_action": "00d767cd247b326a4c871d37",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 10355.63239820772,
+            "offline_true_persistent_order_cost": 10145.6474609375
+          },
+          {
+            "order": [
+              "66933b691f20800cbbdee843",
+              "00d767cd247b326a4c871d37"
+            ],
+            "next_action": "66933b691f20800cbbdee843",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 10100.066234834558,
+            "offline_true_persistent_order_cost": 10275.8623046875
+          }
+        ],
+        "one_step": [
+          {
+            "action": "00d767cd247b326a4c871d37",
+            "predicted_first_then_shortest_cost": 10167.566234834558,
+            "offline_true_first_then_shortest_cost": 10372.00634765625,
+            "offline_true_first_then_inherit_cost": 10121.4853515625
+          },
+          {
+            "action": "66933b691f20800cbbdee843",
+            "predicted_first_then_shortest_cost": 10100.066234834558,
+            "offline_true_first_then_shortest_cost": 10275.8623046875,
+            "offline_true_first_then_inherit_cost": 10169.11328125
+          }
+        ],
+        "predicted_dynamic_inherit_cost": 10355.63239820772,
+        "offline_true_dynamic_inherit_cost": 10121.4853515625
+      },
+      "per_job_jct_minus_inherit": [
+        {
+          "id": "00d767cd247b326a4c871d37",
+          "difference_us": 19.00830078125
+        },
+        {
+          "id": "50e2deaf8482d6fae062ecc7",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "2e6b82a2753a61c155f4b2ff",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "2be7cae10fdf41443d3cacf3",
+          "difference_us": 0.0
+        },
+        {
+          "id": "ae00159a29ec874fe8081727",
+          "difference_us": 18.94091796875
+        },
+        {
+          "id": "66933b691f20800cbbdee843",
+          "difference_us": -28.81787109375
+        },
+        {
+          "id": "7a8d3d8a97e28a22dd316266",
+          "difference_us": -28.81787109375
+        },
+        {
+          "id": "c87bc847d597a3cbf1b403b6",
+          "difference_us": -28.81787109375
+        },
+        {
+          "id": "a22ef0aa451254cc3999ae78",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "4564fdedeefb2c1b995a0e51",
+          "difference_us": -28.817871093750057
+        },
+        {
+          "id": "ae1d11c21c4012a9bc31a62b",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "77da36b734d0bf6fdd8e7bde",
+          "difference_us": 0.0
+        },
+        {
+          "id": "5d38eeaa33b06027449dc92a",
+          "difference_us": -28.81787109375
+        },
+        {
+          "id": "35950f9cd62d6028e7546121",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "fc7b213d12554f2c6a2d38c1",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "1e40bba78c7e9f0817d0cf81",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "839bfe0dcdbf978fcd29f1ac",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "715cad8af65bdb3efedd91a0",
+          "difference_us": 8.28076171875
+        },
+        {
+          "id": "2db809e849c03d05f95a1964",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "aa11f75eb4935d0befa9a25d",
+          "difference_us": -28.81787109375
+        },
+        {
+          "id": "5bbbf7d9852f3e75c3b70920",
+          "difference_us": 18.94091796875
+        },
+        {
+          "id": "c0a0db9dac4c5a7aef3a6b88",
+          "difference_us": 8.28076171875
+        },
+        {
+          "id": "cfb7ef6acb211410dff4452e",
+          "difference_us": 23.07568359375
+        },
+        {
+          "id": "47eaa2327521a3a35c611e20",
+          "difference_us": 23.07568359375
+        }
+      ]
+    },
+    {
+      "window": 3,
+      "first_divergence": {
+        "event_index": 91,
+        "release_set_event": {
+          "time_us": 394.90625,
+          "event": "send",
+          "job": "96b86b941726ead37b74e1d2",
+          "bytes": 16384,
+          "phase": "aggregate_ring_payload"
+        },
+        "inherit_event": {
+          "time_us": 394.90625,
+          "event": "send",
+          "job": "1543ffbdc60ff528aa0bd4a9",
+          "bytes": 16384,
+          "phase": "aggregate_ring_payload"
+        },
+        "identical_event_prefix": true
+      },
+      "offline": {
+        "time_us": 394.90625,
+        "observed_ids": [
+          "1543ffbdc60ff528aa0bd4a9",
+          "27d7c142bcf3a38f972c1c94",
+          "2b67e14ef8374d26509c79e4",
+          "8346cc860317aada24087c82",
+          "8e7973f0d9e1b2d730d1968f",
+          "8f60588c75cc92344b41a7ea",
+          "96b86b941726ead37b74e1d2",
+          "a5126e5c08eaedf335a58ae5",
+          "a79a5b7946c21ed82ac3edba",
+          "c36c91b12403b6e61cbf62ee",
+          "c39442eef3258de472dff170",
+          "d6a5eaae0a87702f3cc476e0",
+          "dcebbc2b214202e61b000ff0",
+          "ec6104cff0462fe356cb9a0f",
+          "f223103f71f21d33d1b039dc",
+          "f46f2372713fa3b847a224c0",
+          "f5b03e383c837f6218699ee2"
+        ],
+        "chosen_action": "96b86b941726ead37b74e1d2",
+        "inherit_action_same_state": "1543ffbdc60ff528aa0bd4a9",
+        "base_action": "1543ffbdc60ff528aa0bd4a9",
+        "scores": [
+          {
+            "order": [],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": true,
+            "in_unguided_pool": true,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": true,
+            "in_unguided_pool": true,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": true,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": true,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": true,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": true,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "96b86b941726ead37b74e1d2",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "96b86b941726ead37b74e1d2",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "f46f2372713fa3b847a224c0",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "f46f2372713fa3b847a224c0",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "f5b03e383c837f6218699ee2",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "1543ffbdc60ff528aa0bd4a9",
+              "f5b03e383c837f6218699ee2",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "1543ffbdc60ff528aa0bd4a9",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "1543ffbdc60ff528aa0bd4a9",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "f46f2372713fa3b847a224c0",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "f46f2372713fa3b847a224c0",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "f5b03e383c837f6218699ee2",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "96b86b941726ead37b74e1d2",
+              "f5b03e383c837f6218699ee2",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "1543ffbdc60ff528aa0bd4a9",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "1543ffbdc60ff528aa0bd4a9",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "96b86b941726ead37b74e1d2",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "96b86b941726ead37b74e1d2",
+              "f5b03e383c837f6218699ee2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "f5b03e383c837f6218699ee2",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f46f2372713fa3b847a224c0",
+              "f5b03e383c837f6218699ee2",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "1543ffbdc60ff528aa0bd4a9",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "1543ffbdc60ff528aa0bd4a9",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "96b86b941726ead37b74e1d2",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "96b86b941726ead37b74e1d2",
+              "f46f2372713fa3b847a224c0"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "f46f2372713fa3b847a224c0",
+              "1543ffbdc60ff528aa0bd4a9"
+            ],
+            "next_action": "1543ffbdc60ff528aa0bd4a9",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9646.395409650733,
+            "offline_true_persistent_order_cost": 9655.194939062501
+          },
+          {
+            "order": [
+              "f5b03e383c837f6218699ee2",
+              "f46f2372713fa3b847a224c0",
+              "96b86b941726ead37b74e1d2"
+            ],
+            "next_action": "96b86b941726ead37b74e1d2",
+            "in_release_pool": false,
+            "in_unguided_pool": false,
+            "predicted_persistent_order_cost": 9644.936913556983,
+            "offline_true_persistent_order_cost": 9653.736442968751
+          }
+        ],
+        "one_step": [
+          {
+            "action": "1543ffbdc60ff528aa0bd4a9",
+            "predicted_first_then_shortest_cost": 9646.395409650733,
+            "offline_true_first_then_shortest_cost": 9655.194939062501,
+            "offline_true_first_then_inherit_cost": 9655.194939062501
+          },
+          {
+            "action": "96b86b941726ead37b74e1d2",
+            "predicted_first_then_shortest_cost": 9650.895409650733,
+            "offline_true_first_then_shortest_cost": 9659.694939062501,
+            "offline_true_first_then_inherit_cost": 9659.694939062501
+          }
+        ],
+        "predicted_dynamic_inherit_cost": 9646.395409650733,
+        "offline_true_dynamic_inherit_cost": 9655.194939062501
+      },
+      "per_job_jct_minus_inherit": [
+        {
+          "id": "7cb34263c89ed84d113f2add",
+          "difference_us": 0.0
+        },
+        {
+          "id": "83b991c9dddea1ac35399546",
+          "difference_us": 0.0
+        },
+        {
+          "id": "f5b03e383c837f6218699ee2",
+          "difference_us": 0.0
+        },
+        {
+          "id": "3730458c695fa02d599774a7",
+          "difference_us": 0.0
+        },
+        {
+          "id": "96b86b941726ead37b74e1d2",
+          "difference_us": -6.771484375
+        },
+        {
+          "id": "c36c91b12403b6e61cbf62ee",
+          "difference_us": 0.0
+        },
+        {
+          "id": "27d7c142bcf3a38f972c1c94",
+          "difference_us": -6.771484375
+        },
+        {
+          "id": "a5126e5c08eaedf335a58ae5",
+          "difference_us": 0.0
+        },
+        {
+          "id": "dcebbc2b214202e61b000ff0",
+          "difference_us": 0.0
+        },
+        {
+          "id": "11c21002f8ebe9e0f86499d7",
+          "difference_us": 0.0
+        },
+        {
+          "id": "8e7973f0d9e1b2d730d1968f",
+          "difference_us": 0.0
+        },
+        {
+          "id": "1543ffbdc60ff528aa0bd4a9",
+          "difference_us": 12.08447265625
+        },
+        {
+          "id": "c39442eef3258de472dff170",
+          "difference_us": 0.0
+        },
+        {
+          "id": "3eda338ff318800cce8f4c91",
+          "difference_us": 0.0
+        },
+        {
+          "id": "94144ab04e12241a50a15b8d",
+          "difference_us": 0.0
+        },
+        {
+          "id": "f46f2372713fa3b847a224c0",
+          "difference_us": 0.0
+        },
+        {
+          "id": "54642892b6785d5591dea685",
+          "difference_us": 0.0
+        },
+        {
+          "id": "ec6104cff0462fe356cb9a0f",
+          "difference_us": 0.0
+        },
+        {
+          "id": "8346cc860317aada24087c82",
+          "difference_us": 0.0
+        },
+        {
+          "id": "2b67e14ef8374d26509c79e4",
+          "difference_us": 0.0
+        },
+        {
+          "id": "f223103f71f21d33d1b039dc",
+          "difference_us": 0.0
+        },
+        {
+          "id": "a79a5b7946c21ed82ac3edba",
+          "difference_us": 0.0
+        },
+        {
+          "id": "8f60588c75cc92344b41a7ea",
+          "difference_us": 0.0
+        },
+        {
+          "id": "d6a5eaae0a87702f3cc476e0",
+          "difference_us": 0.0
+        }
+      ]
+    }
+  ]
+}

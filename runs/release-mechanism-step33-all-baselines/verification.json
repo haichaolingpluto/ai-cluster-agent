@@ -1,0 +1,11 @@
+{
+  "input_sha256": "b64bd64fc9f4813128eab3a6a3b8892537da257c5ca4d87addd55cdc0bd51e41",
+  "protocol_sha256": "fc7ba8a66936f61f5dcc261911c523821c01e2bb0527feabe2b1961b3cc1df10",
+  "windows": 80,
+  "policy_runs": 480,
+  "completed": true,
+  "gpu_lease_and_link_checks": true,
+  "windows_sha256": "5d872cdc2c376c988c051652d7d675bc9283deebcd7227fa7396e64bbd51c713",
+  "cell_summary_sha256": "0183399b0373a08e457409aa4f73b27a807e3ab6abbd9737032714c02c70f1ff",
+  "contrasts_sha256": "40081abc005069052abac50e9fd5b1592c73b188fc3fef5fb543e3f04a40d087"
+}

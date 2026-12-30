@@ -1,0 +1,16 @@
+{
+  "seed": 31,
+  "resamples": 10000,
+  "unit": "paired windows",
+  "files": {
+    "summary.csv": "b2424e59e8792c97a0938af5db1b38e678ccd64e700ad3526b77b4281dfb4cd5",
+    "contrasts.csv": "eb877b9c18da142fa4f8ba1b2a7757666d5c467ad92cccbeb4d9931e76bad026",
+    "changes.csv": "e7c66234405d1b6c56246eb508040a921195382a01b446ac8673cd311f4fc365"
+  },
+  "script": "5916e63ef33ebea50c1b0ce7bfaadcb69338b3ee2172ce4935902d310cc05437",
+  "numpy": "2.2.6",
+  "inputs": {
+    "verified": "8225a68116edb1391ada5e168d24809e2009f46946987e22d5d46e54ba20cf80",
+    "guard": "dfdabf175313b2db8e94d1d95708a6eec836b082a775c1e480c57f3da666ee6e"
+  }
+}

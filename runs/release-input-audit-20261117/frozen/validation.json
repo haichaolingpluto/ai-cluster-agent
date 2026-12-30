@@ -1,0 +1,1547 @@
+[
+  {
+    "job_id": "5c331a1f7bfbd4762275053f",
+    "arrival_raw": "1122258.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 440811,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "b43a9ae7d311571fdbec1270",
+    "arrival_raw": "1122276.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 95751,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "0182e1014e8ae1d0e4e90f00",
+    "arrival_raw": "1122298.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 482548,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "18e69ca44e069228b2b4fdc4",
+    "arrival_raw": "1122326.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 325786,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "5be04000b073eb631487e335",
+    "arrival_raw": "1122365.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 364591,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "aff961b73c33fc1b9263ed86",
+    "arrival_raw": "1122443.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 143818,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "8dfa1f9064860413f9bab365",
+    "arrival_raw": "1123067.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 356166,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "67f93c03090589e30d71a11e",
+    "arrival_raw": "1123540.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 148689,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "a7db6cf8b347b4a6b5667c52",
+    "arrival_raw": "1123828.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 553865,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "4b6300e1ba81b2aa132abcd4",
+    "arrival_raw": "1123933.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 291000,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "078201d12d90f71fd5ccc465",
+    "arrival_raw": "1124356.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 114944,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "d4dd955ff13c7aa6205ff494",
+    "arrival_raw": "1124402.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 197842,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "803d7debd075508335dc422d",
+    "arrival_raw": "1124464.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 44251,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "cb8de068bea3031edd83b79e",
+    "arrival_raw": "1125544.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 359758,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "400.0",
+        "plan_mem_raw": "1.953125",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "030f354c4d41ab2ab53c4e10",
+    "arrival_raw": "1125856.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 263483,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "21101fc99adf4305d5e6a112",
+    "arrival_raw": "1126390.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 255490,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "dc30ffc691bf89bcdef2578d",
+    "arrival_raw": "1127119.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 210187,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "d033e9a09ca19421a452e481",
+    "arrival_raw": "1127281.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 23353,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "b3477f4262595c6b281df15b",
+    "arrival_raw": "1127352.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 444019,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "228256a1238218ee0026f460",
+    "arrival_raw": "1127361.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 427016,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "7177cabed137c60dbe9177de",
+    "arrival_raw": "1127364.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 294449,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "26aee339e3579db262d9b341",
+    "arrival_raw": "1127641.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 366968,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "f0645d6c67117d79632bf6f8",
+    "arrival_raw": "1127697.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 56275,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "80d514013ccc68ba90ffcd0a",
+    "arrival_raw": "1127789.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 523325,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "5cad641760af71a9b9a25e03",
+    "arrival_raw": "1127856.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 555814,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "d20aaa71bd5fbbc0234fda68",
+    "arrival_raw": "1127917.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 410646,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "b5f7b0e67efaa9fb5af5ebe7",
+    "arrival_raw": "1128273.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 227144,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "6be7cfa9cfd9aceb225ef07b",
+    "arrival_raw": "1128343.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 452359,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "22b6cb1e4f1c512b1eeee48d",
+    "arrival_raw": "1128356.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 558338,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "4f275e0d0691a6a764de3eaf",
+    "arrival_raw": "1128463.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 245758,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "500.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "dcf1bd23bb296a8efb35902b",
+    "arrival_raw": "1129126.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 485793,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "14ef711f4bb00ee7cc607453",
+    "arrival_raw": "1129854.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 87580,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "9afdf2dc22225e463d122c95",
+    "arrival_raw": "1129896.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 193382,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "800.0",
+        "plan_mem_raw": "9.765625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "c00d6496997128426a0ad7ab",
+    "arrival_raw": "1130035.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 176981,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "e756ac0af1e8d7fb806e11e9",
+    "arrival_raw": "1130631.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 123401,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "cc7c84af7fe297d9c99caf33",
+    "arrival_raw": "1130733.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 246432,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "52c07fa68b93ec1f4a076fd8",
+    "arrival_raw": "1130821.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 112109,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "d088db868d5230df80599ca1",
+    "arrival_raw": "1130979.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 176489,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "9578ba6f9f147ee4b61a050d",
+    "arrival_raw": "1131091.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 352550,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "36bbc76c2a856aa001866f7e",
+    "arrival_raw": "1131121.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 222990,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "200.0",
+        "plan_mem_raw": "15.625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "0f7d87b47e503ad1626fffe0",
+    "arrival_raw": "1131289.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 215898,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "4000.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100M32"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "9e095509e3046413082d462d",
+    "arrival_raw": "1131333.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 396199,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "c0f3d74a4a59bcd6b0d58544",
+    "arrival_raw": "1131338.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 534617,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "4000.0",
+        "plan_mem_raw": "80.0",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "7f000037626025328867b9aa",
+    "arrival_raw": "1131389.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 50662,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "4000.0",
+        "plan_mem_raw": "80.0",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "541fe921d1e7b39c5ba0e493",
+    "arrival_raw": "1131529.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 252489,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "19.53125",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "126fe7c63e9f23363b5888c1",
+    "arrival_raw": "1131621.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 438707,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "3b7f231d9e181ee53026d5fb",
+    "arrival_raw": "1131803.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 108128,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "817fce51fbc80d9068466e85",
+    "arrival_raw": "1131813.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 87559,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "d1884e21b3a3b2de3925beb2",
+    "arrival_raw": "1132069.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 44057,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "71678d3ed209249e55441e2a",
+    "arrival_raw": "1132198.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 291518,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "4800.0",
+        "plan_mem_raw": "62.5",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "acbf7bd0c777dd21b98b61fa",
+    "arrival_raw": "1132271.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 315789,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "71481843a5c92a59e50268b5",
+    "arrival_raw": "1132511.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 367656,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "8bfb2027d52335bb79c8902b",
+    "arrival_raw": "1132564.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 338733,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "300.0",
+        "plan_cpu_raw": "4800.0",
+        "plan_mem_raw": "62.5",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "7d3452e86aa82abc4c25f98a",
+    "arrival_raw": "1132620.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 290021,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "cbb366349bff2da9c736b51b",
+    "arrival_raw": "1132665.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 91603,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "44724946d2785eaa107016c2",
+    "arrival_raw": "1132768.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 411029,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "d9781c6a2b1314655737b13d",
+    "arrival_raw": "1132813.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 532063,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "f7ca8a801af22ea5c4a6834e",
+    "arrival_raw": "1132967.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 247332,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "d8c1d2156969da76cbb433b0",
+    "arrival_raw": "1133276.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 440578,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "400.0",
+        "plan_mem_raw": "10.0",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "fe8852767f1a855589da360c",
+    "arrival_raw": "1133464.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 368640,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "990e73d70222b34c4bcf8544",
+    "arrival_raw": "1133580.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 119309,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "4a25868575494461e56ed531",
+    "arrival_raw": "1133736.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 79006,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "735a150de6abd59f0cbbbda5",
+    "arrival_raw": "1133838.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 286785,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "1233a3b5e5e3354a20df0157",
+    "arrival_raw": "1134086.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 129301,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "4000.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "V100M32"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "2c928631d97bb5b3a9bd45f2",
+    "arrival_raw": "1134128.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 116808,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "2000.0",
+        "plan_mem_raw": "78.125",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "4bb9434304f893a848f6d0de",
+    "arrival_raw": "1134157.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 304071,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "15993a7bceb8f47409c8285e",
+    "arrival_raw": "1134189.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 533486,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "600.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100M32"
+      }
+    ],
+    "total_gpus": 6
+  },
+  {
+    "job_id": "1b57f40b9b4ac795d5bad4e9",
+    "arrival_raw": "1134317.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 92158,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "7de1b319764f6059fa53e90a",
+    "arrival_raw": "1134473.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 511937,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "0ac83c21ffd8e4d44f7cd11f",
+    "arrival_raw": "1134523.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 63646,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "883cd50164cf0debe95cfe22",
+    "arrival_raw": "1134772.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 495067,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "500.0",
+        "plan_cpu_raw": "50.0",
+        "plan_mem_raw": "48.828125",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "b55a801fd215dfc0aa51811b",
+    "arrival_raw": "1134881.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 373702,
+        "inst_num_raw": "8.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "16e7f0b9d51d181a49fb1e66",
+    "arrival_raw": "1134942.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 539641,
+        "inst_num_raw": "5.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "232d5adf54c274b68c56f348",
+    "arrival_raw": "1134949.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 288195,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "cec53b930c5cec09791ac2a7",
+    "arrival_raw": "1135058.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 282322,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "1600.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "b7c37d3e8a5724647e558186",
+    "arrival_raw": "1135217.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 145909,
+        "inst_num_raw": "6.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "24.4140625",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 6
+  },
+  {
+    "job_id": "070bad30ca67692162a16c25",
+    "arrival_raw": "1135271.0",
+    "roles": [
+      {
+        "task_name": "ps",
+        "source_line": 444082,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      },
+      {
+        "task_name": "worker",
+        "source_line": 444909,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 3
+  },
+  {
+    "job_id": "2e00783b7dac504bc1b63435",
+    "arrival_raw": "1135289.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 145284,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "0ed33775b9148858d517bb30",
+    "arrival_raw": "1135393.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 126939,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "T4"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "2df98816dda54ce882e8ac77",
+    "arrival_raw": "1135420.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 7705,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "1be3fb88f3b14470c36e3134",
+    "arrival_raw": "1135762.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 209466,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "b3a96c79caeb3eb1a25b44cd",
+    "arrival_raw": "1135784.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 382713,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "500.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "97.65625",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "27167a848dc3b81c974a07b9",
+    "arrival_raw": "1135799.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 159639,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "cb2dc2c9b5529a88589b6dcc",
+    "arrival_raw": "1135805.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 247288,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "96174efb1c78b580c33debf6",
+    "arrival_raw": "1135814.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 424475,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "500.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "97.65625",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "e6f820f922bbcabc46e1c592",
+    "arrival_raw": "1135890.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 221355,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "cc446d5a277bed09a742b0cb",
+    "arrival_raw": "1135897.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 346065,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "400.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "2566a22ef40776665dac86ff",
+    "arrival_raw": "1135924.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 486657,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "500.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "97.65625",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "a36f4dd721615300aff35e77",
+    "arrival_raw": "1136097.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 187283,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "800.0",
+        "plan_cpu_raw": "3200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 8
+  },
+  {
+    "job_id": "ef6dd503256323f3b40d8c82",
+    "arrival_raw": "1136138.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 16171,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "5c6475ce569ccb75d3e2335d",
+    "arrival_raw": "1136207.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 200087,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "500.0",
+        "plan_cpu_raw": "100.0",
+        "plan_mem_raw": "97.65625",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 5
+  },
+  {
+    "job_id": "93c364746c40b2d393dbbc93",
+    "arrival_raw": "1136243.0",
+    "roles": [
+      {
+        "task_name": "worker",
+        "source_line": 203060,
+        "inst_num_raw": "4.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 4
+  },
+  {
+    "job_id": "1b6d227e5fd9b8b0a7165806",
+    "arrival_raw": "1136397.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 129626,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "200.0",
+        "plan_cpu_raw": "600.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "MISC"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "c8ff0c08abc822a92be6b3dc",
+    "arrival_raw": "1136516.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 42121,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "dd12965f0538d53c5205ea53",
+    "arrival_raw": "1136518.0",
+    "roles": [
+      {
+        "task_name": "PyTorchWorker",
+        "source_line": 332797,
+        "inst_num_raw": "2.0",
+        "plan_gpu_raw": "100.0",
+        "plan_cpu_raw": "1800.0",
+        "plan_mem_raw": "58.59375",
+        "gpu_type_raw": "P100"
+      }
+    ],
+    "total_gpus": 2
+  },
+  {
+    "job_id": "16055c47fd57fd7a9f2a3a2a",
+    "arrival_raw": "1136556.0",
+    "roles": [
+      {
+        "task_name": "tensorflow",
+        "source_line": 513222,
+        "inst_num_raw": "1.0",
+        "plan_gpu_raw": "800.0",
+        "plan_cpu_raw": "3200.0",
+        "plan_mem_raw": "29.296875",
+        "gpu_type_raw": "V100"
+      }
+    ],
+    "total_gpus": 8
+  }
+]

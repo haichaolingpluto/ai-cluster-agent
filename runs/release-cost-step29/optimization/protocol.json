@@ -1,0 +1,56 @@
+{
+  "experiment": "optimization",
+  "grid": [
+    [
+      32,
+      5
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      16,
+      5
+    ],
+    [
+      32,
+      3
+    ],
+    [
+      32,
+      13
+    ]
+  ],
+  "cpus": [
+    4,
+    10
+  ],
+  "rounds": 9,
+  "python": "3.10.12",
+  "previous": "548ed41c7832fac8bcfd7bdd92daf62db8b1a61f8cc4315911ed7f9c8c862ce6",
+  "code": {
+    "scripts/benchmark-release-cost.py": "4ff3a9e6c4a9b3df38e9007380f28e65c359d01c07acc897f62542a71e8d3cd5",
+    "src/ai_cluster_agent/release_cost.py": "3c70b3f9026c654530093c7b2e86de0462dca0bca8e31aa74f98663745caaf2a",
+    "src/ai_cluster_agent/release_cost_fast.py": "343ab44c89f57b53f164e06c9b2bc3996f5071f85712fdc7ff00571dae5ce1df"
+  },
+  "profile_columns": [
+    "ready_count",
+    "reason",
+    "jobs",
+    "chunks",
+    "pool",
+    "scores",
+    "work",
+    "ready",
+    "snapshot",
+    "orders",
+    "skip",
+    "pack",
+    "predict",
+    "select",
+    "other"
+  ],
+  "stage_units": "ns",
+  "split": "development"
+}

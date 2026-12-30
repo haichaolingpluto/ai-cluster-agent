@@ -1,0 +1,10 @@
+# Frozen results are checked by their original byte-level SHA-256 digests.
+runs/** -text
+runs/**/*.csv whitespace=cr-at-eol
+data/cluster-trace-gpu-v2020/download-manifest.json -text
+
+# Several experiment protocols also record hashes of their analysis code.
+scripts/** text=auto eol=lf
+src/** text=auto eol=lf
+tests/** text=auto eol=lf
+configs/** text=auto eol=lf

@@ -1,0 +1,21 @@
+{
+  "publisher_schema": "https://github.com/alibaba/clusterdata/blob/master/cluster-trace-gpu-v2020/README.md",
+  "tables": [
+    {
+      "table": "job",
+      "url": "https://aliopentrace.oss-cn-beijing.aliyuncs.com/v2020GPUTraces/pai_job_table.tar.gz",
+      "archive_sha256": "5aad7f7caac501136d14ed6a48e40546f825d7b0617a3a4f337e2348fe0a6cb0",
+      "csv": "/home/haichao/projects/ai-cluster-agent/data/cluster-trace-gpu-v2020/pai_job_table.csv",
+      "csv_sha256": "379ecb3becaba347f44a53bf7eb53e54b185221b2a0338a3f828828d269ba96c",
+      "verified": true
+    },
+    {
+      "table": "task",
+      "url": "https://aliopentrace.oss-cn-beijing.aliyuncs.com/v2020GPUTraces/pai_task_table.tar.gz",
+      "archive_sha256": "cd1d6dc3215d2a8607ccf6b6dd952b5db776df86926c73259fea7c1499ac40e5",
+      "csv": "/home/haichao/projects/ai-cluster-agent/data/cluster-trace-gpu-v2020/pai_task_table.csv",
+      "csv_sha256": "6954802b457305f8a9e480ef97c40060baee59649fd3adc62c5a1e048aa058de",
+      "verified": true
+    }
+  ]
+}

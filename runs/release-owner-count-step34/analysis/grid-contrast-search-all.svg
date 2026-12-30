@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+<title>Step 34 paired JCT contrasts</title>
+<desc>Paired bootstrap intervals for RSCS minus same-budget search_all across all 12 cells.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g font-family="Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<rect x="0.00" y="0.00" width="1200.00" height="850.00" fill="#f3f7fb" rx="0"/>
+<text x="34.00" y="42.00" font-size="28" fill="#122d45" font-weight="700" text-anchor="start" style="">全实验格的配对 JCT 差异：RSCS − search_all</text>
+<text x="34.00" y="72.00" font-size="16" fill="#364d63" font-weight="400" text-anchor="start" style="">点为 20 个配对 seed 的平均差；横线为 95% 配对 bootstrap 描述区间。负值表示 RSCS 更快。</text>
+<line x1="34.00" y1="93.00" x2="1166.00" y2="93.00" stroke="#d8e1eb" stroke-width="1.2"/>
+<line x1="375.89" y1="117.00" x2="375.89" y2="698.00" stroke="#d8e1eb" stroke-width="1"/>
+<text x="375.89" y="103.00" font-size="12" fill="#364d63" font-weight="400" text-anchor="middle" style="">-40</text>
+<line x1="485.71" y1="117.00" x2="485.71" y2="698.00" stroke="#d8e1eb" stroke-width="1"/>
+<text x="485.71" y="103.00" font-size="12" fill="#364d63" font-weight="400" text-anchor="middle" style="">-30</text>
+<line x1="595.54" y1="117.00" x2="595.54" y2="698.00" stroke="#d8e1eb" stroke-width="1"/>
+<text x="595.54" y="103.00" font-size="12" fill="#364d63" font-weight="400" text-anchor="middle" style="">-20</text>
+<line x1="705.36" y1="117.00" x2="705.36" y2="698.00" stroke="#d8e1eb" stroke-width="1"/>
+<text x="705.36" y="103.00" font-size="12" fill="#364d63" font-weight="400" text-anchor="middle" style="">-10</text>
+<line x1="815.18" y1="117.00" x2="815.18" y2="698.00" stroke="#122d45" stroke-width="1.5"/>
+<text x="815.18" y="103.00" font-size="12" fill="#364d63" font-weight="400" text-anchor="middle" style="">0</text>
+<line x1="925.00" y1="117.00" x2="925.00" y2="698.00" stroke="#d8e1eb" stroke-width="1"/>
+<text x="925.00" y="103.00" font-size="12" fill="#364d63" font-weight="400" text-anchor="middle" style="">10</text>
+<text x="617.50" y="114.00" font-size="15" fill="#122d45" font-weight="700" text-anchor="middle" style="">平均 JCT 差（合成 μs）</text>
+<text x="32.00" y="114.00" font-size="15" fill="#122d45" font-weight="700" text-anchor="start" style="">实验格</text>
+<text x="948.00" y="114.00" font-size="15" fill="#122d45" font-weight="700" text-anchor="start" style="">配对结果</text>
+<rect x="24.00" y="120.00" width="1132.00" height="47.00" fill="#ffffff" rx="3"/>
+<text x="38.00" y="150.00" font-size="14" fill="#122d45" font-weight="600" text-anchor="start" style="">1 owner · 非对称 · 集中</text>
+<line x1="696.61" y1="145.00" x2="711.22" y2="145.00" stroke="#007769" stroke-width="3"/>
+<line x1="696.61" y1="139.00" x2="696.61" y2="151.00" stroke="#007769" stroke-width="1.7"/>
+<line x1="711.22" y1="139.00" x2="711.22" y2="151.00" stroke="#007769" stroke-width="1.7"/>
+<circle cx="703.67" cy="145.00" r="6.00" fill="#007769" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="150.00" font-size="13" fill="#007769" font-weight="600" text-anchor="start" style="">-10.154 μs  20/0/0</text>
+<text x="38.00" y="197.00" font-size="14" fill="#122d45" font-weight="400" text-anchor="start" style="">1 owner · 非对称 · 分散</text>
+<line x1="812.05" y1="192.00" x2="816.31" y2="192.00" stroke="#007769" stroke-width="3"/>
+<line x1="812.05" y1="186.00" x2="812.05" y2="198.00" stroke="#007769" stroke-width="1.7"/>
+<line x1="816.31" y1="186.00" x2="816.31" y2="198.00" stroke="#007769" stroke-width="1.7"/>
+<circle cx="814.29" cy="192.00" r="6.00" fill="#007769" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="197.00" font-size="13" fill="#007769" font-weight="600" text-anchor="start" style="">-0.081 μs  11/3/6</text>
+<rect x="24.00" y="214.00" width="1132.00" height="47.00" fill="#ffffff" rx="3"/>
+<text x="38.00" y="244.00" font-size="14" fill="#122d45" font-weight="600" text-anchor="start" style="">1 owner · 对称 · 集中</text>
+<line x1="675.44" y1="239.00" x2="692.26" y2="239.00" stroke="#007769" stroke-width="3"/>
+<line x1="675.44" y1="233.00" x2="675.44" y2="245.00" stroke="#007769" stroke-width="1.7"/>
+<line x1="692.26" y1="233.00" x2="692.26" y2="245.00" stroke="#007769" stroke-width="1.7"/>
+<circle cx="683.86" cy="239.00" r="6.00" fill="#007769" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="244.00" font-size="13" fill="#007769" font-weight="600" text-anchor="start" style="">-11.958 μs  20/0/0</text>
+<text x="38.00" y="291.00" font-size="14" fill="#122d45" font-weight="400" text-anchor="start" style="">1 owner · 对称 · 分散</text>
+<line x1="814.28" y1="286.00" x2="821.32" y2="286.00" stroke="#b43240" stroke-width="3"/>
+<line x1="814.28" y1="280.00" x2="814.28" y2="292.00" stroke="#b43240" stroke-width="1.7"/>
+<line x1="821.32" y1="280.00" x2="821.32" y2="292.00" stroke="#b43240" stroke-width="1.7"/>
+<circle cx="817.81" cy="286.00" r="6.00" fill="#b43240" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="291.00" font-size="13" fill="#b43240" font-weight="600" text-anchor="start" style="">+0.240 μs  9/0/11</text>
+<rect x="24.00" y="308.00" width="1132.00" height="47.00" fill="#ffffff" rx="3"/>
+<text x="38.00" y="338.00" font-size="14" fill="#122d45" font-weight="600" text-anchor="start" style="">2 owner · 非对称 · 集中</text>
+<line x1="721.97" y1="333.00" x2="768.14" y2="333.00" stroke="#007769" stroke-width="3"/>
+<line x1="721.97" y1="327.00" x2="721.97" y2="339.00" stroke="#007769" stroke-width="1.7"/>
+<line x1="768.14" y1="327.00" x2="768.14" y2="339.00" stroke="#007769" stroke-width="1.7"/>
+<circle cx="744.94" cy="333.00" r="6.00" fill="#007769" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="338.00" font-size="13" fill="#007769" font-weight="600" text-anchor="start" style="">-6.396 μs  17/0/3</text>
+<text x="38.00" y="385.00" font-size="14" fill="#122d45" font-weight="400" text-anchor="start" style="">2 owner · 非对称 · 分散</text>
+<line x1="835.70" y1="380.00" x2="852.83" y2="380.00" stroke="#b43240" stroke-width="3"/>
+<line x1="835.70" y1="374.00" x2="835.70" y2="386.00" stroke="#b43240" stroke-width="1.7"/>
+<line x1="852.83" y1="374.00" x2="852.83" y2="386.00" stroke="#b43240" stroke-width="1.7"/>
+<circle cx="844.09" cy="380.00" r="6.00" fill="#b43240" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="385.00" font-size="13" fill="#b43240" font-weight="600" text-anchor="start" style="">+2.632 μs  0/0/20</text>
+<rect x="24.00" y="402.00" width="1132.00" height="47.00" fill="#ffffff" rx="3"/>
+<text x="38.00" y="432.00" font-size="14" fill="#122d45" font-weight="600" text-anchor="start" style="">2 owner · 对称 · 集中</text>
+<line x1="699.72" y1="427.00" x2="758.71" y2="427.00" stroke="#007769" stroke-width="3"/>
+<line x1="699.72" y1="421.00" x2="699.72" y2="433.00" stroke="#007769" stroke-width="1.7"/>
+<line x1="758.71" y1="421.00" x2="758.71" y2="433.00" stroke="#007769" stroke-width="1.7"/>
+<circle cx="728.85" cy="427.00" r="6.00" fill="#007769" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="432.00" font-size="13" fill="#007769" font-weight="600" text-anchor="start" style="">-7.860 μs  18/0/2</text>
+<text x="38.00" y="479.00" font-size="14" fill="#122d45" font-weight="400" text-anchor="start" style="">2 owner · 对称 · 分散</text>
+<line x1="850.99" y1="474.00" x2="872.26" y2="474.00" stroke="#b43240" stroke-width="3"/>
+<line x1="850.99" y1="468.00" x2="850.99" y2="480.00" stroke="#b43240" stroke-width="1.7"/>
+<line x1="872.26" y1="468.00" x2="872.26" y2="480.00" stroke="#b43240" stroke-width="1.7"/>
+<circle cx="861.19" cy="474.00" r="6.00" fill="#b43240" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="479.00" font-size="13" fill="#b43240" font-weight="600" text-anchor="start" style="">+4.190 μs  0/0/20</text>
+<rect x="24.00" y="496.00" width="1132.00" height="47.00" fill="#ffffff" rx="3"/>
+<text x="38.00" y="526.00" font-size="14" fill="#122d45" font-weight="600" text-anchor="start" style="">3 owner · 非对称 · 集中</text>
+<line x1="430.95" y1="521.00" x2="511.00" y2="521.00" stroke="#007769" stroke-width="3"/>
+<line x1="430.95" y1="515.00" x2="430.95" y2="527.00" stroke="#007769" stroke-width="1.7"/>
+<line x1="511.00" y1="515.00" x2="511.00" y2="527.00" stroke="#007769" stroke-width="1.7"/>
+<circle cx="469.41" cy="521.00" r="6.00" fill="#007769" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="526.00" font-size="13" fill="#007769" font-weight="600" text-anchor="start" style="">-31.485 μs  20/0/0</text>
+<text x="38.00" y="573.00" font-size="14" fill="#122d45" font-weight="400" text-anchor="start" style="">3 owner · 非对称 · 分散</text>
+<line x1="852.35" y1="568.00" x2="875.44" y2="568.00" stroke="#b43240" stroke-width="3"/>
+<line x1="852.35" y1="562.00" x2="852.35" y2="574.00" stroke="#b43240" stroke-width="1.7"/>
+<line x1="875.44" y1="562.00" x2="875.44" y2="574.00" stroke="#b43240" stroke-width="1.7"/>
+<circle cx="864.09" cy="568.00" r="6.00" fill="#b43240" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="573.00" font-size="13" fill="#b43240" font-weight="600" text-anchor="start" style="">+4.454 μs  1/0/19</text>
+<rect x="24.00" y="590.00" width="1132.00" height="47.00" fill="#ffffff" rx="3"/>
+<text x="38.00" y="620.00" font-size="14" fill="#122d45" font-weight="600" text-anchor="start" style="">3 owner · 对称 · 集中</text>
+<line x1="342.21" y1="615.00" x2="408.39" y2="615.00" stroke="#007769" stroke-width="3"/>
+<line x1="342.21" y1="609.00" x2="342.21" y2="621.00" stroke="#007769" stroke-width="1.7"/>
+<line x1="408.39" y1="609.00" x2="408.39" y2="621.00" stroke="#007769" stroke-width="1.7"/>
+<circle cx="372.88" cy="615.00" r="6.00" fill="#007769" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="620.00" font-size="13" fill="#007769" font-weight="600" text-anchor="start" style="">-40.274 μs  20/0/0</text>
+<text x="38.00" y="667.00" font-size="14" fill="#122d45" font-weight="400" text-anchor="start" style="">3 owner · 对称 · 分散</text>
+<line x1="847.38" y1="662.00" x2="861.63" y2="662.00" stroke="#b43240" stroke-width="3"/>
+<line x1="847.38" y1="656.00" x2="847.38" y2="668.00" stroke="#b43240" stroke-width="1.7"/>
+<line x1="861.63" y1="656.00" x2="861.63" y2="668.00" stroke="#b43240" stroke-width="1.7"/>
+<circle cx="854.71" cy="662.00" r="6.00" fill="#b43240" stroke="#ffffff" stroke-width="1.5"/>
+<text x="948.00" y="667.00" font-size="13" fill="#b43240" font-weight="600" text-anchor="start" style="">+3.599 μs  1/0/19</text>
+<text x="34.00" y="734.00" font-size="14" fill="#364d63" font-weight="400" text-anchor="start" style="">胜/平/负按每个 seed 的平均 JCT 配对差计数；区间未校正 12 格事后选格的多重比较。</text>
+<text x="34.00" y="760.00" font-size="13" fill="#364d63" font-weight="400" text-anchor="start" style="font-style:italic;">目标 owner 的 ID 在普通候选枚举中靠后，结果对 search_all 的 ID 顺序设置敏感；应作为条件性机制结果解读。</text>
+</g>
+</svg>

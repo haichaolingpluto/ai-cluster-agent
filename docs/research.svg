@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#eff4f7"/>
+<rect x="0" y="0" width="1600" height="170" rx="0" fill="#122d45"/>
+<text x="60" y="51" font-size="23" fill="#91efda" font-weight="700" text-anchor="start">AI 集群调度研究    /    多 GPU 作业与共享网络</text>
+<text x="58" y="126" font-size="55" fill="#ffffff" font-weight="700" text-anchor="start">改变通信顺序，能让排队的作业更早开跑吗？</text>
+<rect x="60" y="200" width="1480" height="206" rx="18" fill="#ffffff"/>
+<text x="88" y="248" font-size="27" fill="#007769" font-weight="700" text-anchor="start">一个例子</text>
+<text x="88" y="298" font-size="30" fill="#122d45" font-weight="700" text-anchor="start">作业 C 需要两张 GPU</text>
+<text x="88" y="351" font-size="24" fill="#445e73" font-weight="400" text-anchor="start">两张卡必须同时可用。</text>
+<rect x="478" y="229" width="320" height="64" rx="12" fill="#e3edf9"/>
+<text x="638" y="271" font-size="24" fill="#122d45" font-weight="700" text-anchor="middle">GPU 1   ·   作业 A 占用</text>
+<rect x="478" y="313" width="320" height="64" rx="12" fill="#e3edf9"/>
+<text x="638" y="355" font-size="24" fill="#122d45" font-weight="700" text-anchor="middle">GPU 2   ·   作业 B 占用</text>
+<path d="M810 261 H842 V345 H810" stroke="#007769" stroke-width="3" fill="none"/>
+<path d="M842 303 h38 m-11 -10 l11 10 -11 10" stroke="#007769" stroke-width="4" fill="none"/>
+<rect x="903" y="241" width="242" height="124" rx="12" fill="#daf5ed"/>
+<text x="1024" y="290" font-size="23" fill="#007769" font-weight="700" text-anchor="middle">共享同一条链路</text>
+<text x="1024" y="334" font-size="29" fill="#007769" font-weight="700" text-anchor="middle">谁先发送？</text>
+<path d="M1163 303 h38 m-11 -10 l11 10 -11 10" stroke="#007769" stroke-width="4" fill="none"/>
+<text x="1224" y="275" font-size="26" fill="#122d45" font-weight="700" text-anchor="start">A、B 都完成收尾</text>
+<text x="1224" y="317" font-size="23" fill="#445e73" font-weight="400" text-anchor="start">两张卡全部释放后</text>
+<text x="1224" y="354" font-size="23" fill="#445e73" font-weight="400" text-anchor="start">C 才能启动</text>
+<text x="60" y="467" font-size="29" fill="#122d45" font-weight="700" text-anchor="start">研究方法    /    释放集合引导搜索（RSCS）</text>
+<text x="1538" y="466" font-size="23" fill="#445e73" font-weight="400" text-anchor="end">固定准入和 GPU 放置规则，只调整下一次发送顺序</text>
+<rect x="60" y="495" width="334" height="166" rx="12" fill="#ffffff"/>
+<text x="80" y="543" font-size="25" fill="#007769" font-weight="700" text-anchor="start">01</text>
+<text x="133" y="543" font-size="27" fill="#122d45" font-weight="700" text-anchor="start">找出占用者</text>
+<text x="78" y="593" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">查看已到达的等待作业，</text>
+<text x="78" y="628" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">找出占用所需卡的作业。</text>
+<path d="M399 579 h38 m-11 -10 l11 10 -11 10" stroke="#007769" stroke-width="4" fill="none"/>
+<rect x="442" y="495" width="334" height="166" rx="12" fill="#ffffff"/>
+<text x="462" y="543" font-size="25" fill="#007769" font-weight="700" text-anchor="start">02</text>
+<text x="515" y="543" font-size="27" fill="#122d45" font-weight="700" text-anchor="start">推演不同顺序</text>
+<text x="460" y="593" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">用当前信息和耗时预测，</text>
+<text x="460" y="628" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">估算各顺序下的平均完成时间。</text>
+<path d="M781 579 h38 m-11 -10 l11 10 -11 10" stroke="#007769" stroke-width="4" fill="none"/>
+<rect x="824" y="495" width="334" height="166" rx="12" fill="#ffffff"/>
+<text x="844" y="543" font-size="25" fill="#007769" font-weight="700" text-anchor="start">03</text>
+<text x="897" y="543" font-size="27" fill="#122d45" font-weight="700" text-anchor="start">执行一次发送</text>
+<text x="842" y="593" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">链路空闲时选一个发送者，</text>
+<text x="842" y="628" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">下次决策时重新评估。</text>
+<path d="M1163 579 h38 m-11 -10 l11 10 -11 10" stroke="#007769" stroke-width="4" fill="none"/>
+<rect x="1206" y="495" width="334" height="166" rx="12" fill="#ffffff"/>
+<text x="1226" y="543" font-size="25" fill="#007769" font-weight="700" text-anchor="start">04</text>
+<text x="1279" y="543" font-size="27" fill="#122d45" font-weight="700" text-anchor="start">对照普通搜索</text>
+<text x="1224" y="593" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">在相同搜索预算下比较</text>
+<text x="1224" y="628" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">作业从到达到完成的平均用时。</text>
+<rect x="60" y="693" width="1480" height="144" rx="18" fill="#122d45"/>
+<text x="89" y="738" font-size="22" fill="#91efda" font-weight="700" text-anchor="start">原版 RSCS 对普通搜索   /   20 组 × 48 作业</text>
+<text x="89" y="803" font-size="40" fill="#ffffff" font-weight="700" text-anchor="start">3 胜     15 平     2 负</text>
+<text x="612" y="749" font-size="30" fill="#ffffff" font-weight="700" text-anchor="start">同预算对照也未显示集合引导有稳定优势。</text>
+<text x="612" y="799" font-size="24" fill="#91efda" font-weight="400" text-anchor="start">下一步验证：GPU 已经空闲，调度器晚些才知道，会多等多久？</text>
+<text x="60" y="877" font-size="21" fill="#445e73" font-weight="400" text-anchor="start">实验范围    /    CPU 合成模拟    ·    8 张虚拟 GPU    ·    单条串行链路    ·    原通信量    ·    未做真实 GPU 性能测量</text>
+</svg>

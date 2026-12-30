@@ -1,0 +1,13 @@
+{
+  "script": "c98b38e047bfdd23f41071f585ce7a1d93bc0707c55a5908fc056e6fef9a3f42",
+  "windows": "2ca9f486554a8cbfb830dd1f999e48aa47c21171d32ac978d916afe03b81ae7c",
+  "traces": "79081d3178c5b16b109e71f14523064561523d44fb2fff451b4435976a69fbab",
+  "rounds": 5,
+  "runs": 1200,
+  "cpus": [
+    2,
+    4,
+    8,
+    10
+  ]
+}

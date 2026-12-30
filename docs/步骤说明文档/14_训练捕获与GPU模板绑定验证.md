@@ -262,3 +262,81 @@ PYTHONPATH=src python3 -m unittest discover -s tests -p 'test_*.py' -v
 首次负例测试使用无扩展名的 `training_mlperf_bert` fixture，审计器初版只收集带后缀源码，导致测试失败；修复为显式纳入 `training_mlperf_*` 入口后，单测及完整60项回归通过。没有修改任何外部trace或模板状态。
 
 本次仍未取得可绑定GPU训练模板。下一次真正改变第14步状态必须来自：可用NVIDIA GPU上实际捕获的rank级SASS与通信记录，或一份可核验的外部资产包；单纯发现源码、重新运行CPU捕获或重复合成模板都不能满足验收。
+
+## 10. WSL2 单卡 CUDA 链路续验（2026-11-02）
+
+### 实际环境与安装
+
+本次严格在 Ubuntu-22.04 WSL2 的 /home/haichao/projects/ai-cluster-agent 执行。先创建项目专用 .venv，没有使用系统 Python：
+
+    cd /home/haichao/projects/ai-cluster-agent
+    python3 -m venv .venv
+    . .venv/bin/activate
+    python -m pip install --upgrade pip setuptools wheel
+    python -m pip install numpy
+    python -m pip install -e .
+    python -m pip install torch
+
+项目 pyproject.toml 的运行时依赖列表为空；本次额外安装 numpy 和用于 probe/单卡验证的 PyTorch。实际版本与设备结果由项目 probe 保存，不根据 nvidia-smi 或 CUDA wheel 名称推断 capability。
+
+### Probe、架构和单卡 CUDA 结果
+
+按用户给出的裸命令执行时，CLI 先因缺少必需的 --output 参数退出（证据：runs/training-capture-step14/probe-no-output-20261102.log）；因此实际成功命令为：
+
+    . .venv/bin/activate
+    python3 scripts/capture-training.py probe --output runs/training-capture-step14/wsl-probe-20261102.json > runs/training-capture-step14/wsl-probe-20261102.log 2>&1
+
+输出关键字段：
+
+| 字段 | 实测值 |
+|---|---|
+| Python | 3.10.12 |
+| torch | 2.14.1+cu130 |
+| CUDA build/version | 13.0 |
+| cuda_available | true |
+| device_count | 1 |
+| GPU 0 | NVIDIA GeForce RTX 4060 Ti |
+| capability | (8, 9)，即 SM89 |
+| gpu_capture_blockers | fewer_than_two_visible_cuda_devices |
+
+证据：runs/training-capture-step14/wsl-probe-20261102.json、wsl-probe-20261102.log。直接初始化和张量运算也成功，日志为 wsl-torch-direct-20261102.log；该日志记录 torch.cuda.init()、单卡张量计算结果 12.0 和同一 capability。
+
+随后用项目脚本 scripts/capture-single-card-cuda.py 执行两次迭代的 tiny MLP 单卡捕获，产物为 runs/training-capture-step14/single-card-cuda-20261102/；用同一脚本在 single-card-cuda-20261102-repro/ 再次复现。Profiler trace 有 597 个事件，其中 100 个 CUDA 相关事件；metadata 明确标记 rank_count=1、collective_captured=false、gpu_template_bindable=false。这是单卡 CUDA 执行证据，不是 BERT、双 rank 训练、AllReduce 或 GPU 模板绑定，也没有从历史时长生成任何执行时间。独立核验结果在 verification.json。
+
+### Accel-Sim 模型核对
+
+用 scripts/relocate-config.py 生成了 configs/local-wsl-20261102.json，原始 configs/local.json 未覆盖。副本记录：
+
+- 项目：/home/haichao/projects/ai-cluster-agent
+- NS-3：/home/haichao/projects/ns-3.37
+- 改造后的 Accel-Sim：/home/haichao/projects/accel-sim-framework/gpu-simulator
+- CUDA root：/usr/local/cuda
+
+迁移后的 WSL checkout 中上述 NS-3/Accel-Sim 源树和二进制均不存在。项目配置只声明 V100/SM70 和 A100/SM80；没有 RTX 4060 Ti/SM89 对应模型，两个声明路径也不存在。核对证据为 runs/training-capture-step14/accelsim-model-check-20261102.json。因此不能将 4060 Ti 的单卡结果标记为 V100/A100，也没有运行 Accel-Sim 仿真。
+
+### 测试、失败与边界
+
+与本次变更直接相关且不依赖外部 trace 的回归通过：
+
+    PYTHONPATH=src python3 -m unittest tests.test_relocate_config tests.test_training_asset_audit -v
+
+结果为 2 项通过，日志为 unit-tests-wsl-targeted-20261102.log。另一次核心回归尝试记录在 unit-tests-wsl-core-20261102.log：由于迁移 checkout 没有旧的 /home/a/accel-sim-framework/.../kernelslist.g，场景/持久租约/旧 workload 测试共出现 5 个 failure、4 个 error；错误原因是外部 trace 缺失，不是本次 probe 或单卡 CUDA 代码失败。没有复制、改名或伪造这些 trace。
+
+当前结论必须分开：
+
+1. 环境验证：通过。WSL2、/dev/dxg、nvidia-smi、PyTorch CUDA 和 SM89 capability 均有证据。
+2. 单卡 CUDA 捕获：通过。单进程 tiny MLP 的 CUDA profiler 链路可执行；产物明确是单卡/合成小模型。
+3. 双 GPU 训练捕获：未完成。只有 1 张可见 GPU，不能用同卡两个进程替代两个独立 GPU。
+4. Accel-Sim 仿真：未完成。WSL 中没有重新构建的 NS-3/Accel-Sim，且现有配置没有 SM89 模型。
+5. 真实训练模板绑定：未完成。没有 rank 级训练 SASS、两 rank 通信捕获或架构匹配模板；真实 BERT 候选继续 unbound。
+
+### 复现与下一步
+
+    cd /home/haichao/projects/ai-cluster-agent
+    . .venv/bin/activate
+    python3 scripts/capture-training.py probe --output runs/training-capture-step14/wsl-probe-repro-20261102.json
+    python3 scripts/capture-single-card-cuda.py --output runs/training-capture-step14/single-card-cuda-repro-20261102
+    python3 -c 'import torch; print(torch.__version__, torch.version.cuda, torch.cuda.is_available(), torch.cuda.device_count()); print([(torch.cuda.get_device_name(i), torch.cuda.get_device_capability(i)) for i in range(torch.cuda.device_count())]); torch.cuda.init()'
+    PYTHONPATH=src python3 -m unittest tests.test_relocate_config tests.test_training_asset_audit -v
+
+下一步只能来自至少两张独立、架构可核对的 GPU，或带完整来源的 rank 级训练 SASS/通信资产；取得前不重复 CPU 捕获、不重复合成模板，不进入 AllReduce/co-simulation 或主算法实现。

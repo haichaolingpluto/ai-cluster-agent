@@ -1,0 +1,15 @@
+{
+  "files": {
+    "summary.csv": "526264e21a6f493c8baa71d4088def648b82ff7cbc171d7547288bd082094e18",
+    "contrasts.csv": "fbf4be1a4ea7818f787a1f52a0833f415c33ab38cb39e91d66095c98635ba635",
+    "paired.csv": "da3b047a893290d4914d84b43693634e60bffba452788916e7fc46e921831121"
+  },
+  "script": "a9a2ff14976ce06d9c577993b866687f0f6a712d8551898ae71cf4f7b7eaac64",
+  "numpy": "2.2.6",
+  "seed": 28,
+  "draws": 10000,
+  "reference": "plain_13",
+  "trace": "fa097bf7e9b7e047e2d22583219c98518ba0db238d15c53f1ee0e879bc69c41d",
+  "primary": "ffb48979fd4c35568f0871d50197fdcc1818332797c9267b0ab9fd29c83cffee",
+  "paired": "b6cf6b85de73a30ee416abf7cf9cbe286a4e6ff7156455ad7378085a38988a65"
+}

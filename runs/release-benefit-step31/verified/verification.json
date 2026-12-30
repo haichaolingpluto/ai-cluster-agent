@@ -1,0 +1,14 @@
+{
+  "totals": {
+    "windows": 840,
+    "decisions": 263676,
+    "scores": 189713,
+    "completions": 40320,
+    "history": 540
+  },
+  "windows": "23cc8d6b2592ab21ab7efbffee07547bff4a38ff77bc3793edb811d4949a9e56",
+  "choices": "91226a1c6a0281a9697182109f512c7d9dc966780b0804cffcbb94d1c8473a4b",
+  "traces": "8e7e5fba254059ce9dac207ce189d1646c887f4af4a385d20954de226e71d487",
+  "verifier": "c0eef1c91398dd8b4d3f1937423de8364785b457968297a565bc9800f020eda0",
+  "event_audit": "218644cbb1ed1bfbfc738bf858fd69f5cbb1f59c0db30f9bb608dffa1e445a0d"
+}

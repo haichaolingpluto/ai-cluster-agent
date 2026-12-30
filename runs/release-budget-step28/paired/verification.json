@@ -1,0 +1,11 @@
+{
+  "code": "3ad4f4298496ed29a40bbc89042c659d3aeb469db91b79743e0259eded7238fb",
+  "cpus": [
+    4,
+    10
+  ],
+  "repeats": 5,
+  "outcomes_checked": 8400,
+  "trace": "fa097bf7e9b7e047e2d22583219c98518ba0db238d15c53f1ee0e879bc69c41d",
+  "windows_sha256": "b6cf6b85de73a30ee416abf7cf9cbe286a4e6ff7156455ad7378085a38988a65"
+}

@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "factors_exact": true,
+    "policies_exact": true,
+    "window_count": true,
+    "factor1_replay_flag": true,
+    "factor1_reference_events_jobs": true,
+    "no_future_observation": true,
+    "no_future_snapshot": true,
+    "resource_nonoverlap_and_release": true,
+    "serialized_link_and_event_order": true,
+    "compute_before_send": true,
+    "repeat_equal_except_host_timing": true,
+    "all_checks_pass": true,
+    "only_arrival_us_scaled": true,
+    "same_first_arrival_zero": true,
+    "release_after_post": true
+  },
+  "errors": [],
+  "counts": {
+    "future_observation_violations": 0,
+    "future_snapshot_violations": 0,
+    "bad_events": 0,
+    "bad_compute": 0,
+    "bad_release": 0,
+    "only_arrival_violations": 0,
+    "first_arrival_violations": 0,
+    "post_release_violations": 0
+  },
+  "examples": {
+    "future_observation": [],
+    "future_snapshot": [],
+    "bad_events": [],
+    "bad_compute": [],
+    "bad_release": []
+  }
+}

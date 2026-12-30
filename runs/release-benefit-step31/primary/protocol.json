@@ -1,0 +1,93 @@
+{
+  "split": "development",
+  "scenario": "w48-x1",
+  "gpu": [
+    8,
+    16,
+    32
+  ],
+  "previous": "79081d3178c5b16b109e71f14523064561523d44fb2fff451b4435976a69fbab",
+  "calibration": "34f504de244a7eee4924537d7523c17d2f645e65ee9ad30e9bc8c25e6ff984e0",
+  "tenth_ns": 21,
+  "library": "7dfdf17e66219ef4689b33042741a96c36d921813f53472868bc5408bfa67a43",
+  "primary": "rscs_joint",
+  "variants": [
+    "rscs_3",
+    "rscs_4",
+    "rscs_5",
+    "rscs_adaptive",
+    "plain_3",
+    "plain_4",
+    "plain_5",
+    "plain_13",
+    "plain_adaptive",
+    "rscs_joint",
+    "rscs_value",
+    "rscs_carry",
+    "rscs_nocost",
+    "plain_carry"
+  ],
+  "controls": [
+    "rscs_3",
+    "rscs_4",
+    "rscs_5",
+    "rscs_adaptive",
+    "plain_3",
+    "plain_4",
+    "plain_5",
+    "plain_13",
+    "plain_adaptive"
+  ],
+  "design": {
+    "rscs_joint": [
+      true,
+      true,
+      true
+    ],
+    "rscs_value": [
+      true,
+      false,
+      true
+    ],
+    "rscs_carry": [
+      false,
+      true,
+      true
+    ],
+    "rscs_nocost": [
+      true,
+      true,
+      false
+    ],
+    "plain_carry": [
+      false,
+      true,
+      true
+    ]
+  },
+  "criterion": "strictly lower wall and mean JCT",
+  "rounds": 9,
+  "cpus": [
+    2,
+    4,
+    8,
+    10
+  ],
+  "python": "3.10.12",
+  "code": {
+    "scripts/benchmark-release-budget.py": "3284d7a5ff50998d34cce38c3dafa572ae672afa9632e6e28d278a9e2c95d06c",
+    "src/ai_cluster_agent/release_projection.cpp": "d41746b010bbc25ac8ba4c3cf2f234f69bc594cbcc5d04d7e0b76e7f101a57e6",
+    "src/ai_cluster_agent/release_budget.py": "304c8e2e60e0a7192e0e2eb589d8c331bfb2e2ed4af2461a0611ec1c42eccb6a",
+    "src/ai_cluster_agent/release_search.py": "7db064f5d23022b2edc25e025f43fea474e254e131206c8ccd070e2109ab2e14",
+    "src/ai_cluster_agent/release_attribution.py": "9401c16d887cc3000e86d04df6fa1941b473039022a6103adced21c9d92c0e74",
+    "src/ai_cluster_agent/release_scale.py": "14a5cd080c2d76bf983be8dcda28ec148dd7b1b74a62c3e59be2787c3400bf14",
+    "src/ai_cluster_agent/release_fair.py": "a9b3c3d11ff903c216ba25c93da8fb73df1b70a7fee2bf1b11fa6bfbe0c00933",
+    "scripts/benchmark-release-cost.py": "4ff3a9e6c4a9b3df38e9007380f28e65c359d01c07acc897f62542a71e8d3cd5",
+    "src/ai_cluster_agent/release_cost.py": "3c70b3f9026c654530093c7b2e86de0462dca0bca8e31aa74f98663745caaf2a",
+    "src/ai_cluster_agent/release_cost_fast.py": "343ab44c89f57b53f164e06c9b2bc3996f5071f85712fdc7ff00571dae5ce1df",
+    "scripts/benchmark-release-adaptive.py": "123c0358dc60e756fdbeaaa62167009232009fe4a8e50233fc0090a901dc001f",
+    "src/ai_cluster_agent/release_adaptive.py": "86114970c7185debe4321e7d9739b768d54aa0b6f12a646ef602b86a99a063e7",
+    "scripts/benchmark-release-benefit.py": "9228ea369a6d382103cf9309eea7966b74474aa966ff954b300b621ddace942d",
+    "src/ai_cluster_agent/release_benefit.py": "e3b68a5d99671fb4aa002704e302113b58d0dea17b78c30df7947cadf01a4133"
+  }
+}

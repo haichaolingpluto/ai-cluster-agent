@@ -1,0 +1,27 @@
+{
+  "step": 33,
+  "source_input": "runs/release-mechanism-step32/input/windows.json",
+  "input_sha256": "b64bd64fc9f4813128eab3a6a3b8892537da257c5ca4d87addd55cdc0bd51e41",
+  "policies": [
+    "fifo",
+    "shortest",
+    "gpu_release",
+    "inherit",
+    "release_set",
+    "search_all"
+  ],
+  "parameters": {
+    "capacity": 16,
+    "bandwidth": 4096.0,
+    "chunk_bytes": 16384,
+    "latency": 0.5,
+    "max_wait": 250.0,
+    "k": 6,
+    "l": 2,
+    "epsilon": 0.0,
+    "rollout_budget": 13,
+    "rollout_event_budget": 200000,
+    "skip_forced": true
+  },
+  "model_boundary": "CPU/synthetic event model; frozen step-32 virtual GPU inputs; no hardware timing."
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 2,
+  "previous_audit_sha256": "8130730e8f56e886486f451e32de30ee333f0c91801054e39648b6d1191c1b96",
+  "source_sha256": {
+    "job": "379ecb3becaba347f44a53bf7eb53e54b185221b2a0338a3f828828d269ba96c",
+    "task": "6954802b457305f8a9e480ef97c40060baee59649fd3adc62c5a1e048aa058de"
+  },
+  "strict_audit": {
+    "eligible_jobs": 47756,
+    "invalid_job_ids_without_valid_job_row": 3663,
+    "job_rows": 1055501,
+    "orphan_task_rows": 6942,
+    "rejected_gpu_bounds": 379225,
+    "rejected_unsupported_or_invalid_role": 624857,
+    "task_rows": 1261050,
+    "unsupported_or_invalid_task_rows": 781362
+  },
+  "cutoff_exclusive": "1146537.0",
+  "boundary_tie_skipped_ids": [],
+  "splits": {
+    "development": {
+      "count": 960,
+      "first_arrival": "1146578.0",
+      "last_arrival": "1255848.0",
+      "gpu_counts": {
+        "2": 460,
+        "8": 158,
+        "4": 213,
+        "3": 45,
+        "5": 64,
+        "6": 20
+      },
+      "sha256": "77e288fecc96f5151ffc65b90a012b4947477f46bbe780b8f910e73992eb8148"
+    },
+    "validation": {
+      "count": 240,
+      "first_arrival": "1255875.0",
+      "last_arrival": "1284335.0",
+      "gpu_counts": {
+        "8": 32,
+        "2": 128,
+        "4": 53,
+        "6": 6,
+        "5": 9,
+        "3": 12
+      },
+      "sha256": "041c0bc127206700b717ce6b11867ea47283a79e8ea7ff53b70c7f3f1314da3e"
+    },
+    "test": {
+      "count": 240,
+      "first_arrival": "1284355.0",
+      "last_arrival": "1309646.0",
+      "gpu_counts": {
+        "2": 144,
+        "3": 23,
+        "5": 16,
+        "4": 26,
+        "8": 13,
+        "6": 18
+      },
+      "sha256": "c56d37e5852ee02f1428d628869036c6a7a5d5cd6344c57617e875d252ca5c77"
+    }
+  },
+  "scenarios": {
+    "w24-x1": {
+      "window_size": 24,
+      "payload_factor": 1,
+      "windows": 40,
+      "sha256": "f9f0098b056ad77e2d6c1a88f73a5f7f4b840e7587d62d3cd5c43c5904b5c1a7"
+    },
+    "w24-x2": {
+      "window_size": 24,
+      "payload_factor": 2,
+      "windows": 40,
+      "sha256": "44e4e957e1628fe50dab39c6216482634ae83e6aeb8e2713d3eb042d1ace545d"
+    },
+    "w48-x1": {
+      "window_size": 48,
+      "payload_factor": 1,
+      "windows": 20,
+      "sha256": "e5c20b86efb0e6ef7a3b327d5cef3cb41c73bb31a8e68b58407ea782b7dd8ef1"
+    },
+    "w48-x2": {
+      "window_size": 48,
+      "payload_factor": 2,
+      "windows": 20,
+      "sha256": "a3d0541488029301c63872a64f939d02a1c68307a1332bb36ba27cd15091941c"
+    }
+  },
+  "parameters": {
+    "capacity": 8,
+    "bandwidth": 4096,
+    "chunk_bytes": 16384,
+    "latency": 0.5,
+    "max_wait": 250,
+    "k": 6,
+    "l": 2,
+    "epsilon": 0,
+    "event_budget": 200000,
+    "rollout_budget": 13,
+    "rollout_event_budget": 200000,
+    "skip_forced": true
+  },
+  "policies": [
+    "inherit",
+    "release_set",
+    "search_all"
+  ],
+  "selection": "First complete jobs after prior test by exact start_time and ID. No result-based filtering. Holdouts are input-only.",
+  "model": "GPU requests and start_time proxy from source. Within-window gaps / 10000. Virtual GPU placement, compute, post, bytes and predictions are synthetic. x2 doubles only per-rank input bytes. One serialized bottleneck.",
+  "code_sha256": {
+    "scripts/benchmark-release-search.py": "f5044805a8094855f944515315157287020135748916714680a7f31cef35ea04",
+    "src/ai_cluster_agent/release_inputs.py": "fc0ebe19dcc33d318eed881053209bb7a758f62be7c4415a465f60d5220c70ee",
+    "src/ai_cluster_agent/release_search.py": "7db064f5d23022b2edc25e025f43fea474e254e131206c8ccd070e2109ab2e14",
+    "src/ai_cluster_agent/release_fair.py": "a9b3c3d11ff903c216ba25c93da8fb73df1b70a7fee2bf1b11fa6bfbe0c00933",
+    "src/ai_cluster_agent/release_scale.py": "14a5cd080c2d76bf983be8dcda28ec148dd7b1b74a62c3e59be2787c3400bf14"
+  }
+}

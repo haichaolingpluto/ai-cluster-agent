@@ -1,0 +1,21 @@
+{
+  "input_sha256": "5ec17745aa21ffb44d3f72c177767bb4d5d3f0084ab6358a2a45419844e3f294",
+  "protocol_sha256": "62ed7b872322e02fe90b9fe0f7f0c1ac41c6087ca9b4504dc41a12f505d20952",
+  "windows": 240,
+  "policies": [
+    "fifo",
+    "shortest",
+    "gpu_release",
+    "inherit",
+    "release_set",
+    "search_all"
+  ],
+  "policy_runs": 1440,
+  "all_jobs_completed": true,
+  "gpu_lease_and_serial_link_checks": true,
+  "candidate_budget_mismatches": 0,
+  "windows_sha256": "a0e801bcc111ac567691e50002bb73b5ed4e334b2b6155bbbe96cca8063b154a",
+  "candidate_audit_sha256": "0b90ca567630126ee3eeeb60c88ccf9c71b05c741923edd980d8b5f95f87b49e",
+  "cell_summary_sha256": "db95ba1e9311e72aa29fb02df57a91d47e5dc146f24ba0879b3b57939644ad52",
+  "paired_contrasts_sha256": "44aeaa42b9491fafbd360b0dfcc95ea52ae1e4752b432c975d04f1c59872cc89"
+}

@@ -1,0 +1,14 @@
+{
+  "checks_passed": true,
+  "seed": 2401,
+  "independent_projection_checks": 2302,
+  "synthetic_fixture_runs": 20,
+  "completed_jobs": 120,
+  "scope": "same event engine but independently constructed predicted clone; mechanics check only",
+  "sha256": {
+    "/home/haichao/projects/ai-cluster-agent/scripts/check-release-one-step-projection.py": "f7385e99f6dd15a79bc0acc72815b7a7e3b988cc7ba77810a9b3a91938cca4ab",
+    "src/ai_cluster_agent/release_one_step.py": "1f23dd7438fed7f7f8242559586824e3f6681afd48459b4ea347483b9f439a23",
+    "src/ai_cluster_agent/release_diagnostics.py": "ba7fcef60e9c2df6aa198abc7426364e0c61e8c0bd07b1fb4524cefedc6a9679",
+    "src/ai_cluster_agent/release_search.py": "7db064f5d23022b2edc25e025f43fea474e254e131206c8ccd070e2109ab2e14"
+  }
+}
